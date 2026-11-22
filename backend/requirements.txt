@@ -1,0 +1,9 @@
+crewai
+fastapi
+uvicorn[standard]
+pydantic
+python-dotenv
+httpx
+ddgs
+sqlalchemy
+pytest
