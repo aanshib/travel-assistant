@@ -1,0 +1,185 @@
+"""Controlled workflow: research -> itinerary -> budget -> budget check (loop) ->
+wait for human approval. Built with CrewAI Flows."""
+import time
+import uuid
+from datetime import datetime
+from typing import List, Optional
+
+from crewai.flow.flow import Flow, listen, start
+from pydantic import BaseModel, Field
+
+from app import config
+from app.agents.research import run_research
+from app.agents.itinerary import run_itinerary
+from app.agents.budget import run_budget
+from app.schemas.trip import (
+    TripRequest, DestinationBrief, Itinerary, Budget, TripPlan, TripStatus,
+)
+
+
+def plan_with_budget_check(req, brief, user_feedback, log, started_at):
+    """Itinerary + budget, retried (limited) while the plan is over budget.
+    Returns (itinerary, budget, notes)."""
+    notes: List[str] = []
+    best = None  # (itinerary, budget) with the lowest total so far
+    feedback = user_feedback
+    attempts = config.MAX_BUDGET_LOOPS + 1
+
+    for attempt in range(1, attempts + 1):
+        log(f"itinerary agent: attempt {attempt}/{attempts}")
+        itinerary = run_itinerary(req, brief, feedback)
+        log("budget agent: estimating costs")
+        budget_feedback = (
+            "The previous plan was over budget. Choose cheaper options "
+            "(hostel/budget accommodation, cheap local food, free attractions)."
+            if attempt > 1 else ""
+        )
+        budget = run_budget(req, brief, itinerary, budget_feedback)
+        log(f"budget check: total {budget.total} {budget.currency} "
+            f"vs your budget {req.budget:g} -> "
+            f"{'OK' if budget.within_budget else 'OVER'}")
+
+        if best is None or budget.total < best[1].total:
+            best = (itinerary, budget)
+        if budget.within_budget:
+            return itinerary, budget, notes + budget.warnings
+
+        over = round(budget.total - req.budget, 2)
+        feedback = (
+            f"{user_feedback} The estimated total {budget.total} {budget.currency} is "
+            f"over the budget {req.budget:g} by {over}. Make the plan cheaper: replace "
+            "expensive paid attractions with free or cheaper ones. "
+            f"Keep exactly {req.num_days} days."
+        ).strip()
+
+        if time.time() - started_at > config.MAX_FLOW_SECONDS:
+            log("time limit reached, stopping retries")
+            break
+
+    itinerary, budget = best
+    gap = round(budget.total - req.budget, 2)
+    notes.append(
+        f"Could not fit the budget after {attempts} attempt(s). Cheapest estimate: "
+        f"{budget.total} {budget.currency} vs your budget {req.budget:g} "
+        f"(about {gap} over). Consider a higher budget or fewer days."
+    )
+    return itinerary, budget, notes + budget.warnings
+
+
+class FlowState(BaseModel):
+    request: Optional[TripRequest] = None
+    brief: Optional[DestinationBrief] = None
+    itinerary: Optional[Itinerary] = None
+    budget: Optional[Budget] = None
+    notes: List[str] = Field(default_factory=list)
+    log: List[str] = Field(default_factory=list)
+    error: Optional[str] = None
+    started_at: float = 0.0
+
+
+class TripPlannerFlow(Flow[FlowState]):
+    def _log(self, msg: str):
+        line = f"{datetime.now().strftime('%H:%M:%S')} {msg}"
+        self.state.log.append(line)
+        print(f"[flow] {line}")
+        cb = getattr(self, "_on_log", None)
+        if cb:
+            try:
+                cb(line)
+            except Exception:
+                pass  # a logging problem must never break the plan
+
+    @start()
+    def research(self):
+        self.state.started_at = time.time()
+        try:
+            self._log(f"research agent: {self.state.request.destination}")
+            self.state.brief = run_research(self.state.request)
+        except Exception as e:
+            self.state.error = f"Research failed: {e}"
+            self._log(self.state.error)
+
+    @listen(research)
+    def plan_and_budget(self):
+        if self.state.error:
+            return
+        try:
+            it, bud, notes = plan_with_budget_check(
+                self.state.request, self.state.brief, "", self._log,
+                self.state.started_at,
+            )
+            self.state.itinerary, self.state.budget = it, bud
+            self.state.notes.extend(notes)
+        except Exception as e:
+            self.state.error = f"Planning failed: {e}"
+            self._log(self.state.error)
+
+    @listen(plan_and_budget)
+    def wait_for_approval(self):
+        if self.state.error:
+            self._log("flow stopped with an error")
+        else:
+            self._log("draft ready: waiting for human approval")
+
+
+# ---------- public functions the API will call ----------
+def _to_plan(state: FlowState, plan_id: str, revisions: int = 0) -> TripPlan:
+    return TripPlan(
+        id=plan_id,
+        status=TripStatus.failed if state.error else TripStatus.awaiting_approval,
+        request=state.request,
+        brief=state.brief,
+        itinerary=state.itinerary,
+        budget=state.budget,
+        error=state.error,
+        notes=state.notes,
+        log=state.log,
+        revision_count=revisions,
+    )
+
+
+def run_trip_flow(req: TripRequest, plan_id: Optional[str] = None, on_log=None) -> TripPlan:
+    flow = TripPlannerFlow()
+    flow._on_log = on_log
+    flow.state.request = req
+    flow.kickoff()
+    return _to_plan(flow.state, plan_id or uuid.uuid4().hex[:12])
+
+
+def revise_trip(plan: TripPlan, feedback: str, on_log=None) -> TripPlan:
+    """Human asked for changes: re-plan with their feedback (research is reused)."""
+    log: List[str] = list(plan.log)
+
+    def _log(msg):
+        line = f"{datetime.now().strftime('%H:%M:%S')} {msg}"
+        log.append(line)
+        print(f"[flow] {line}")
+        if on_log:
+            try:
+                on_log(line)
+            except Exception:
+                pass
+
+    _log(f"revision requested: {feedback}")
+    try:
+        it, bud, notes = plan_with_budget_check(
+            plan.request, plan.brief, f"User request: {feedback}.", _log, time.time()
+        )
+        plan.itinerary, plan.budget, plan.notes = it, bud, notes
+        plan.error = None
+        plan.status = TripStatus.awaiting_approval
+    except Exception as e:
+        plan.error = f"Revision failed: {e}"
+        plan.status = TripStatus.failed
+        _log(plan.error)
+    plan.revision_count += 1
+    plan.log = log
+    return plan
+
+
+def approve_trip(plan: TripPlan) -> TripPlan:
+    if plan.status != TripStatus.awaiting_approval:
+        raise ValueError(f"Cannot approve a plan with status '{plan.status.value}'")
+    plan.status = TripStatus.approved
+    plan.log.append(f"{datetime.now().strftime('%H:%M:%S')} plan approved by user")
+    return plan
