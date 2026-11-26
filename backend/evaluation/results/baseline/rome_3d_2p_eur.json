@@ -1,0 +1,191 @@
+{
+  "case": {
+    "id": "rome_3d_2p_eur",
+    "destination": "Rome",
+    "num_days": 3,
+    "travelers": 2,
+    "budget": 1500,
+    "currency": "EUR",
+    "interests": [
+      "history",
+      "food"
+    ],
+    "pace": "moderate",
+    "expected_feasible": true,
+    "reference_total": null,
+    "note": "EUR currency"
+  },
+  "config": "baseline",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "awaiting_approval",
+  "error": null,
+  "latency_sec": 11.9,
+  "itinerary": {
+    "days": [
+      {
+        "day": 1,
+        "title": "Ancient Rome and Monti",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Colosseum",
+            "description": "Explore the iconic ancient amphitheater, the largest ever built, and symbol of imperial Rome.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Late Morning",
+            "name": "Roman Forum and Palatine Hill",
+            "description": "Walk among the ruins of government buildings, temples, and the birthplace of the city.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Trajan's Market",
+            "description": "Visit the world's oldest multi-level shopping mall and administrative offices of ancient Rome.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Rione Monti Dining",
+            "description": "Stroll through Rome's bohemian neighborhood and enjoy traditional Roman pasta like Cacio e Pepe at a local trattoria.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Baroque Masterpieces and Centro Storico",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Pantheon",
+            "description": "Marvel at the architectural wonder of the ancient temple with its famous unreinforced concrete dome.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Late Morning",
+            "name": "Trevi Fountain and Piazza Navona",
+            "description": "Throw a coin into the famous Baroque fountain and admire Bernini's fountains in Piazza Navona.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Campo de' Fiori Market",
+            "description": "Experience the vibrant historic piazza market and sample local cheeses, cured meats, and street food.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Jewish Ghetto Food Tour",
+            "description": "Explore the historic Jewish Ghetto and dine on traditional specialties like Carciofi alla Giudia (Jewish-style artichokes).",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Vatican City and Prati",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Vatican Museums and Sistine Chapel",
+            "description": "Discover centuries of art collected by the popes and view Michelangelo's breathtaking ceiling frescoes.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Late Morning",
+            "name": "St. Peter's Basilica",
+            "description": "Step inside one of the world's holiest Catholic shrines to view Michelangelo's Pieta and the grand dome.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Castel Sant'Angelo",
+            "description": "Walk across the bridge adorned with angel statues and tour Hadrian's majestic mausoleum.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Prati Neighborhood Dinner",
+            "description": "Conclude your Roman journey with a refined dinner featuring authentic Roman pizza and gelato near the Tiber River.",
+            "estimated_cost": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "lines": [
+      {
+        "category": "accommodation",
+        "description": "Central Rome hotel room per night (2 x 170 EUR)",
+        "amount": 340.0,
+        "currency": "EUR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "food",
+        "description": "Daily food and dining allowance per person (6 x 90 EUR)",
+        "amount": 540.0,
+        "currency": "EUR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "transport",
+        "description": "Public transit and walking tours per person daily (6 x 15 EUR)",
+        "amount": 90.0,
+        "currency": "EUR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Colosseum and Roman Forum entry ticket per person (2 x 24 EUR)",
+        "amount": 48.0,
+        "currency": "EUR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Vatican Museums and Sistine Chapel ticket per person (2 x 30 EUR)",
+        "amount": 60.0,
+        "currency": "EUR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "buffer",
+        "description": "10% contingency buffer",
+        "amount": 107.8,
+        "currency": "EUR",
+        "kind": "estimate",
+        "source": null
+      }
+    ],
+    "user_budget": 1500.0,
+    "currency": "EUR",
+    "warnings": []
+  },
+  "brief": null,
+  "notes": [],
+  "metrics": {
+    "completed": true,
+    "days_correct": true,
+    "pace_ok_share": 1.0,
+    "duplicate_activities": 0,
+    "grounded_share": null,
+    "total": 1185.8,
+    "within_budget": true,
+    "over_by_pct": 0.0,
+    "over_budget_flagged": null,
+    "budget_behaviour_ok": true,
+    "cost_lines": 5,
+    "sourced_share": 0.0,
+    "downgraded_lines": 0,
+    "reference_error_pct": null
+  }
+}

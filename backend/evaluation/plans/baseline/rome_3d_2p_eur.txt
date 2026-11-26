@@ -1,0 +1,27 @@
+CASE: rome_3d_2p_eur   CONFIG: baseline   STATUS: awaiting_approval
+Request: Rome, 3 days, 2 traveller(s), budget 1500 EUR, interests: history, food
+
+Day 1: Ancient Rome and Monti
+   Morning    Colosseum  - Explore the iconic ancient amphitheater, the largest ever built, and symbol of imperial Rome.
+   Late Morning Roman Forum and Palatine Hill  - Walk among the ruins of government buildings, temples, and the birthplace of the city.
+   Afternoon  Trajan's Market  - Visit the world's oldest multi-level shopping mall and administrative offices of ancient Rome.
+   Evening    Rione Monti Dining  - Stroll through Rome's bohemian neighborhood and enjoy traditional Roman pasta like Cacio e Pepe at a local trattoria.
+Day 2: Baroque Masterpieces and Centro Storico
+   Morning    Pantheon  - Marvel at the architectural wonder of the ancient temple with its famous unreinforced concrete dome.
+   Late Morning Trevi Fountain and Piazza Navona  - Throw a coin into the famous Baroque fountain and admire Bernini's fountains in Piazza Navona.
+   Afternoon  Campo de' Fiori Market  - Experience the vibrant historic piazza market and sample local cheeses, cured meats, and street food.
+   Evening    Jewish Ghetto Food Tour  - Explore the historic Jewish Ghetto and dine on traditional specialties like Carciofi alla Giudia (Jewish-style artichokes).
+Day 3: Vatican City and Prati
+   Morning    Vatican Museums and Sistine Chapel  - Discover centuries of art collected by the popes and view Michelangelo's breathtaking ceiling frescoes.
+   Late Morning St. Peter's Basilica  - Step inside one of the world's holiest Catholic shrines to view Michelangelo's Pieta and the grand dome.
+   Afternoon  Castel Sant'Angelo  - Walk across the bridge adorned with angel statues and tour Hadrian's majestic mausoleum.
+   Evening    Prati Neighborhood Dinner  - Conclude your Roman journey with a refined dinner featuring authentic Roman pizza and gelato near the Tiber River.
+
+BUDGET
+   accommodation      340.00 EUR [estimate] Central Rome hotel room per night (2 x 170 EUR) 
+   food               540.00 EUR [estimate] Daily food and dining allowance per person (6 x 90 EUR) 
+   transport           90.00 EUR [estimate] Public transit and walking tours per person daily (6 x 15 EUR) 
+   activities          48.00 EUR [estimate] Colosseum and Roman Forum entry ticket per person (2 x 24 EUR) 
+   activities          60.00 EUR [estimate] Vatican Museums and Sistine Chapel ticket per person (2 x 30 EUR) 
+   buffer             107.80 EUR [estimate] 10% contingency buffer 
+   TOTAL 1185.80 vs budget 1500

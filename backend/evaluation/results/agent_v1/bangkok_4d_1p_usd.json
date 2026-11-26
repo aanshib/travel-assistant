@@ -1,0 +1,229 @@
+{
+  "case": {
+    "id": "bangkok_4d_1p_usd",
+    "destination": "Bangkok",
+    "num_days": 4,
+    "travelers": 1,
+    "budget": 300,
+    "currency": "USD",
+    "interests": [
+      "food",
+      "temples"
+    ],
+    "pace": "moderate",
+    "expected_feasible": true,
+    "reference_total": null,
+    "note": "Cheap destination, low budget"
+  },
+  "config": "agent",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "awaiting_approval",
+  "error": null,
+  "latency_sec": 110.0,
+  "itinerary": {
+    "days": [
+      {
+        "day": 1,
+        "title": "Royal Temples",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Grand Palace",
+            "description": "Explore the magnificent palace complex, remembering to dress respectfully by covering your shoulders and knees.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in Rattanakosin",
+            "description": "Enjoy local food near the historic district.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Wat Phra Kaew",
+            "description": "Visit the Temple of the Emerald Buddha.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Riverside Temples",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Wat Pho",
+            "description": "Discover the temple of the Reclining Buddha.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch near Wat Pho",
+            "description": "Try local dishes near the riverside.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Wat Arun",
+            "description": "Cross the river to see the Temple of Dawn.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Culinary Exploration",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Jay Fai",
+            "description": "Experience world-renowned street food.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "River boats",
+            "description": "Use river boats to navigate the city and avoid heavy traffic congestion.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Chinatown and Night Market",
+        "activities": [
+          {
+            "time": "Evening",
+            "name": "Yaowarat (Chinatown)",
+            "description": "Visit curated food halls or night markets for authentic regional dishes.",
+            "estimated_cost": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "lines": [
+      {
+        "category": "accommodation",
+        "description": "Budget hotel room per night for 3 nights (3 x 30 USD)",
+        "amount": 90.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "food",
+        "description": "Food per person per day for 4 days (4 x 20 USD)",
+        "amount": 80.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "transport",
+        "description": "Local transport per person per day for 4 days (4 x 10 USD)",
+        "amount": 40.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Grand Palace entry fee (1 x 500 THB)",
+        "amount": 14.75,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Wat Pho entry fee (1 x 300 THB)",
+        "amount": 8.85,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Wat Arun entry fee (1 x 200 THB)",
+        "amount": 5.9,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "buffer",
+        "description": "10% contingency buffer",
+        "amount": 23.95,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      }
+    ],
+    "user_budget": 300.0,
+    "currency": "USD",
+    "warnings": []
+  },
+  "brief": {
+    "summary": "Bangkok is the capital and largest city of Thailand, serving as the nation's spiritual, cultural, political, and commercial center. With over eleven million inhabitants, it offers a vibrant mix of magnificent temples and palaces, authentic canals, bustling markets, opulent shopping malls, and a world-renowned food scene.",
+    "best_season": "The cool season, generally spanning from November to February, is considered the best time to visit Bangkok with pleasant weather and lower rainfall.",
+    "attractions": [
+      "Grand Palace",
+      "Wat Phra Kaew",
+      "Wat Pho",
+      "Wat Arun",
+      "Jay Fai",
+      "Yaowarat (Chinatown)"
+    ],
+    "local_tips": [
+      "Dress respectfully when visiting temples by covering your shoulders and knees.",
+      "Use the BTS Skytrain, MRT, and river boats to navigate the city and avoid heavy traffic congestion.",
+      "Try local street food and visit curated food halls or night markets for authentic regional dishes."
+    ],
+    "safety_notes": [
+      "Bangkok is generally considered a safe city for travelers, though you should remain aware of typical petty thefts like pickpocketing in crowded areas."
+    ],
+    "weather_note": "Temperatures in Bangkok are currently ranging from around 25°C to 36°C with low precipitation.",
+    "sources": [
+      {
+        "title": "Bangkok",
+        "url": "https://en.wikivoyage.org/wiki/Bangkok"
+      },
+      {
+        "title": "Open-Meteo Forecast API",
+        "url": "https://open-meteo.com"
+      },
+      {
+        "title": "Bangkok Travel Guide 2026 (Thailand) - Best Time, Safety & Tips",
+        "url": "https://tripdrafts.com/guides/bangkok"
+      },
+      {
+        "title": "Top Temples to Visit in Bangkok: 8 of the Best Wats - TripSavvy17 Iconic Temples in Bangkok Every Digital Nomad Must SeeBest Temples in Bangkok: 10 Wats, Fees and Opening HoursTop 10 Temples in Bangkok, Thailand - 2026",
+        "url": "https://www.tripsavvy.com/top-temples-to-visit-in-bangkok-4584396"
+      },
+      {
+        "title": "17 Best Street Food Spots in Bangkok (2026), Ranked",
+        "url": "https://www.visitthailandtoday.com/top-lists/best-street-food-bangkok"
+      }
+    ]
+  },
+  "notes": [],
+  "metrics": {
+    "completed": true,
+    "days_correct": true,
+    "pace_ok_share": 0.5,
+    "duplicate_activities": 0,
+    "grounded_share": 1.0,
+    "total": 263.45,
+    "within_budget": true,
+    "over_by_pct": 0.0,
+    "over_budget_flagged": null,
+    "budget_behaviour_ok": true,
+    "cost_lines": 6,
+    "sourced_share": 0.0,
+    "downgraded_lines": 0,
+    "reference_error_pct": null
+  }
+}

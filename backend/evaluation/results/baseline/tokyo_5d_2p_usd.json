@@ -1,0 +1,221 @@
+{
+  "case": {
+    "id": "tokyo_5d_2p_usd",
+    "destination": "Tokyo",
+    "num_days": 5,
+    "travelers": 2,
+    "budget": 2500,
+    "currency": "USD",
+    "interests": [
+      "food",
+      "culture"
+    ],
+    "pace": "moderate",
+    "expected_feasible": true,
+    "reference_total": null,
+    "note": "International, comfortable"
+  },
+  "config": "baseline",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "awaiting_approval",
+  "error": null,
+  "latency_sec": 10.4,
+  "itinerary": {
+    "days": [
+      {
+        "day": 1,
+        "title": "Historic Asakusa and Ueno Culture",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Senso-ji Temple",
+            "description": "Explore Tokyo's oldest and most significant Buddhist temple, walking through the iconic Kaminarimon Gate and Nakamise shopping street.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Ueno Park",
+            "description": "Stroll through Tokyo's spacious public park, known for its pleasant walking paths and historic shrines.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Ameyoko Shopping Street",
+            "description": "Experience a bustling open-air market street packed with food stalls, snacks, and local street culture.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Traditional Gardens and Electronics District",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Hamarikyu Gardens",
+            "description": "Enjoy a traditional Japanese landscape garden featuring tidal ponds fed by Tokyo Bay and a teahouse.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Tsukiji Outer Market",
+            "description": "Sample diverse street food, fresh seafood, and Japanese culinary specialties at the famous historic market alleys.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Akihabara Electric Town",
+            "description": "Discover the vibrant pop culture hub filled with multi-story electronics, anime merchandise, and retro arcades.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Imperial History and Fashion Hubs",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Imperial Palace East Gardens",
+            "description": "Walk through the beautifully maintained public gardens surrounding the inner grounds of the former Edo Castle.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Meiji Jingu Shrine",
+            "description": "Visit Tokyo's premier Shinto shrine, peacefully nestled within a dense forested park right beside the city center.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Takeshita Street and Harajuku",
+            "description": "Wander down the famous pedestrian street known for youth fashion, quirky boutiques, and sweet crepes.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Artistic Shibuya and Trendy Nakameguro",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Shibuya Crossing",
+            "description": "Experience the world's busiest pedestrian intersection and view it from the surrounding plaza and viewpoints.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Shibuya Sky",
+            "description": "Take in panoramic 360-degree open-air views of Tokyo's skyline from the rooftop observation deck.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Nakameguro Canal",
+            "description": "Relax along the scenic canal lined with stylish independent cafes, artisan shops, and local bistros.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "title": "Scenic Odaiba and Bay Views",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Miraikan (The National Museum of Emerging Science and Innovation)",
+            "description": "Explore interactive exhibits showcasing cutting-edge Japanese robotics, space exploration, and futuristic technology.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Odaiba Seaside Park",
+            "description": "Walk along the sandy artificial beach offering striking views of the Tokyo skyline and the Rainbow Bridge.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Toyosu Senkyoku Banrai",
+            "description": "Unwind at a newly opened Edo-themed dining and hot spring footbath facility overlooking Tokyo Bay.",
+            "estimated_cost": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "lines": [
+      {
+        "category": "accommodation",
+        "description": "Hotel accommodation in central Tokyo (per room per night) (4 x 150 USD)",
+        "amount": 600.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "food",
+        "description": "Daily food and dining allowance (per person per day) (10 x 65 USD)",
+        "amount": 650.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "transport",
+        "description": "Local trains and subway passes (per person per day) (10 x 15 USD)",
+        "amount": 150.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Shibuya Sky observation deck admission ticket (2 x 15 USD)",
+        "amount": 30.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Miraikan science museum admission ticket (2 x 10 USD)",
+        "amount": 20.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "buffer",
+        "description": "10% contingency buffer",
+        "amount": 145.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      }
+    ],
+    "user_budget": 2500.0,
+    "currency": "USD",
+    "warnings": []
+  },
+  "brief": null,
+  "notes": [],
+  "metrics": {
+    "completed": true,
+    "days_correct": true,
+    "pace_ok_share": 1.0,
+    "duplicate_activities": 0,
+    "grounded_share": null,
+    "total": 1595.0,
+    "within_budget": true,
+    "over_by_pct": 0.0,
+    "over_budget_flagged": null,
+    "budget_behaviour_ok": true,
+    "cost_lines": 5,
+    "sourced_share": 0.0,
+    "downgraded_lines": 0,
+    "reference_error_pct": null
+  }
+}

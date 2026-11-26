@@ -1,0 +1,32 @@
+CASE: tokyo_5d_2p_usd   CONFIG: baseline   STATUS: awaiting_approval
+Request: Tokyo, 5 days, 2 traveller(s), budget 2500 USD, interests: food, culture
+
+Day 1: Historic Asakusa and Ueno Culture
+   Morning    Senso-ji Temple  - Explore Tokyo's oldest and most significant Buddhist temple, walking through the iconic Kaminarimon Gate and Nakamise shopping street.
+   Afternoon  Ueno Park  - Stroll through Tokyo's spacious public park, known for its pleasant walking paths and historic shrines.
+   Evening    Ameyoko Shopping Street  - Experience a bustling open-air market street packed with food stalls, snacks, and local street culture.
+Day 2: Traditional Gardens and Electronics District
+   Morning    Hamarikyu Gardens  - Enjoy a traditional Japanese landscape garden featuring tidal ponds fed by Tokyo Bay and a teahouse.
+   Afternoon  Tsukiji Outer Market  - Sample diverse street food, fresh seafood, and Japanese culinary specialties at the famous historic market alleys.
+   Evening    Akihabara Electric Town  - Discover the vibrant pop culture hub filled with multi-story electronics, anime merchandise, and retro arcades.
+Day 3: Imperial History and Fashion Hubs
+   Morning    Imperial Palace East Gardens  - Walk through the beautifully maintained public gardens surrounding the inner grounds of the former Edo Castle.
+   Afternoon  Meiji Jingu Shrine  - Visit Tokyo's premier Shinto shrine, peacefully nestled within a dense forested park right beside the city center.
+   Evening    Takeshita Street and Harajuku  - Wander down the famous pedestrian street known for youth fashion, quirky boutiques, and sweet crepes.
+Day 4: Artistic Shibuya and Trendy Nakameguro
+   Morning    Shibuya Crossing  - Experience the world's busiest pedestrian intersection and view it from the surrounding plaza and viewpoints.
+   Afternoon  Shibuya Sky  - Take in panoramic 360-degree open-air views of Tokyo's skyline from the rooftop observation deck.
+   Evening    Nakameguro Canal  - Relax along the scenic canal lined with stylish independent cafes, artisan shops, and local bistros.
+Day 5: Scenic Odaiba and Bay Views
+   Morning    Miraikan (The National Museum of Emerging Science and Innovation)  - Explore interactive exhibits showcasing cutting-edge Japanese robotics, space exploration, and futuristic technology.
+   Afternoon  Odaiba Seaside Park  - Walk along the sandy artificial beach offering striking views of the Tokyo skyline and the Rainbow Bridge.
+   Evening    Toyosu Senkyoku Banrai  - Unwind at a newly opened Edo-themed dining and hot spring footbath facility overlooking Tokyo Bay.
+
+BUDGET
+   accommodation      600.00 USD [estimate] Hotel accommodation in central Tokyo (per room per night) (4 x 150 USD) 
+   food               650.00 USD [estimate] Daily food and dining allowance (per person per day) (10 x 65 USD) 
+   transport          150.00 USD [estimate] Local trains and subway passes (per person per day) (10 x 15 USD) 
+   activities          30.00 USD [estimate] Shibuya Sky observation deck admission ticket (2 x 15 USD) 
+   activities          20.00 USD [estimate] Miraikan science museum admission ticket (2 x 10 USD) 
+   buffer             145.00 USD [estimate] 10% contingency buffer 
+   TOTAL 1595.00 vs budget 2500

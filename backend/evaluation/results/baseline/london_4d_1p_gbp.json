@@ -1,0 +1,197 @@
+{
+  "case": {
+    "id": "london_4d_1p_gbp",
+    "destination": "London",
+    "num_days": 4,
+    "travelers": 1,
+    "budget": 1200,
+    "currency": "GBP",
+    "interests": [
+      "museums",
+      "history"
+    ],
+    "pace": "moderate",
+    "expected_feasible": true,
+    "reference_total": null,
+    "note": "GBP currency"
+  },
+  "config": "baseline",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "awaiting_approval",
+  "error": null,
+  "latency_sec": 13.2,
+  "itinerary": {
+    "days": [
+      {
+        "day": 1,
+        "title": "Royal History and Political Heart",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Westminster Abbey",
+            "description": "Explore the historic site of royal coronations and weddings, holding over a thousand years of British history.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Churchill War Rooms",
+            "description": "Step underground into the secret wartime bunker where Winston Churchill and his cabinet directed WWII.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Late Afternoon",
+            "name": "St. James's Park",
+            "description": "Stroll through London's oldest royal park leading toward Buckingham Palace.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Ancient Treasures and River Views",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "The British Museum",
+            "description": "Discover a vast collection of world art and artifacts, including the Rosetta Stone and Egyptian mummies.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "The National Gallery",
+            "description": "View masterpieces of European painting from the 13th to the 19th centuries in Trafalgar Square.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "South Bank Walk",
+            "description": "Walk along the Thames from the London Eye to the South Bank for iconic views of the illuminated city.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Maritime Heritage and Royal Borough",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Tower of London",
+            "description": "Discover nearly a thousand years of fortress history, royal imprisonment, and the dazzling Crown Jewels.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Tower Bridge Exhibition",
+            "description": "Walk across the high-level glass floor walkways and explore the historic Victorian engine rooms.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Late Afternoon",
+            "name": "HMS Belfast",
+            "description": "Step aboard the historic Royal Navy light cruiser moored permanently on the River Thames.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Science, Nature, and South Kensington",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Natural History Museum",
+            "description": "Marvel at dinosaur skeletons, the iconic Hintze Hall, and vast natural science collections in a stunning Romanesque building.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Science Museum",
+            "description": "Immerse yourself in historic scientific achievements, interactive galleries, and technological innovations.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Late Afternoon",
+            "name": "Victoria and Albert Museum",
+            "description": "Browse the world's leading museum of art, design, and performance with extensive historical decorative arts.",
+            "estimated_cost": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "lines": [
+      {
+        "category": "accommodation",
+        "description": "Central London hotel room per night (3 x 220 GBP)",
+        "amount": 660.0,
+        "currency": "GBP",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "food",
+        "description": "Daily food and dining allowance per person (4 x 65 GBP)",
+        "amount": 260.0,
+        "currency": "GBP",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "transport",
+        "description": "Daily public transit and Oyster card allowance per person (4 x 15 GBP)",
+        "amount": 60.0,
+        "currency": "GBP",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Tower of London admission ticket (1 x 35 GBP)",
+        "amount": 35.0,
+        "currency": "GBP",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Churchill War Rooms admission ticket (1 x 30 GBP)",
+        "amount": 30.0,
+        "currency": "GBP",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "buffer",
+        "description": "10% contingency buffer",
+        "amount": 104.5,
+        "currency": "GBP",
+        "kind": "estimate",
+        "source": null
+      }
+    ],
+    "user_budget": 1200.0,
+    "currency": "GBP",
+    "warnings": []
+  },
+  "brief": null,
+  "notes": [],
+  "metrics": {
+    "completed": true,
+    "days_correct": true,
+    "pace_ok_share": 1.0,
+    "duplicate_activities": 0,
+    "grounded_share": null,
+    "total": 1149.5,
+    "within_budget": true,
+    "over_by_pct": 0.0,
+    "over_budget_flagged": null,
+    "budget_behaviour_ok": true,
+    "cost_lines": 5,
+    "sourced_share": 0.0,
+    "downgraded_lines": 0,
+    "reference_error_pct": null
+  }
+}

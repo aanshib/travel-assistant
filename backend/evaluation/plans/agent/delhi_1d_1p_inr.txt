@@ -1,0 +1,18 @@
+CASE: delhi_1d_1p_inr   CONFIG: agent   STATUS: awaiting_approval
+Request: Delhi, 1 days, 1 traveller(s), budget 3000 INR, interests: heritage, food
+
+Day 1: Historic Delhi Heritage and Food Tour
+   Morning    Red Fort  - Begin your packed day exploring the magnificent historic Red Fort, a striking example of Delhi's imperial heritage.
+   Late Morning Jama Masjid  - Visit the majestic Jama Masjid nearby, experiencing the rich history and architecture of the area.
+   Lunch      Chandni Chowk  - Explore the narrow alleys of Chandni Chowk for traditional food and heritage sights.
+   Early Afternoon Feroz Shah Kotla  - Continue your heritage tour with a visit to the historic site of Feroz Shah Kotla.
+   Late Afternoon Raj Ghat  - Pay your respects at the peaceful memorial site of Raj Ghat along the Yamuna River.
+   Evening    National Museum  - Conclude your day with an indoor museum experience exploring a wide array of historic sites and cultural artifacts.
+
+BUDGET
+   accommodation      792.00 INR [sourced] Budget hotel room for 1 night (1 x 792 INR) https://www.makemytrip.com/hotels/budget-hotels-in-delhi.html
+   food               800.00 INR [estimate] Food per person per day (1 x 800 INR) 
+   transport          300.00 INR [estimate] Local transport per person per day (1 x 300 INR) 
+   activities          20.00 INR [sourced] National Museum entry fee (1 x 20 INR) https://nationalmuseumindia.gov.in/en/plan-your-visit
+   buffer             191.20 INR [estimate] 10% contingency buffer 
+   TOTAL 2103.20 vs budget 3000

@@ -1,0 +1,190 @@
+{
+  "case": {
+    "id": "hampi_3d_2p_inr",
+    "destination": "Hampi",
+    "num_days": 3,
+    "travelers": 2,
+    "budget": 15000,
+    "currency": "INR",
+    "interests": [
+      "heritage"
+    ],
+    "pace": "moderate",
+    "expected_feasible": true,
+    "reference_total": null,
+    "note": "Small town, little web coverage"
+  },
+  "config": "baseline",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "awaiting_approval",
+  "error": null,
+  "latency_sec": 7.5,
+  "itinerary": {
+    "days": [
+      {
+        "day": 1,
+        "title": "Royal Center & Core Temples",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Virupaksha Temple",
+            "description": "Explore the oldest functioning temple in Hampi, dedicated to Lord Shiva, featuring towering gopurams and intricate stone carvings.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Late Morning",
+            "name": "Hemakuta Hill Temple Complex",
+            "description": "Walk up the scenic hill dotted with numerous early medieval shrines, offering panoramic views of the surrounding ruins and boulder-strewn landscape.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Krishna Temple Complex",
+            "description": "Visit the majestic temple built by King Krishnadevaraya, notable for its grand courtyard and detailed carvings depicting military campaigns.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Late Afternoon",
+            "name": "Lotus Mahal and Elephant Stables",
+            "description": "Tour the Indo-Islamic architectural marvels within the Royal Enclosure, showcasing arched pavilions and domed housing for the royal elephants.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Iconic Monuments & River Crossing",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Vittala Temple Complex",
+            "description": "Witness Hampi's architectural pinnacle featuring the iconic stone chariot and legendary musical pillars that produce melodic tones.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Late Morning",
+            "name": "King's Balance and Vittala Bazaar",
+            "description": "Stroll down the ancient marketplace ruins and see the ornate stone balance used for weighing kings against precious commodities.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Hampi Coracle Ride Across Tungabhadra River",
+            "description": "Experience a traditional circular basket-boat ride across the scenic Tungabhadra river to reach the northern heritage zones.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Late Afternoon",
+            "name": "Achyutaraya Temple",
+            "description": "Explore the magnificent yet less-crowded temple nestled in a valley between Matanga and Sanga hills, dedicated to Lord Tiruvengalanatha.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Hills, Boulders & Ancient Bazaars",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Matanga Hill Sunrise Viewpoint",
+            "description": "Climb to Hampi's highest point for a breathtaking panoramic view of the entire UNESCO heritage site, ancient ruins, and river bends.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Late Morning",
+            "name": "Underground Temple",
+            "description": "Descend into one of Hampi's oldest subterranean shrines, partially submerged and surrounded by quiet lawns and massive pillars.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Hazara Rama Temple",
+            "description": "Examine the exquisite bas-relief murals carved on the inner and outer walls depicting epic scenes from the Ramayana.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Late Afternoon",
+            "name": "Queen's Bath",
+            "description": "Inspect the ornate royal bathing pavilion featuring a sunken central pool, decorated balconies, and remnants of intricate aqueduct systems.",
+            "estimated_cost": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "lines": [
+      {
+        "category": "accommodation",
+        "description": "Standard heritage guesthouse room per night (2 x 1800 INR)",
+        "amount": 3600.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "food",
+        "description": "Local South Indian meals and refreshments per person per day (6 x 600 INR)",
+        "amount": 3600.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "transport",
+        "description": "Bicycle rental and local auto-rickshaw hire per person per day (6 x 400 INR)",
+        "amount": 2400.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Main monument complex entry ticket (ASI heritage site pass) (2 x 40 INR)",
+        "amount": 80.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Traditional Tungabhadra river coracle boat crossing fee (2 x 300 INR)",
+        "amount": 600.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "buffer",
+        "description": "10% contingency buffer",
+        "amount": 1028.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      }
+    ],
+    "user_budget": 15000.0,
+    "currency": "INR",
+    "warnings": []
+  },
+  "brief": null,
+  "notes": [],
+  "metrics": {
+    "completed": true,
+    "days_correct": true,
+    "pace_ok_share": 1.0,
+    "duplicate_activities": 0,
+    "grounded_share": null,
+    "total": 11308.0,
+    "within_budget": true,
+    "over_by_pct": 0.0,
+    "over_budget_flagged": null,
+    "budget_behaviour_ok": true,
+    "cost_lines": 5,
+    "sourced_share": 0.0,
+    "downgraded_lines": 0,
+    "reference_error_pct": null
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "case": {
+    "id": "paris_3d_1p_usd_tight",
+    "destination": "Paris",
+    "num_days": 3,
+    "travelers": 1,
+    "budget": 300,
+    "currency": "USD",
+    "interests": [
+      "museums"
+    ],
+    "pace": "moderate",
+    "expected_feasible": null,
+    "reference_total": null,
+    "note": "Expensive city, tight budget"
+  },
+  "config": "agent",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "awaiting_approval",
+  "error": null,
+  "latency_sec": 188.1,
+  "itinerary": {
+    "days": [
+      {
+        "day": 1,
+        "title": "Museum and Central Paris",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Louvre",
+            "description": "Explore the world-famous museum and its historic collections.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in 1st arrondissement",
+            "description": "Enjoy lunch near the central district.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Notre-Dame de Paris",
+            "description": "Visit the historic cathedral and surrounding area.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Monuments and Iconic Sights",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Eiffel Tower",
+            "description": "View the iconic landmark of Paris.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch near Eiffel Tower",
+            "description": "Eat lunch close to the monument.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Arc de Triomphe",
+            "description": "Visit the famous triumphal arch at the top of the Champs-Élysées.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Northern Heights",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Basilique du Sacré-Cœur",
+            "description": "Explore the stunning basilica located high in the district.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in the area",
+            "description": "Lunch around the northern districts.",
+            "estimated_cost": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "lines": [
+      {
+        "category": "accommodation",
+        "description": "Hostel dorm bed per night (2 x 25 EUR)",
+        "amount": 54.95,
+        "currency": "USD",
+        "kind": "sourced",
+        "source": {
+          "title": "How Much Does Staying In A Hostel In Paris Cost - TouristSecrets",
+          "url": "https://www.touristsecrets.com/destinations/europe/france/how-much-does-staying-in-a-hostel-in-paris-cost/"
+        }
+      },
+      {
+        "category": "food",
+        "description": "Cheap local food and meals per day (3 x 30 EUR)",
+        "amount": 98.91,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "transport",
+        "description": "Local public transport per day (3 x 10 EUR)",
+        "amount": 32.97,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Louvre Museum entry (1 x 22 EUR)",
+        "amount": 24.18,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Eiffel Tower entry (1 x 35 EUR)",
+        "amount": 38.46,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "buffer",
+        "description": "10% contingency buffer",
+        "amount": 24.95,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      }
+    ],
+    "user_budget": 300.0,
+    "currency": "USD",
+    "warnings": []
+  },
+  "brief": {
+    "summary": "Paris, the cosmopolitan capital of France, has the reputation of being the most beautiful and romantic of all cities, brimming with historic associations and remaining vastly influential in the realms of culture, art, fashion, food and design.",
+    "best_season": "May and September are excellent picks, offering good weather, manageable crowds, and a city running at full energy.",
+    "attractions": [
+      "Louvre",
+      "Eiffel Tower",
+      "Arc de Triomphe",
+      "Notre-Dame de Paris",
+      "Basilique du Sacré-Cœur"
+    ],
+    "local_tips": [
+      "The city of Paris is divided into 20 districts called arrondissements, numbered from 1 to 20 in a clockwise spiral from the centre."
+    ],
+    "safety_notes": [
+      "No safety information found in sources"
+    ],
+    "weather_note": "Current 7-day forecast indicates temperatures ranging from a low of -1.9°C to a high of 9°C with occasional rain.",
+    "sources": [
+      {
+        "title": "Paris",
+        "url": "https://en.wikivoyage.org/wiki/Paris"
+      },
+      {
+        "title": "Best Time to Visit Paris: Month-by-Month Guide (2026)",
+        "url": "https://parisvibes.org/best-time-to-visit-paris/"
+      },
+      {
+        "title": "Best Time To Visit Paris - A Month By Month Guide",
+        "url": "https://lesfrenchiestravel.com/paris-month-by-month/"
+      },
+      {
+        "title": "Best Time to Visit Paris By Month & Season - Roaming ParisBest Time to Visit Paris | Recommendations, Tips, WarningsBest Time to Visit Paris: Season-by-Season Guide (2026)Best Time to Visit Paris by Month: Weather & Prices (2026)When is the Best Time to Visit Paris? Breakdown by Season",
+        "url": "https://www.roamingparis.com/best-time-to-visit-paris/"
+      },
+      {
+        "title": "Best Time to Visit Paris | Recommendations, Tips, Warnings",
+        "url": "https://www.parisdiscoveryguide.com/when-to-visit-by-season.html"
+      },
+      {
+        "title": "Best Time to Visit Paris: Season-by-Season Guide (2026)",
+        "url": "https://www.paristourism.org/best-time-to-visit-paris/"
+      },
+      {
+        "title": "Open-Meteo Forecast API",
+        "url": "https://open-meteo.com"
+      }
+    ]
+  },
+  "notes": [],
+  "metrics": {
+    "completed": true,
+    "days_correct": true,
+    "pace_ok_share": 0.667,
+    "duplicate_activities": 0,
+    "grounded_share": 1.0,
+    "total": 274.42,
+    "within_budget": true,
+    "over_by_pct": 0.0,
+    "over_budget_flagged": null,
+    "budget_behaviour_ok": true,
+    "cost_lines": 5,
+    "sourced_share": 0.2,
+    "downgraded_lines": 0,
+    "reference_error_pct": null
+  }
+}

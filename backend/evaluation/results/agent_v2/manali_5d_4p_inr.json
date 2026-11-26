@@ -1,0 +1,326 @@
+{
+  "case": {
+    "id": "manali_5d_4p_inr",
+    "destination": "Manali",
+    "num_days": 5,
+    "travelers": 4,
+    "budget": 50000,
+    "currency": "INR",
+    "interests": [
+      "mountains",
+      "adventure"
+    ],
+    "pace": "moderate",
+    "expected_feasible": null,
+    "reference_total": null,
+    "note": "Hill station, group of 4, borderline"
+  },
+  "config": "agent",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "awaiting_approval",
+  "error": null,
+  "latency_sec": 142.3,
+  "itinerary": {
+    "days": [
+      {
+        "day": 1,
+        "title": "Town Exploration and Heritage",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Hadimba Temple",
+            "description": "Visit the historic wooden pagoda temple nestled in the dense Dhungri Van Vihar forest.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Mall Road Manali",
+            "description": "Enjoy lunch in the bustling central hub of Manali.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Old Manali",
+            "description": "Explore the charming village lanes, traditional houses, and rustic vibe of Old Manali.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Valleys and Waterfalls",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Solang Valley",
+            "description": "Engage in thrilling adventure activities amidst majestic mountain landscapes.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Solang Valley area",
+            "description": "Lunch near the scenic adventure valley.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Jogini Waterfall",
+            "description": "Take a refreshing nature walk and hike to the picturesque waterfall.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Jogini Temple",
+            "description": "Visit the sacred temple near the waterfall area.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "High Passes and Engineering Marvels",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Rohtang Pass",
+            "description": "Venture to the high-altitude mountain pass for breathtaking snow-covered landscapes and mountain vistas.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Gulaba",
+            "description": "Stop for lunch amidst the stunning snow landscapes and scenic beauty of Gulaba.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Atal Tunnel",
+            "description": "Experience the remarkable high-altitude engineering tunnel through the mountains.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Vashisht Hot Water Springs",
+            "description": "Relax and unwind in the natural therapeutic hot water springs.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Alpine Lakes and Wilderness Adventure",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Bhrigu Lake",
+            "description": "Embark on an exhilarating high-altitude trek to the breathtaking alpine lake.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Bhrigu Lake trail",
+            "description": "Enjoy a packed lunch along the trekking trail.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Beas Kund",
+            "description": "Continue the high-altitude mountain adventure to the source of the Beas River.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "title": "Expeditions and Mountain Passes",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Hampta Pass",
+            "description": "Explore the dramatic valley-crossing route known for its stunning mountain scenery.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Hampta Pass area",
+            "description": "Lunch amidst the high-altitude wilderness.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Chandrakhani Pass",
+            "description": "Take in panoramic views of the Kullu Valley and surrounding peaks.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Mount Friendship Peak",
+            "description": "Admire the majestic views and grandeur of this legendary mountaineering peak.",
+            "estimated_cost": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "lines": [
+      {
+        "category": "accommodation",
+        "description": "Budget hotel room per night (8 x 1200 INR)",
+        "amount": 9600.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "food",
+        "description": "Meals and daily food expenses per person per day (20 x 600 INR)",
+        "amount": 12000.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "transport",
+        "description": "Local transport per person per day (20 x 500 INR)",
+        "amount": 10000.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Solang Valley activity permit or entry fee (4 x 500 INR)",
+        "amount": 2000.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "buffer",
+        "description": "10% contingency buffer",
+        "amount": 3360.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      }
+    ],
+    "user_budget": 50000.0,
+    "currency": "INR",
+    "warnings": []
+  },
+  "brief": {
+    "summary": "Manali is a stunning hill station nestled at the northern end of the Kullu Valley in Himachal Pradesh, India, standing at an elevation of 2,050 m (6,398 ft) along the Beas River. Famous for its majestic mountains, snow-covered landscapes, and proximity to high-altitude passes like Rohtang Pass, it serves as a premier destination for trekkers, adventurers, and nature lovers.",
+    "best_season": "October to March for snow and winter experiences, and May to October for pleasant weather and trekking accessibility.",
+    "attractions": [
+      "Beas Kund",
+      "Chandrakhani Pass",
+      "Rohtang Pass",
+      "Atal Tunnel",
+      "Solang Valley",
+      "Mount Friendship Peak",
+      "Bhrigu Lake",
+      "Gulaba",
+      "Jogini Waterfall",
+      "Hadimba Temple",
+      "Vashisht Hot Water Springs",
+      "Old Manali",
+      "Mall Road Manali",
+      "Jogini Temple",
+      "Hampta Pass"
+    ],
+    "local_tips": [
+      "Check live status of Rohtang Pass and Atal Tunnel before planning travel.",
+      "Pack adequate warm clothing as winter temperatures can range between -15 and -5 °C.",
+      "Acclimatize properly when undertaking high-altitude treks like Bhrigu Lake or Friendship Peak."
+    ],
+    "safety_notes": [
+      "Monitor weather conditions closely during monsoon and winter months to avoid landslide or heavy snow risks on mountain roads."
+    ],
+    "weather_note": "Temperatures over the forecast period range from a minimum around 20.5 °C to a maximum of 29.4 °C with intermittent rain showers.",
+    "sources": [
+      {
+        "title": "Manali",
+        "url": "https://en.wikivoyage.org/wiki/Manali"
+      },
+      {
+        "title": "Open-Meteo Forecast API",
+        "url": "https://open-meteo.com"
+      },
+      {
+        "title": "Best Time to Visit Manali: Complete Season-by-Season Guide ...",
+        "url": "https://indiantravelling.info/article/best-time-to-visit-manali-a-season-by-season-breakdown"
+      },
+      {
+        "title": "Best Time to Visit Manali | Month-by-Month Travel Guide",
+        "url": "https://www.authenticjourneysindia.com/best-time-to-visit-manali-month-by-month-travel-guide/"
+      },
+      {
+        "title": "Best Time to Visit Manali with Seasonal Travel Safety Tips",
+        "url": "https://www.tripgurugo.com/best-time-to-visit-manali-travel-safety-tips/"
+      },
+      {
+        "title": "Best Time to Visit Manali Season-Wise Travel Guide",
+        "url": "https://www.trekyaari.com/blogs/best-time-to-visit-manali-season-guide"
+      },
+      {
+        "title": "Best Time to Visit Manali: Season-by-Season Guide",
+        "url": "https://northhimalayan.com/best-time-to-visit-manali-season-guide/"
+      },
+      {
+        "title": "11 Best Treks in Manali for True Adventure Seekers",
+        "url": "https://himalayanoutback.com/best-treks-in-manali/"
+      },
+      {
+        "title": "12 Best Treks In Manali - Complete Trekking Guide For Manali ...",
+        "url": "https://wanderon.in/blogs/best-treks-in-manali"
+      },
+      {
+        "title": "20 Best Adventure Activities In Manali 2026 - WanderOn",
+        "url": "https://wanderon.in/blogs/adventure-activities-in-manali"
+      },
+      {
+        "title": "Top 15 Things to Do in Manali, India - Manali Attractions",
+        "url": "https://www.tripadvisor.com/Attractions-g297618-Activities-Manali_Kullu_District_Himachal_Pradesh.html"
+      },
+      {
+        "title": "Trekking in Manali 2026: 16 Best Treks & Hiking Trails",
+        "url": "https://traveltriangle.com/blog/trekking-in-manali/"
+      },
+      {
+        "title": "THE 10 BEST Restaurants in Manali (Updated November 2026)",
+        "url": "https://www.tripadvisor.in/Restaurants-g297618-Manali_Kullu_District_Himachal_Pradesh.html"
+      },
+      {
+        "title": "10 Best Local Food In Manali: Complete Guide for Foodies",
+        "url": "https://wanderon.in/blogs/best-local-food-in-manali"
+      },
+      {
+        "title": "Best Restaurants in Manali, Manali - Food Restaurants Nearby",
+        "url": "https://www.justdial.com/Manali/Restaurants/nct-10408936"
+      },
+      {
+        "title": "THE 10 BEST Restaurants in Manali Tourism Area - Tripadvisor",
+        "url": "https://www.tripadvisor.com/Restaurants-g12290659-Manali_Tourism_Area_Himachal_Pradesh.html"
+      }
+    ]
+  },
+  "notes": [],
+  "metrics": {
+    "completed": true,
+    "days_correct": true,
+    "pace_ok_share": 1.0,
+    "duplicate_activities": 0,
+    "grounded_share": 1.0,
+    "total": 36960.0,
+    "within_budget": true,
+    "over_by_pct": 0.0,
+    "over_budget_flagged": null,
+    "budget_behaviour_ok": true,
+    "cost_lines": 4,
+    "sourced_share": 0.0,
+    "downgraded_lines": 0,
+    "reference_error_pct": null
+  }
+}

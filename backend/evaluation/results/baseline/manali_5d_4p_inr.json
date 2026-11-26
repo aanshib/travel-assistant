@@ -1,0 +1,44 @@
+{
+  "case": {
+    "id": "manali_5d_4p_inr",
+    "destination": "Manali",
+    "num_days": 5,
+    "travelers": 4,
+    "budget": 50000,
+    "currency": "INR",
+    "interests": [
+      "mountains",
+      "adventure"
+    ],
+    "pace": "moderate",
+    "expected_feasible": null,
+    "reference_total": null,
+    "note": "Hill station, group of 4, borderline"
+  },
+  "config": "baseline",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "failed",
+  "error": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+  "latency_sec": 7.8,
+  "itinerary": null,
+  "budget": null,
+  "brief": null,
+  "notes": [],
+  "metrics": {
+    "completed": false,
+    "days_correct": false,
+    "pace_ok_share": null,
+    "duplicate_activities": null,
+    "grounded_share": null,
+    "total": null,
+    "within_budget": null,
+    "over_by_pct": null,
+    "over_budget_flagged": null,
+    "budget_behaviour_ok": null,
+    "cost_lines": null,
+    "sourced_share": null,
+    "downgraded_lines": null,
+    "reference_error_pct": null
+  }
+}

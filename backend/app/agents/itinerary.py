@@ -6,6 +6,8 @@ from app.schemas.trip import TripRequest, DestinationBrief, Itinerary
 from app.agents.crew_tools import distance_tool
 
 ACTIVITIES_PER_DAY = {"relaxed": "2-3", "moderate": "3-4", "packed": "5-6"}
+PACE_RANGE = {"relaxed": (2, 3), "moderate": (3, 4), "packed": (5, 6)}
+MAX_ATTEMPTS = 2
 
 
 def build_itinerary_agent(llm) -> Agent:
@@ -57,21 +59,42 @@ def build_itinerary_task(agent: Agent, req: TripRequest, brief: DestinationBrief
     )
 
 
+def validate_itinerary(it: Itinerary, req: TripRequest) -> list:
+    """Return a list of problems (empty = fine). Pure code, no LLM."""
+    problems = []
+    if len(it.days) != req.num_days:
+        problems.append(f"it has {len(it.days)} days but exactly {req.num_days} are required")
+    lo, hi = PACE_RANGE[req.pace.value]
+    bad = [d.day for d in it.days if not lo <= len(d.activities) <= hi]
+    if bad:
+        problems.append(f"days {bad} must each have {lo}-{hi} activities ({req.pace.value} pace)")
+    names = [a.name.lower().strip() for d in it.days for a in d.activities]
+    dupes = sorted({n for n in names if names.count(n) > 1})
+    if dupes:
+        problems.append(f"these places are repeated, use each place only once: {dupes}")
+    return problems
+
+
 def run_itinerary(req: TripRequest, brief: DestinationBrief, feedback: str = "") -> Itinerary:
     llm = get_llm()
-    agent = build_itinerary_agent(llm)
-    task = build_itinerary_task(agent, req, brief, feedback)
-    crew = Crew(agents=[agent], tasks=[task], process=Process.sequential, verbose=True)
-    result = crew.kickoff()
-    it = result.pydantic
-    if it is None:
-        raise RuntimeError("Itinerary agent did not return a valid itinerary")
-    if len(it.days) != req.num_days:
-        raise RuntimeError(
-            f"Itinerary has {len(it.days)} days but {req.num_days} were requested"
-        )
-    names = [a.name.lower().strip() for d in it.days for a in d.activities]
-    dupes = {n for n in names if names.count(n) > 1}
-    if dupes:
-        print(f"[warning] repeated activities in itinerary: {sorted(dupes)}")
-    return it
+    best, best_problems = None, None
+    fb = feedback
+    for attempt in range(1, MAX_ATTEMPTS + 1):
+        agent = build_itinerary_agent(llm)
+        task = build_itinerary_task(agent, req, brief, fb)
+        crew = Crew(agents=[agent], tasks=[task], process=Process.sequential, verbose=True)
+        it = crew.kickoff().pydantic
+        if it is None:
+            problems = ["the itinerary was not valid"]
+        else:
+            problems = validate_itinerary(it, req)
+            if best is None or len(problems) < len(best_problems):
+                best, best_problems = it, problems
+        if not problems:
+            return it
+        print(f"[itinerary attempt {attempt}] problems: {problems}")
+        fb = (feedback + " " if feedback else "") + "Fix these problems from your previous try: " + "; ".join(problems)
+    if best is None or len(best.days) != req.num_days:
+        raise RuntimeError(f"Itinerary has the wrong number of days after {MAX_ATTEMPTS} attempts")
+    print(f"[warning] accepting itinerary with remaining problems: {best_problems}")
+    return best

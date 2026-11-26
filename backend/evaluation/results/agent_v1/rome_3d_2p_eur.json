@@ -1,0 +1,281 @@
+{
+  "case": {
+    "id": "rome_3d_2p_eur",
+    "destination": "Rome",
+    "num_days": 3,
+    "travelers": 2,
+    "budget": 1500,
+    "currency": "EUR",
+    "interests": [
+      "history",
+      "food"
+    ],
+    "pace": "moderate",
+    "expected_feasible": true,
+    "reference_total": null,
+    "note": "EUR currency"
+  },
+  "config": "agent",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "awaiting_approval",
+  "error": null,
+  "latency_sec": 192.2,
+  "itinerary": {
+    "days": [
+      {
+        "day": 1,
+        "title": "Ancient Rome and Traditional Dining",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Colosseum",
+            "description": "Explore the iconic ancient amphitheater. Remember to book advanced tickets to avoid long lines.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "SantoPalato",
+            "description": "Enjoy traditional Roman dishes and authentic pasta specialties in a local setting.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Palazzo Massimo alle Terme",
+            "description": "Discover fascinating historical artifacts and classical art in this esteemed museum.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Retrobottega",
+            "description": "Savor an exceptional culinary dinner experience featuring innovative local ingredients.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Vatican Treasures and Fine Dining",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Vatican Museums",
+            "description": "Marvel at centuries of artistic and historical treasures. Advanced tickets are recommended.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Lunch in Vatican area",
+            "description": "Relax and enjoy local cuisine near the Vatican.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Zia Restaurant",
+            "description": "Indulge in a memorable dining experience highlighting modern takes on Roman food.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Historical Exploration and City Walk",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Walking through Rome's historic center",
+            "description": "Wear comfortable walking shoes to explore the charming streets, squares, and historical landmarks.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in the historic center",
+            "description": "Stop at a traditional trattoria to try classic local dishes.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Explore Rome's historic center",
+            "description": "Continue discovering the Eternal City's rich history and vibrant atmosphere.",
+            "estimated_cost": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "lines": [
+      {
+        "category": "accommodation",
+        "description": "Hotel accommodation in Rome (2 x 150 EUR)",
+        "amount": 300.0,
+        "currency": "EUR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "food",
+        "description": "Daily food expenses per person (6 x 75 EUR)",
+        "amount": 450.0,
+        "currency": "EUR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "transport",
+        "description": "Local public transport day pass per person (6 x 8.5 EUR)",
+        "amount": 51.0,
+        "currency": "EUR",
+        "kind": "sourced",
+        "source": {
+          "title": "ROMA 24H, 48H, 72H Tickets: These tickets are valid for 24, 48, or 72 hours from the first validation and allow unlimited travel within Rome. The prices are respectively €8.50, €15.00, and €22.00.",
+          "url": "https://tripstorome.com/en/rome-24-hours-ticket"
+        }
+      },
+      {
+        "category": "activities",
+        "description": "Colosseum ticket entry (2 x 18 EUR)",
+        "amount": 36.0,
+        "currency": "EUR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Palazzo Massimo alle Terme entry (2 x 10 EUR)",
+        "amount": 20.0,
+        "currency": "EUR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Vatican Museums ticket entry (2 x 20 EUR)",
+        "amount": 40.0,
+        "currency": "EUR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "buffer",
+        "description": "10% contingency buffer",
+        "amount": 89.7,
+        "currency": "EUR",
+        "kind": "estimate",
+        "source": null
+      }
+    ],
+    "user_budget": 1500.0,
+    "currency": "EUR",
+    "warnings": []
+  },
+  "brief": {
+    "summary": "Rome, the Eternal City and capital of Italy, is a world-renowned destination brimming with millennia of history, iconic ancient ruins, awe-inspiring art, and a celebrated culinary scene. Perfect for a 3-day trip focused on history and food, the city offers magnificent ancient landmarks, world-class historical museums, traditional trattorias, and classic Roman dishes.",
+    "best_season": "Spring (April to May) and autumn (September to October) are the best times to visit Rome, offering mild weather, manageable crowds, and pleasant conditions for exploring historical sites.",
+    "attractions": [
+      "Colosseum",
+      "Vatican Museums",
+      "Palazzo Massimo alle Terme",
+      "SantoPalato",
+      "Retrobottega",
+      "Zia Restaurant"
+    ],
+    "local_tips": [
+      "Book advanced tickets for popular historical sites like the Colosseum and Vatican Museums to avoid long lines.",
+      "Look for traditional Roman trattorias to try classic local dishes and authentic pasta specialties.",
+      "Wear comfortable walking shoes, as Rome's historic center is best explored on foot."
+    ],
+    "safety_notes": [
+      "Be aware of pickpocketing in crowded tourist areas, public transport, and around major historical landmarks.",
+      "Keep your belongings secure and stay alert in busy crowds and tourist hotspots."
+    ],
+    "weather_note": "Current forecasts indicate daytime temperatures ranging from about 14°C to 18°C with occasional rain showers.",
+    "sources": [
+      {
+        "title": "Rome",
+        "url": "https://en.wikivoyage.org/wiki/Rome"
+      },
+      {
+        "title": "Open-Meteo Forecast API",
+        "url": "https://open-meteo.com"
+      },
+      {
+        "title": "Rome Travel Tips: Best Time to Visit, Weather, Budget ...",
+        "url": "https://www.dayravel.com/places/rome/travel-tips"
+      },
+      {
+        "title": "20 Travel Tips For Travelling To Rome, From A Local - Time Out",
+        "url": "https://www.timeout.com/rome/things-to-do/rome-travel-tips"
+      },
+      {
+        "title": "Best Time to Visit Rome: A Season-by-Season Guide (2026)",
+        "url": "https://thebettervacation.com/rome/best-time-to-visit-rome/"
+      },
+      {
+        "title": "Rome Travel Safety Guide 2026 - Family Travel Path",
+        "url": "https://www.familytravelpath.com/blog/rome-travel-safety-guide"
+      },
+      {
+        "title": "Best Time to Visit Rome: Seasonal Guide & Weather Tips",
+        "url": "https://eurolandmarks.com/italy/rome/best-time-to-visit-rome"
+      },
+      {
+        "title": "THE 15 BEST Rome History Museums (2026) - Tripadvisor",
+        "url": "https://www.tripadvisor.com/Attractions-g187791-Activities-c49-t30-Rome_Lazio.html"
+      },
+      {
+        "title": "THE 10 BEST Rome Sights & Historical Landmarks - Tripadvisor",
+        "url": "https://www.tripadvisor.com/Attractions-g187791-Activities-c47-Rome_Lazio.html"
+      },
+      {
+        "title": "The 8 Best Museums in Rome - Lonely Planet",
+        "url": "https://www.lonelyplanet.com/articles/best-museums-in-rome"
+      },
+      {
+        "title": "Best Museums in Rome for Art, History & Culture",
+        "url": "https://www.romehacks.com/best-museums-in-rome/"
+      },
+      {
+        "title": "12 Best Museums in Rome, Picked By A Local History Buff",
+        "url": "https://www.timeout.com/rome/things-to-do/best-museums-in-rome"
+      },
+      {
+        "title": "Rome's Best Local and Traditional Restaurants",
+        "url": "https://www.worldofmouth.app/articles/traditional-restaurants-in-rome"
+      },
+      {
+        "title": "Rome’s Best Restaurants Locals Wish They Could Keep Secret",
+        "url": "https://guide.michelin.com/en/best-of/best-local-rome-restaurants"
+      },
+      {
+        "title": "THE 10 BEST Restaurants in Rome (Updated November 2026)",
+        "url": "https://www.tripadvisor.com/Restaurants-g187791-Rome_Lazio.html"
+      },
+      {
+        "title": "38 Best Restaurants in Rome, According to Local Experts",
+        "url": "https://www.cntraveler.com/gallery/best-restaurants-in-rome"
+      },
+      {
+        "title": "What To Eat In Rome: Best Restaurants, Dishes And Where To ...",
+        "url": "https://www.timeout.com/rome/restaurants/best-restaurants-in-rome"
+      }
+    ]
+  },
+  "notes": [],
+  "metrics": {
+    "completed": true,
+    "days_correct": true,
+    "pace_ok_share": 1.0,
+    "duplicate_activities": 0,
+    "grounded_share": 0.75,
+    "total": 986.7,
+    "within_budget": true,
+    "over_by_pct": 0.0,
+    "over_budget_flagged": null,
+    "budget_behaviour_ok": true,
+    "cost_lines": 6,
+    "sourced_share": 0.167,
+    "downgraded_lines": 0,
+    "reference_error_pct": null
+  }
+}

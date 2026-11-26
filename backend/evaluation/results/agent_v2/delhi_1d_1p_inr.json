@@ -1,0 +1,193 @@
+{
+  "case": {
+    "id": "delhi_1d_1p_inr",
+    "destination": "Delhi",
+    "num_days": 1,
+    "travelers": 1,
+    "budget": 3000,
+    "currency": "INR",
+    "interests": [
+      "heritage",
+      "food"
+    ],
+    "pace": "packed",
+    "expected_feasible": null,
+    "reference_total": null,
+    "note": "1-day edge case"
+  },
+  "config": "agent",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "awaiting_approval",
+  "error": null,
+  "latency_sec": 294.0,
+  "itinerary": {
+    "days": [
+      {
+        "day": 1,
+        "title": "Delhi Heritage and Food Exploration",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Red Fort",
+            "description": "Explore the historic Mughal fortress showcasing rich heritage and architecture.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Late Morning",
+            "name": "Jama Masjid",
+            "description": "Visit one of the largest mosques in India, located in Old Delhi.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Paranthe Wali Galli",
+            "description": "Savor traditional stuffed flatbreads in the historic lanes of Old Delhi.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Humayun's Tomb",
+            "description": "Admire the magnificent garden tomb that inspired the Taj Mahal.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Late Afternoon",
+            "name": "Qutub Minar",
+            "description": "Marvel at the towering 12th-century victory minaret and surrounding complex.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Karim's",
+            "description": "Enjoy an iconic legendary Mughlai dinner experience.",
+            "estimated_cost": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "lines": [
+      {
+        "category": "food",
+        "description": "Daily food expenses per person including street food and meals at Karim's and Paranthe Wali Galli (1 x 800 INR)",
+        "amount": 800.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "transport",
+        "description": "Local transport per person per day for day trip in Delhi (1 x 500 INR)",
+        "amount": 500.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Red Fort entry fee (1 x 35 INR)",
+        "amount": 35.0,
+        "currency": "INR",
+        "kind": "sourced",
+        "source": {
+          "title": "Red Fort Delhi (Lal Qila) – Timings, Ticket Price & Entry ...",
+          "url": "https://www.delhitoagratour.com/delhi-red-fort-timing-n-tickets.html"
+        }
+      },
+      {
+        "category": "activities",
+        "description": "Humayun's Tomb entry fee (1 x 35 INR)",
+        "amount": 35.0,
+        "currency": "INR",
+        "kind": "sourced",
+        "source": {
+          "title": "Humayun Tomb Ticket Price 2026: Entry Fee, Timings & Booking ...",
+          "url": "https://ticketpricepro.com/humayun-tomb-ticket-price/"
+        }
+      },
+      {
+        "category": "activities",
+        "description": "Qutub Minar entry fee (1 x 35 INR)",
+        "amount": 35.0,
+        "currency": "INR",
+        "kind": "sourced",
+        "source": {
+          "title": "Qutub Minar Ticket Price 2026: Entry Fee, Timings & Online ...",
+          "url": "https://ticketpricepro.com/qutub-minar-ticket-price-2026/"
+        }
+      },
+      {
+        "category": "buffer",
+        "description": "10% contingency buffer",
+        "amount": 140.5,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      }
+    ],
+    "user_budget": 3000.0,
+    "currency": "INR",
+    "warnings": []
+  },
+  "brief": {
+    "summary": "A 1-day trip to Delhi, India, focusing on heritage and food, exploring historic monuments and iconic culinary hubs across the city.",
+    "best_season": "October to March (cooler, dry months)",
+    "attractions": [
+      "Red Fort",
+      "Qutub Minar",
+      "Humayun's Tomb",
+      "Jama Masjid",
+      "Paranthe Wali Galli",
+      "Karim's",
+      "Khan Market",
+      "Pandara Road"
+    ],
+    "local_tips": [
+      "Check the daily Delhi AQI and stay hydrated.",
+      "Explore Old Delhi's food markets on foot for an authentic street food experience.",
+      "Wear comfortable walking shoes for visiting heritage sites."
+    ],
+    "safety_notes": [
+      "Be aware of severe air pollution during peak visiting months.",
+      "Avoid heavy traffic areas and stay alert in crowded markets."
+    ],
+    "weather_note": "Temperatures during November range from highs around 25°C to lows near 12°C with no expected rain.",
+    "sources": [
+      {
+        "title": "Delhi",
+        "url": "https://en.wikivoyage.org/wiki/Delhi"
+      },
+      {
+        "title": "Open-Meteo Forecast API",
+        "url": "https://open-meteo.com"
+      },
+      {
+        "title": "Best Time to Visit Delhi 2026 - Month-by-Month Weather Guide",
+        "url": "https://delhiitinerary.com/best-time-to-visit-delhi"
+      },
+      {
+        "title": "18 Food Places in Delhi Through Heritage Bazaars and Trendy ...13 Most Famous Places In Delhi For Food31 Best Heritage Sites & Historical Places near Delhi (2026)",
+        "url": "https://www.treebo.com/blog/food-places-in-delhi/"
+      }
+    ]
+  },
+  "notes": [],
+  "metrics": {
+    "completed": true,
+    "days_correct": true,
+    "pace_ok_share": 1.0,
+    "duplicate_activities": 0,
+    "grounded_share": 1.0,
+    "total": 1545.5,
+    "within_budget": true,
+    "over_by_pct": 0.0,
+    "over_budget_flagged": null,
+    "budget_behaviour_ok": true,
+    "cost_lines": 5,
+    "sourced_share": 0.6,
+    "downgraded_lines": 0,
+    "reference_error_pct": null
+  }
+}

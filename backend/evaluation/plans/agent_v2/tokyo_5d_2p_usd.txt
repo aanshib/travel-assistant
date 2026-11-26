@@ -1,0 +1,43 @@
+CASE: tokyo_5d_2p_usd   CONFIG: agent   STATUS: awaiting_approval
+Request: Tokyo, 5 days, 2 traveller(s), budget 2500 USD, interests: food, culture
+
+Day 1: Historic Asakusa & River Views
+   Morning    Senso-ji  - Visit Tokyo's ancient Buddhist temple located in Asakusa.
+   Lunch      Lunch in Asakusa  - Enjoy local food options around the Asakusa area.
+   Afternoon  Asakusa Shrine  - Explore the Shinto shrine situated right next to Senso-ji.
+   Evening    Tokyo Skytree  - View the city skyline from this massive broadcasting and observation tower.
+Day 2: Ueno Culture & Museums
+   Morning    Ueno Park  - Stroll through the spacious public park known for its cultural institutions.
+   Lunch      Lunch in Ueno  - Dine at nearby eateries within the Ueno district.
+   Afternoon  Tokyo National Museum  - Discover comprehensive collections of art and antiquities from Japan and across Asia.
+   Evening    National Museum of Western Art  - View Western masterpieces housed in a building designed by Le Corbusier.
+Day 3: Markets, Palaces & Art
+   Morning    Tsukiji Outer Market  - Explore bustling alleyways filled with fresh food stalls and culinary delights.
+   Lunch      Lunch near Tsukiji  - Taste fresh local culinary specialties near the market.
+   Afternoon  Imperial Palace  - Walk around the primary residence of the Emperor of Japan and its surrounding gardens.
+   Evening    Tokyo Metropolitan Art Museum  - Experience rotating modern and traditional art exhibitions.
+Day 4: Shrines, Gardens & City Skylines
+   Morning    Meiji Shrine  - Visit the dedicated shrine nestled in a peaceful forested area.
+   Lunch      Lunch in Shinjuku  - Eat at one of the vibrant dining spots in the Shinjuku district.
+   Afternoon  Shinjuku Gyoen  - Relax in this expansive national garden blending traditional and Western landscape styles.
+   Evening    Tokyo Tower  - See the illuminated communications and observation tower modeled after the Eiffel Tower.
+Day 5: Modern History & Contemporary Art
+   Morning    Edo-Tokyo Museum  - Learn about the rich history of Tokyo from the Edo period to modern times.
+   Lunch      Lunch near Museum  - Enjoy a meal close to the museum district.
+   Afternoon  Yayoi Kusama Museum  - Immerse yourself in the whimsical and visionary contemporary art works of Yayoi Kusama.
+   Evening    Mori Art Museum  - Take in contemporary art exhibitions located high above the city.
+
+BUDGET
+   accommodation      376.59 USD [estimate] Mid-range hotel in Tokyo per room per night (4 x 15000 JPY) 
+   food               376.59 USD [estimate] Food and meals per person per day (10 x 6000 JPY) 
+   transport           94.15 USD [estimate] Local public transport per person per day (10 x 1500 JPY) 
+   activities          26.36 USD [estimate] Tokyo Skytree admission (2 x 2100 JPY) 
+   activities          12.55 USD [estimate] Tokyo National Museum admission (2 x 1000 JPY) 
+   activities           6.28 USD [estimate] National Museum of Western Art admission (2 x 500 JPY) 
+   activities          12.55 USD [estimate] Tokyo Metropolitan Art Museum admission (2 x 1000 JPY) 
+   activities           6.28 USD [estimate] Shinjuku Gyoen admission (2 x 500 JPY) 
+   activities          15.06 USD [estimate] Tokyo Tower admission (2 x 1200 JPY) 
+   activities          13.81 USD [estimate] Yayoi Kusama Museum admission (2 x 1100 JPY) 
+   activities          25.11 USD [estimate] Mori Art Museum admission (2 x 2000 JPY) 
+   buffer              96.53 USD [estimate] 10% contingency buffer 
+   TOTAL 1061.86 vs budget 2500

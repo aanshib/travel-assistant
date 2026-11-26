@@ -1,0 +1,31 @@
+CASE: singapore_4d_5p_sgd   CONFIG: agent   STATUS: awaiting_approval
+Request: Singapore, 4 days, 5 traveller(s), budget 2500 SGD, interests: family, sightseeing
+
+Day 1: Exploring Singapore City-State
+   Morning    Singapore  - Begin family sightseeing in the vibrant tropical city-state, founded as a British trading colony in 1819.
+   Lunch      Lunch in Singapore  - Enjoy affordable food from all parts of Asia at a bustling hawker centre.
+   Afternoon  Singapore  - Explore the skyscrapers, shopping malls, and medley of different Asian cultures.
+Day 2: Culture and Cuisine in Singapore
+   Morning    Singapore  - Continue sightseeing around the city-state's vibrant districts suitable for family travel.
+   Lunch      Lunch in Singapore  - Sample legendary food at a local 24-hour coffee shop.
+   Afternoon  Singapore  - Experience the prosperous country's unique blend of modern architecture and rich heritage.
+Day 3: Sightseeing Across Singapore
+   Morning    Singapore  - Take in the sights of the city-state during the pleasant tropical weather conditions.
+   Lunch      Lunch in Singapore  - Dine at a bustling hawker centre offering a medley of Asian cuisines.
+   Afternoon  Singapore  - Discover more of Singapore's iconic modern districts and historical landmarks.
+Day 4: Discovering Singapore's Heritage
+   Morning    Singapore  - Engage in final family sightseeing activities across the city-state.
+   Lunch      Lunch in Singapore  - Savor affordable culinary delights from across Asia at a local food spot.
+   Afternoon  Singapore  - Wrap up the trip with views of Singapore's prosperous skyline and bustling streets.
+
+BUDGET
+   accommodation      720.00 SGD [estimate] Hotel accommodation per room per night (9 x 80 SGD) 
+   food               500.00 SGD [estimate] Food per person per day (20 x 25 SGD) 
+   transport          200.00 SGD [estimate] Local transport per person per day (20 x 10 SGD) 
+   activities         150.00 SGD [estimate] Attraction entry 1 (5 x 30 SGD) 
+   activities         100.00 SGD [estimate] Attraction entry 2 (5 x 20 SGD) 
+   activities         125.00 SGD [estimate] Attraction entry 3 (5 x 25 SGD) 
+   activities          75.00 SGD [estimate] Attraction entry 4 (5 x 15 SGD) 
+   activities         200.00 SGD [estimate] Attraction entry 5 (5 x 40 SGD) 
+   buffer             207.00 SGD [estimate] 10% contingency buffer 
+   TOTAL 2277.00 vs budget 2500

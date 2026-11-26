@@ -1,0 +1,26 @@
+CASE: london_4d_1p_gbp   CONFIG: agent   STATUS: awaiting_approval
+Request: London, 4 days, 1 traveller(s), budget 1200 GBP, interests: museums, history
+
+Day 1: History and Royal Heritage
+   Morning    Tower of London  - Explore the historic castle situated on the River Thames with world-class history and royal heritage.
+   Lunch      Lunch in central districts  - Enjoy lunch near the central districts.
+   Afternoon  British Museum  - Discover vast collections of world art and artifacts with free general admission.
+Day 2: Art and Culture
+   Morning    National Gallery  - View western European paintings from the 13th to the 19th centuries.
+   Lunch      Lunch near central districts  - Have lunch near the gallery area.
+   Afternoon  Tate Modern  - Explore international modern and contemporary art situated on the River Thames.
+Day 3: Science and Nature
+   Morning    Natural History Museum  - Examine vast specimens of natural history and dinosaur exhibitions.
+   Lunch      Lunch in the museum district  - Enjoy a meal near the museum area.
+   Afternoon  Science Museum  - Explore inspiring science, technology, and engineering exhibits.
+Day 4: Design and Culture
+   Morning    Victoria and Albert Museum  - Immerse yourself in the world's leading museum of art, design, and performance.
+   Lunch      Lunch in South Kensington  - Relax and have lunch nearby.
+
+BUDGET
+   accommodation      360.00 GBP [estimate] mid-range hotel room (3 x 120 GBP) 
+   food               180.00 GBP [estimate] Daily food per person (4 x 45 GBP) 
+   transport           60.00 GBP [estimate] Daily local public transport per person (4 x 15 GBP) 
+   activities          37.00 GBP [sourced] Tower of London adult ticket (1 x 37 GBP) https://www.hrp.org.uk/tower-of-london/visit/tickets-and-prices/
+   buffer              63.70 GBP [estimate] 10% contingency buffer 
+   TOTAL 700.70 vs budget 1200

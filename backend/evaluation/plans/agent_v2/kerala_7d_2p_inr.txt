@@ -1,0 +1,38 @@
+CASE: kerala_7d_2p_inr   CONFIG: agent   STATUS: awaiting_approval
+Request: Kerala, 7 days, 2 traveller(s), budget 100000 INR, interests: backwaters, food
+
+Day 1: Arrival in Thiruvananthapuram and Thiruvallam Backwaters
+   Morning    Thiruvananthapuram  - Arrive in the capital city of Kerala and begin your relaxed trip.
+   Lunch      Appam with Stew  - Enjoy a traditional lunch featuring soft appam with flavorful vegetable or meat stew.
+   Afternoon  Thiruvallam Backwaters  - Explore the serene Thiruvallam Backwaters, known for their tranquil surroundings.
+Day 2: Kollam and Paravur Backwaters
+   Morning    Kollam Backwaters  - Discover the scenic Kollam Backwaters, perfect for a peaceful boat experience.
+   Lunch      Puttu and Kadala Curry  - Relish a delicious meal of steamed puttu cylinders served with spiced black chickpea curry.
+   Afternoon  Paravur Backwaters  - Visit the beautiful Paravur Backwaters to take in the coastal greenery and calm waters.
+Day 3: Alappuzha and Surrounding Waters
+   Morning    Alappuzha  - Arrive in Alappuzha, the hub of Kerala's famous backwater network.
+   Lunch      Kerala Fish Curry  - Taste the authentic and spicy Kerala Fish Curry prepared with local coastal spices.
+   Afternoon  Ashtamudi Lake  - Relax by the shores of Ashtamudi Lake and enjoy the gentle tropical breeze.
+Day 4: Houseboat and Kuttanad Exploration
+   Morning    Kuttanad Backwaters  - Rent a traditional houseboat to experience the serene backwaters of Alappuzha and Kuttanad.
+   Lunch      Karimeen Pollichathu  - Savor Karimeen Pollichathu, pearl spot fish marinated in spices, wrapped in plantain leaves, and pan-roasted.
+   Afternoon  Pathiramanal Island  - Take a scenic boat cruise around Pathiramanal Island situated in the backwaters.
+Day 5: Vembanad Lake and Kumarakom Retreat
+   Morning    Vembanad Lake  - Spend a leisurely morning admiring the vast expanse and birdlife of Vembanad Lake.
+   Lunch      Kerala Sadya  - Try a traditional Kerala Sadya banana leaf meal during lunch for an authentic food experience.
+   Afternoon  Kumarakom Backwater Resort  - Unwind at the Kumarakom Backwater Resort, surrounded by lush vegetation and waving palms.
+Day 6: Kochi Backwaters and Local Delicacies
+   Morning    Kochi Backwaters  - Explore the peaceful Kochi Backwaters and enjoy the picturesque coastal scenery.
+   Lunch      Malabar Parotta with Beef Curry  - Enjoy flaky layered Malabar Parotta paired with a rich and aromatic beef curry.
+   Evening    Banana Fritters (Pazham Pori)  - Treat yourself to sweet banana fritters (Pazham Pori) as an evening snack.
+Day 7: Northern Kerala and Thalassery Feast
+   Morning    Kavvayi Backwaters  - Visit the scenic Kavvayi Backwaters in the northern part of Kerala for a quiet final excursion.
+   Lunch      Thalassery Biryani  - Conclude your culinary journey with a flavorful plate of authentic Thalassery Biryani.
+
+BUDGET
+   accommodation    15000.00 INR [estimate] Mid-range hotel accommodation in Kerala (6 x 2500 INR) 
+   food             11200.00 INR [estimate] Daily food and meals per person (14 x 800 INR) 
+   transport         8400.00 INR [estimate] Local transport per person per day (14 x 600 INR) 
+   activities         160.00 INR [sourced] Pathiramanal Island boat ride and visit (2 x 80 INR) https://tripinic.com/place/pathiramanal-island/
+   buffer            3476.00 INR [estimate] 10% contingency buffer 
+   TOTAL 38236.00 vs budget 100000

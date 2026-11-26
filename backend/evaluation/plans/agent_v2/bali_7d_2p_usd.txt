@@ -1,0 +1,38 @@
+CASE: bali_7d_2p_usd   CONFIG: agent   STATUS: awaiting_approval
+Request: Bali, 7 days, 2 traveller(s), budget 1500 USD, interests: beaches, culture
+
+Day 1: Southwest Coast Relaxation
+   Morning    Seminyak Beach  - Relax and enjoy the coastline, remembering to dress modestly and respect local customs if visiting nearby cultural areas.
+   Afternoon  Canggu Beach  - Enjoy the beach atmosphere and take a relaxed stroll along the shore.
+Day 2: Uluwatu Coastline and Culture
+   Morning    Uluwatu Beach  - Take in the scenic coastal views.
+   Afternoon  Padang Padang Beach  - Relax by the shore at this beautiful beach.
+   Evening    Pura Luhur Uluwatu  - Visit the majestic sea temple while wearing a sarong and sash to dress modestly.
+Day 3: Southern Peninsula Exploration
+   Morning    Dreamland Beach  - Unwind on the soft sand and enjoy the warm weather.
+   Afternoon  Balangan Beach  - Take a peaceful walk along the coastline.
+   Evening    Bingin Beach  - Watch the sunset over the ocean.
+Day 4: Southern Shores and Dining
+   Morning    Green Bowl Beach  - Explore this secluded beach area.
+   Afternoon  Melasti Beach  - Relax by the beautiful blue waters.
+   Evening    Jimbaran Bay  - Enjoy the evening atmosphere along the bay.
+Day 5: Eastern and Southeastern Culture
+   Morning    Pandawa Beach  - Spend a relaxed morning by the beach.
+   Afternoon  Pura Goa Lawah  - Visit the cave temple, ensuring respectful adherence to local religious ceremonies and modest dress.
+Day 6: Cultural Heartland and History
+   Morning    Tirta Empul Temple  - Experience the holy spring water temple while wearing a traditional sarong and sash.
+   Afternoon  Goa Gajah  - Explore the historic Elephant Cave archaeological site.
+   Evening    Besakih Great Temple  - Visit Bali's mother temple on the slopes of Mount Agung, respecting local customs.
+Day 7: Northern Lakes and Royal Gardens
+   Morning    Pura Ulun Danu Bratan  - Visit the iconic temple on Lake Bratan in the cooler mountain climate.
+   Afternoon  Pura Taman Ayun  - Tour the royal temple and its beautiful surrounding gardens and moat.
+   Evening    Sanur Beach  - Conclude the trip with a peaceful evening walk along the calm eastern coastline.
+
+BUDGET
+   accommodation      180.00 USD [estimate] Budget hotel or hostel accommodation in Bali (6 x 30 USD) 
+   food               210.00 USD [estimate] Daily food and meals in Bali (14 x 15 USD) 
+   transport          616.00 USD [sourced] Private driver / local transport in Bali (14 x 44 USD) https://transportservicebali.com/blog/how-much-does-private-driver-cost-in-bali-idr-usd/
+   activities           5.45 USD [estimate] Pura Luhur Uluwatu entry fee (2 x 50000 IDR) 
+   activities           6.54 USD [estimate] Besakih Great Temple entry fee (2 x 60000 IDR) 
+   buffer             101.80 USD [estimate] 10% contingency buffer 
+   TOTAL 1119.79 vs budget 1500

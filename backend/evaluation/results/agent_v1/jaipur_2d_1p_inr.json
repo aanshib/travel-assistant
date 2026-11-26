@@ -1,0 +1,221 @@
+{
+  "case": {
+    "id": "jaipur_2d_1p_inr",
+    "destination": "Jaipur",
+    "num_days": 2,
+    "travelers": 1,
+    "budget": 8000,
+    "currency": "INR",
+    "interests": [
+      "heritage",
+      "food"
+    ],
+    "pace": "moderate",
+    "expected_feasible": true,
+    "reference_total": null,
+    "note": "Short solo trip"
+  },
+  "config": "agent",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "awaiting_approval",
+  "error": null,
+  "latency_sec": 80.3,
+  "itinerary": {
+    "days": [
+      {
+        "day": 1,
+        "title": "Heritage and Heart of the Pink City",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Amber Palace",
+            "description": "Explore the majestic Amber Palace, a prominent heritage site showcasing stunning architecture.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Traditional Rajasthani Cuisine",
+            "description": "Try traditional Rajasthani cuisine at local eateries.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "City Palace",
+            "description": "Visit the magnificent City Palace in the heart of the Walled City.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Hawa Mahal",
+            "description": "View the iconic Hawa Mahal and explore the vibrant markets with pink architecture.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Temples and Landmarks of Jaipur",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Govind Dev ji Temple",
+            "description": "Experience the spiritual heritage at the Govind Dev ji Temple.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Local Eateries",
+            "description": "Enjoy traditional Rajasthani cuisine at local eateries.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Vidhan Sabha",
+            "description": "Visit the prominent landmark of Vidhan Sabha.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Birla Temple",
+            "description": "Conclude the trip with a visit to the serene Birla Temple.",
+            "estimated_cost": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "lines": [
+      {
+        "category": "accommodation",
+        "description": "Budget hotel room for 1 night (1 x 1500 INR)",
+        "amount": 1500.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "food",
+        "description": "Daily meals and traditional Rajasthani cuisine per person (2 x 600 INR)",
+        "amount": 1200.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "transport",
+        "description": "Local transport per person per day (2 x 300 INR)",
+        "amount": 600.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Amber Palace entry fee (1 x 200 INR)",
+        "amount": 200.0,
+        "currency": "INR",
+        "kind": "sourced",
+        "source": {
+          "title": "Amber Fort In Jaipur Entry Fees - Check Ticket Price, Charges ...",
+          "url": "https://traveltriangle.com/rajasthan-tourism/jaipur/places-to-visit/amber-fort/entry-fees"
+        }
+      },
+      {
+        "category": "activities",
+        "description": "City Palace entry fee (1 x 300 INR)",
+        "amount": 300.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Hawa Mahal entry fee (1 x 50 INR)",
+        "amount": 50.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "buffer",
+        "description": "10% contingency buffer",
+        "amount": 385.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      }
+    ],
+    "user_budget": 8000.0,
+    "currency": "INR",
+    "warnings": []
+  },
+  "brief": {
+    "summary": "Jaipur, also known as the Pink City, is the capital and largest city of the Indian state of Rajasthan. Built in the 18th century by Sawai Jai Singh, it is India's first planned city and features splendid palaces, forts, historical monuments, and distinct pink-colored buildings.",
+    "best_season": "October to March (cooler winter months)",
+    "attractions": [
+      "City Palace",
+      "Govind Dev ji Temple",
+      "Vidhan Sabha",
+      "Birla Temple",
+      "Amber Palace",
+      "Hawa Mahal"
+    ],
+    "local_tips": [
+      "Explore the Walled City on foot or by local auto-rickshaws to experience the vibrant markets and pink architecture.",
+      "Try traditional Rajasthani cuisine at local eateries."
+    ],
+    "safety_notes": [
+      "No safety information found in sources"
+    ],
+    "weather_note": "Temperatures in late November range from a high of around 24-26°C down to lows of 12-14°C with no expected rain.",
+    "sources": [
+      {
+        "title": "Jaipur",
+        "url": "https://en.wikivoyage.org/wiki/Jaipur"
+      },
+      {
+        "title": "Open-Meteo Forecast API",
+        "url": "https://open-meteo.com"
+      },
+      {
+        "title": "Top 10 Heritage Sites to Visit in Jaipur - Jaipur Buzz",
+        "url": "https://jaipurbuzz.in/top-heritage-sites-jaipur/"
+      },
+      {
+        "title": "Top 15 Things to Do in Jaipur, India - Jaipur Attractions",
+        "url": "https://www.tripadvisor.com/Attractions-g304555-Activities-Jaipur_Jaipur_District_Rajasthan.html"
+      },
+      {
+        "title": "THE 30 BEST Places to Visit in Jaipur (2026) - Must-See ...",
+        "url": "https://www.tripadvisor.in/Attractions-g304555-Activities-zfr7917572-Jaipur_Jaipur_District_Rajasthan.html"
+      },
+      {
+        "title": "25 Best Places to Visit in Jaipur - Jaipur Tourism",
+        "url": "https://jaipurtourism.co.in/places-to-visit-in-jaipur"
+      },
+      {
+        "title": "Top Heritage Attractions in Jaipur: Where History Meets Royalty",
+        "url": "https://www.akbartravels.com/in/blogs/top-heritage-attractions-in-jaipur-a-royal-walk-through-the-pink-city/"
+      }
+    ]
+  },
+  "notes": [],
+  "metrics": {
+    "completed": true,
+    "days_correct": true,
+    "pace_ok_share": 1.0,
+    "duplicate_activities": 0,
+    "grounded_share": 1.0,
+    "total": 4235.0,
+    "within_budget": true,
+    "over_by_pct": 0.0,
+    "over_budget_flagged": null,
+    "budget_behaviour_ok": true,
+    "cost_lines": 6,
+    "sourced_share": 0.167,
+    "downgraded_lines": 0,
+    "reference_error_pct": null
+  }
+}

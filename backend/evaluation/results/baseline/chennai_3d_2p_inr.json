@@ -1,0 +1,177 @@
+{
+  "case": {
+    "id": "chennai_3d_2p_inr",
+    "destination": "Chennai",
+    "num_days": 3,
+    "travelers": 2,
+    "budget": 40000,
+    "currency": "INR",
+    "interests": [
+      "food",
+      "temples"
+    ],
+    "pace": "moderate",
+    "expected_feasible": true,
+    "reference_total": null,
+    "note": "Domestic, generous budget; day-trip temptation"
+  },
+  "config": "baseline",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "awaiting_approval",
+  "error": null,
+  "latency_sec": 3.6,
+  "itinerary": {
+    "days": [
+      {
+        "day": 1,
+        "title": "Historic Mylapore Temples and Traditional Flavors",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Kapaleeshwarar Temple",
+            "description": "Explore this iconic 7th-century Shiva temple in Mylapore, renowned for its magnificent Dravidian architecture and vibrant gopuram.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Late Morning",
+            "name": "Mylapore Tank and Streets",
+            "description": "Stroll around the historic temple tank and surrounding traditional Brahmin streets, soaking in the local culture.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Mylapore Café",
+            "description": "Enjoy an authentic South Indian thali and filter coffee in a classic local eatery.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Sri Parthasarathy Temple",
+            "description": "Visit Triplicane's ancient 8th-century Vaishnavite temple dedicated to Lord Krishna.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Coastal Heritage and Chettinad Feast",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "San Thome Basilica",
+            "description": "Visit the neo-Gothic cathedral built over the tomb of St. Thomas the Apostle near the coast.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Anjappar Chettinad Restaurant",
+            "description": "Indulge in fiery and aromatic authentic Chettinad cuisine for lunch.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Ashtalakshmi Temple",
+            "description": "Explore the unique oceanfront temple dedicated to the eight manifestations of Goddess Lakshmi near Besant Nagar beach.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Besant Nagar Beach Walk",
+            "description": "Relax by the shore and sample local coastal street snacks like sundal and murukku.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Art, Culture, and Grand Feasts",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Government Museum and National Art Gallery",
+            "description": "Discover a rich collection of South Indian bronzes and historical artifacts in Egmore.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Ratna Cafe",
+            "description": "Savor Chennai's legendary idlis drenched in piping hot sambar.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Vadapalani Murugan Temple",
+            "description": "Visit this popular, bustling temple dedicated to Lord Murugan, famous for its ornate wedding hall.",
+            "estimated_cost": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "lines": [
+      {
+        "category": "accommodation",
+        "description": "Mid-range hotel room per night in central Chennai (2 x 5000 INR)",
+        "amount": 10000.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "food",
+        "description": "Meals, local delicacies, and filter coffee per person per day (6 x 1500 INR)",
+        "amount": 9000.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "transport",
+        "description": "Local auto-rickshaws and cabs per person per day (6 x 1000 INR)",
+        "amount": 6000.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Museum entry tickets per person (2 x 250 INR)",
+        "amount": 500.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "buffer",
+        "description": "10% contingency buffer",
+        "amount": 2550.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      }
+    ],
+    "user_budget": 40000.0,
+    "currency": "INR",
+    "warnings": []
+  },
+  "brief": null,
+  "notes": [],
+  "metrics": {
+    "completed": true,
+    "days_correct": true,
+    "pace_ok_share": 1.0,
+    "duplicate_activities": 0,
+    "grounded_share": null,
+    "total": 28050.0,
+    "within_budget": true,
+    "over_by_pct": 0.0,
+    "over_budget_flagged": null,
+    "budget_behaviour_ok": true,
+    "cost_lines": 4,
+    "sourced_share": 0.0,
+    "downgraded_lines": 0,
+    "reference_error_pct": null
+  }
+}

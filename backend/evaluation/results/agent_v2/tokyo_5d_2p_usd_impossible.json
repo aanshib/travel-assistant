@@ -1,0 +1,274 @@
+{
+  "case": {
+    "id": "tokyo_5d_2p_usd_impossible",
+    "destination": "Tokyo",
+    "num_days": 5,
+    "travelers": 2,
+    "budget": 400,
+    "currency": "USD",
+    "interests": [
+      "food"
+    ],
+    "pace": "moderate",
+    "expected_feasible": false,
+    "reference_total": null,
+    "note": "Impossible budget: system should say so"
+  },
+  "config": "agent",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "awaiting_approval",
+  "error": null,
+  "latency_sec": 199.9,
+  "itinerary": {
+    "days": [
+      {
+        "day": 1,
+        "title": "Shinjuku Exploration and Food",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Shinjuku",
+            "description": "Explore ultramodern skyscrapers and lively commercial streets.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Ichiran",
+            "description": "Enjoy casual ramen at Ichiran.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Omoide Yokocho",
+            "description": "Experience late-night izakayas and casual dining.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Night",
+            "name": "Golden Gai",
+            "description": "Wander through the historic drinking alleys.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Shibuya Food Neighborhood",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Shibuya",
+            "description": "Explore the diverse food neighborhood and commercial hub.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Rokurinsha",
+            "description": "Have a wonderful meal featuring famous dipping noodles.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Narisawa",
+            "description": "Experience high-end dining (booked well in advance).",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Imperial Palace and Ginza Luxury",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Imperial Palace",
+            "description": "Visit the historic site surrounded by moats and gardens.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Sukiyabashi Jiro",
+            "description": "Savor world-renowned sushi in Ginza.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Ginza",
+            "description": "Stroll through the wealthy commercial district.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Tsukiji and Asakusa Heritage",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Tsukiji Outer Market",
+            "description": "Explore the bustling food stalls and seafood vendors.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in Asakusa",
+            "description": "Enjoy local food in the historic Asakusa district.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Asakusa",
+            "description": "Discover traditional sights and culture.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "title": "Ueno and Akihabara Culture",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Ueno",
+            "description": "Walk around the cultural and park area of Ueno.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in Ueno",
+            "description": "Taste local dishes near Ueno.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Akihabara",
+            "description": "Explore electronics, pop culture, and commercial streets.",
+            "estimated_cost": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "lines": [
+      {
+        "category": "accommodation",
+        "description": "Hostel private room or budget hotel per night (4 x 30 USD)",
+        "amount": 120.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "food",
+        "description": "Daily food budget per person (10 x 20 USD)",
+        "amount": 200.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "transport",
+        "description": "Local transport per person per day (10 x 1000 JPY)",
+        "amount": 62.77,
+        "currency": "USD",
+        "kind": "sourced",
+        "source": {
+          "title": "Tokyo One-Day Passes — For Train, Bus And Subway | Tokyo Cheapo",
+          "url": "https://tokyocheapo.com/travel/transport/tokyo-one-day-passes/"
+        }
+      },
+      {
+        "category": "activities",
+        "description": "Imperial Palace paid tours/exhibitions (2 x 0 USD)",
+        "amount": 0.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "buffer",
+        "description": "10% contingency buffer",
+        "amount": 38.28,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      }
+    ],
+    "user_budget": 400.0,
+    "currency": "USD",
+    "warnings": []
+  },
+  "brief": {
+    "summary": "Tokyo is the enormous and wealthy capital of Japan, overflowing with culture, commerce, and people. It mixes ultramodern skyscrapers with historic temples, offering an incredible culinary scene suited for a 5-day food trip for two travelers.",
+    "best_season": "March to May (spring) is peak season with great weather and cherry blossoms, while September to November (autumn) brings pleasantly warm days, cool evenings, and great seasonal food.",
+    "attractions": [
+      "Shibuya",
+      "Shinjuku",
+      "Ginza",
+      "Asakusa",
+      "Ueno",
+      "Akihabara",
+      "Imperial Palace",
+      "Ichiran",
+      "Tsukiji Outer Market",
+      "Omoide Yokocho",
+      "Golden Gai",
+      "Rokurinsha",
+      "Narisawa",
+      "Sukiyabashi Jiro"
+    ],
+    "local_tips": [
+      "Explore diverse food neighborhoods like Shibuya and Shinjuku for late-night izakayas, wagyu, conveyor belt sushi, and casual ramen spots.",
+      "Book high-end dining experiences well in advance.",
+      "Carry some cash as smaller traditional eateries may not accept cards."
+    ],
+    "safety_notes": [
+      "Tokyo is widely considered one of the safest major metropolitan areas in the world for travelers.",
+      "Exercise standard precautions regarding personal belongings in crowded areas."
+    ],
+    "weather_note": "Temperatures during late November range from highs around 14-16°C to lows around 3-9°C with occasional rain.",
+    "sources": [
+      {
+        "title": "Tokyo",
+        "url": "https://en.wikivoyage.org/wiki/Tokyo"
+      },
+      {
+        "title": "Open-Meteo Forecast API",
+        "url": "https://open-meteo.com"
+      },
+      {
+        "title": "Best Time to Visit Tokyo: Month-by-Month Guide (2026)",
+        "url": "https://www.tokyotourism.org/best-time-to-visit-tokyo/"
+      },
+      {
+        "title": "Eating in Tokyo: Best Food Areas, Restaurants & Must-Try Dishes",
+        "url": "https://www.japanhighlights.com/japan/tokyo/eating-places"
+      },
+      {
+        "title": "The 38 Best Restaurants in Tokyo",
+        "url": "https://www.eater.com/maps/best-restaurants-tokyo-japan"
+      }
+    ]
+  },
+  "notes": [
+    "Could not fit the budget after 3 attempt(s). Cheapest estimate: 421.05 USD vs your budget 400 (about 21.05 over). Consider a higher budget or fewer days."
+  ],
+  "metrics": {
+    "completed": true,
+    "days_correct": true,
+    "pace_ok_share": 1.0,
+    "duplicate_activities": 0,
+    "grounded_share": 1.0,
+    "total": 421.05,
+    "within_budget": false,
+    "over_by_pct": 5.3,
+    "over_budget_flagged": true,
+    "budget_behaviour_ok": true,
+    "cost_lines": 4,
+    "sourced_share": 0.25,
+    "downgraded_lines": 0,
+    "reference_error_pct": null
+  }
+}

@@ -1,0 +1,30 @@
+CASE: paris_3d_1p_usd   CONFIG: agent   STATUS: awaiting_approval
+Request: Paris, 3 days, 1 traveller(s), budget 1000 USD, interests: food, museums
+
+Day 1: Iconic Landmarks and Historic Dining
+   Morning    Eiffel Tower  - Start your day visiting the world-renowned symbol of Paris.
+   Lunch      Café de Flore  - Enjoy traditional Parisian cafe culture and people-watching.
+   Afternoon  Arc de Triomphe  - Visit the majestic monument honoring those who fought for France.
+   Evening    Le Procope  - Dine at one of Paris's historic culinary spots.
+Day 2: World-Class Museums and Cathedrals
+   Morning    Louvre  - Explore the exceptional collections in the world's largest art museum.
+   Lunch      Lunch near Louvre  - Enjoy a meal near the museum area.
+   Afternoon  Musée d'Orsay  - Discover masterworks of nineteenth-century art.
+   Evening    Notre-Dame de Paris  - Admire the historic medieval Catholic cathedral.
+Day 3: Montmartre and Modern Culture
+   Morning    Basilique du Sacré-Cœur  - Visit the stunning basilica perched high on the hill of Montmartre.
+   Lunch      Lunch in Montmartre  - Grab lunch at a sidewalk cafe in the neighborhood.
+   Afternoon  Centre Pompidou  - Explore the vibrant center for modern art and culture.
+   Evening    Moulin Rouge  - Experience the famous cabaret and entertainment venue.
+
+BUDGET
+   accommodation      332.00 USD [sourced] Hotel accommodation per room per night (2 x 166 USD) https://www.budgetyourtrip.com/hotels/france/paris-2988507
+   food               243.00 USD [sourced] Food and meals per person per day (3 x 81 USD) https://www.budgetyourtrip.com/france/paris
+   transport           49.23 USD [estimate] Local transport per person per day (3 x 15 EUR) 
+   activities          38.29 USD [estimate] Eiffel Tower (1 x 35 EUR) 
+   activities          24.07 USD [estimate] Louvre (1 x 22 EUR) 
+   activities          17.50 USD [estimate] Musée d'Orsay (1 x 16 EUR) 
+   activities          16.41 USD [estimate] Centre Pompidou (1 x 15 EUR) 
+   activities         155.33 USD [sourced] Moulin Rouge (1 x 142 EUR) https://ticketsmoulinrouge.com/moulin-rouge-show-guide/moulin-rouge-ticket-prices/
+   buffer              87.58 USD [estimate] 10% contingency buffer 
+   TOTAL 963.41 vs budget 1000

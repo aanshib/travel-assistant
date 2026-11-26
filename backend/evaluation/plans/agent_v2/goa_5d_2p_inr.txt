@@ -1,0 +1,37 @@
+CASE: goa_5d_2p_inr   CONFIG: agent   STATUS: awaiting_approval
+Request: Goa, 5 days, 2 traveller(s), budget 30000 INR, interests: beaches, food
+
+Day 1: North Goa Beaches - Calangute and Baga
+   Morning    Calangute Beach  - Start your exploration of North Goa beaches.
+   Lunch      Lunch in Calangute area  - Enjoy traditional local dishes influenced by Portuguese and Indian flavors.
+   Afternoon  Baga Beach  - Continue beach hopping to experience the vibrant coastline.
+   Evening    Candolim Beach  - Relax and watch the sunset along the shore.
+Day 2: Historical Forts and Coastal Views
+   Morning    Fort Aguada  - Explore the historic Portuguese fort overlooking the sea.
+   Lunch      Lunch near Fort Aguada  - Savor regional culinary specialties.
+   Afternoon  Chapora Fort  - Visit the iconic fort for panoramic views of the surrounding coast.
+   Evening    Vagator Beach  - Unwind at the beach near the fort as evening approaches.
+Day 3: Heritage and Culture
+   Morning    Basilica of Bom Jesus  - Discover the rich Portuguese heritage and historic architecture.
+   Lunch      Lunch in Heritage area  - Try traditional local dishes.
+   Afternoon  Fontainhas  - Walk through the historic Latin Quarter known for its unique culture and colorful streets.
+   Evening    Anjuna Beach  - Experience the famous coastline as the day winds down.
+Day 4: Northern Coastlines and Waterfalls
+   Morning    Dudhsagar Falls  - Marvel at the majestic cascading waterfall.
+   Lunch      Lunch near Dudhsagar area  - Enjoy local food after exploring nature.
+   Afternoon  Morjim Beach  - Visit the scenic coastline of North Goa.
+   Evening    Arambol Beach  - Relax by the shore and enjoy the evening atmosphere.
+Day 5: South Goa Serenity
+   Morning    Palolem Beach  - Explore the beautiful coastline in South Goa.
+   Lunch      Lunch near Palolem  - Taste authentic coastal cuisine.
+   Afternoon  Patnem Beach  - Stroll along this quieter beach destination.
+   Evening    Colva Beach  - Conclude your trip with a peaceful evening by the sea.
+
+BUDGET
+   accommodation     8000.00 INR [estimate] accommodation: price per room per night, quantity = 4 (4 nights x 1 room(s)) (4 x 2000 INR) 
+   food             10000.00 INR [estimate] food: price per person per day, quantity = 10 (10 x 1000 INR) 
+   transport         8000.00 INR [estimate] transport: local transport price per person per day, quantity = 10 (10 x 800 INR) 
+   activities          50.00 INR [estimate] Fort Aguada entry fee (1 x 50 INR) 
+   activities          50.00 INR [estimate] Basilica of Bom Jesus entry fee (1 x 50 INR) 
+   buffer            2610.00 INR [estimate] 10% contingency buffer 
+   TOTAL 28710.00 vs budget 30000

@@ -1,0 +1,29 @@
+CASE: goa_5d_2p_inr   CONFIG: agent   STATUS: awaiting_approval
+Request: Goa, 5 days, 2 traveller(s), budget 30000 INR, interests: beaches, food
+
+Day 1: North Goa Beaches and Shacks
+   Morning    Baga Beach  - Start the trip with a visit to Baga Beach to enjoy the vibrant coastline.
+   Lunch      Local beach shack  - Try traditional Goan dishes like fish curry rice at a local beach shack.
+   Afternoon  Calangute Beach  - Head over to Calangute Beach to relax by the shore and take in the sea breeze.
+Day 2: Northern Exploration
+   Morning    Arambol Beach  - Explore Arambol Beach, renting a scooter or motorbike to easily navigate the area.
+   Lunch      Lunch in Arambol  - Enjoy local food near the coastal area.
+   Evening    Bebinca tasting  - Taste traditional bebinca at a local beach shack.
+Day 3: Historical Goa
+   Morning    Basilica of Bom Jesus  - Visit the Basilica of Bom Jesus to explore the rich history and unique blend of cultures.
+   Lunch      Lunch in Old Goa  - Enjoy a traditional Goan meal featuring fish curry rice.
+Day 4: Waterfalls Adventure
+   Morning    Dudhsagar Falls  - Experience the majestic Dudhsagar Falls as part of your outdoor activities.
+   Lunch      Lunch near Dudhsagar Falls  - Have lunch near the waterfall area.
+Day 5: Southern Relaxation
+   Morning    Palolem Beach  - Relax at Palolem Beach, enjoying the scenic coastline and peaceful atmosphere.
+   Lunch      Local beach shack  - Have a final meal of fish curry rice and bebinca at a local beach shack.
+
+BUDGET
+   accommodation     8000.00 INR [estimate] budget hotel room per night (4 x 2000 INR) 
+   food             10000.00 INR [estimate] meals per person per day (10 x 1000 INR) 
+   transport         5000.00 INR [estimate] local transport per person per day (10 x 500 INR) 
+   activities           0.00 INR [estimate] Basilica of Bom Jesus entry (2 x 0 INR) 
+   activities        1000.00 INR [estimate] Dudhsagar Falls entry and jeep safari (2 x 500 INR) 
+   buffer            2400.00 INR [estimate] 10% contingency buffer 
+   TOTAL 26400.00 vs budget 30000

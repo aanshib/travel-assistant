@@ -9,12 +9,48 @@ from crewai.flow.flow import Flow, listen, start
 from pydantic import BaseModel, Field
 
 from app import config
-from app.agents.research import run_research
-from app.agents.itinerary import run_itinerary
-from app.agents.budget import run_budget
+from app.agents.research import run_research as _run_research
+from app.agents.itinerary import run_itinerary as _run_itinerary
+from app.agents.budget import run_budget as _run_budget
 from app.schemas.trip import (
     TripRequest, DestinationBrief, Itinerary, Budget, TripPlan, TripStatus,
 )
+
+
+TRANSIENT_MARKERS = ("503", "unavailable", "429", "overloaded", "high demand",
+                     "rate limit", "timed out", "timeout", "resource_exhausted")
+RETRY_WAITS = (15, 30, 60)   # seconds to wait before retry 1, 2, 3
+
+
+def with_retry(fn, waits=RETRY_WAITS, sleep=time.sleep, backup=None):
+    """Wrap an agent step. If the LLM provider is briefly overloaded (503/429), wait and
+    retry. If it still fails, ask `backup()` (switch to Groq) and try once more."""
+    if backup is None:
+        from app.llm import switch_to_backup as backup
+
+    def wrapper(*args, **kwargs):
+        switched = False
+        while True:
+            for i in range(len(waits) + 1):
+                try:
+                    return fn(*args, **kwargs)
+                except Exception as e:
+                    transient = any(m in str(e).lower() for m in TRANSIENT_MARKERS)
+                    if not transient:
+                        raise
+                    if i == len(waits):
+                        if switched or not backup():
+                            raise
+                        switched = True
+                        break                      # restart the waits on the backup LLM
+                    print(f"[retry] provider busy, waiting {waits[i]}s then retrying ({i + 1}/{len(waits)})")
+                    sleep(waits[i])
+    return wrapper
+
+
+run_research = with_retry(_run_research)
+run_itinerary = with_retry(_run_itinerary)
+run_budget = with_retry(_run_budget)
 
 
 def plan_with_budget_check(req, brief, user_feedback, log, started_at):

@@ -1,0 +1,33 @@
+CASE: tokyo_5d_2p_usd_impossible   CONFIG: agent   STATUS: awaiting_approval
+Request: Tokyo, 5 days, 2 traveller(s), budget 400 USD, interests: food
+
+Day 1: Shinjuku Exploration and Food
+   Morning    Shinjuku  - Explore ultramodern skyscrapers and lively commercial streets.
+   Lunch      Ichiran  - Enjoy casual ramen at Ichiran.
+   Evening    Omoide Yokocho  - Experience late-night izakayas and casual dining.
+   Night      Golden Gai  - Wander through the historic drinking alleys.
+Day 2: Shibuya Food Neighborhood
+   Morning    Shibuya  - Explore the diverse food neighborhood and commercial hub.
+   Lunch      Rokurinsha  - Have a wonderful meal featuring famous dipping noodles.
+   Afternoon  Narisawa  - Experience high-end dining (booked well in advance).
+Day 3: Imperial Palace and Ginza Luxury
+   Morning    Imperial Palace  - Visit the historic site surrounded by moats and gardens.
+   Lunch      Sukiyabashi Jiro  - Savor world-renowned sushi in Ginza.
+   Afternoon  Ginza  - Stroll through the wealthy commercial district.
+Day 4: Tsukiji and Asakusa Heritage
+   Morning    Tsukiji Outer Market  - Explore the bustling food stalls and seafood vendors.
+   Lunch      Lunch in Asakusa  - Enjoy local food in the historic Asakusa district.
+   Afternoon  Asakusa  - Discover traditional sights and culture.
+Day 5: Ueno and Akihabara Culture
+   Morning    Ueno  - Walk around the cultural and park area of Ueno.
+   Lunch      Lunch in Ueno  - Taste local dishes near Ueno.
+   Afternoon  Akihabara  - Explore electronics, pop culture, and commercial streets.
+
+BUDGET
+   accommodation      120.00 USD [estimate] Hostel private room or budget hotel per night (4 x 30 USD) 
+   food               200.00 USD [estimate] Daily food budget per person (10 x 20 USD) 
+   transport           62.77 USD [sourced] Local transport per person per day (10 x 1000 JPY) https://tokyocheapo.com/travel/transport/tokyo-one-day-passes/
+   activities           0.00 USD [estimate] Imperial Palace paid tours/exhibitions (2 x 0 USD) 
+   buffer              38.28 USD [estimate] 10% contingency buffer 
+   TOTAL 421.05 vs budget 400
+NOTE: Could not fit the budget after 3 attempt(s). Cheapest estimate: 421.05 USD vs your budget 400 (about 21.05 over). Consider a higher budget or fewer days.

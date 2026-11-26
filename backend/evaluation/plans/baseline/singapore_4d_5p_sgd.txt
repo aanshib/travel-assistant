@@ -1,0 +1,27 @@
+CASE: singapore_4d_5p_sgd   CONFIG: baseline   STATUS: awaiting_approval
+Request: Singapore, 4 days, 5 traveller(s), budget 2500 SGD, interests: family, sightseeing
+
+Day 1: Iconic Marina Bay Sightseeing
+   Morning    Merlion Park  - Start the trip with family photos at Singapore's famous half-lion, half-fish statue overlooking the bay.
+   Afternoon  ArtScience Museum  - Explore the family-friendly futuristic interactive digital installations at the lotus-inspired museum.
+   Evening    Spectra Light and Water Show at Marina Bay Sands  - Enjoy the complimentary outdoor light, water, and music show by the bay.
+Day 2: Nature and Gardens by the Bay
+   Morning    Singapore Botanic Gardens  - Stroll through the UNESCO World Heritage site and visit the National Orchid Garden.
+   Afternoon  Gardens by the Bay Outdoor Gardens  - Walk around the expansive waterfront gardens and view the majestic Supertrees.
+   Evening    Garden Rhapsody Light Show  - Watch the Supertrees come alive with dazzling lights and music.
+Day 3: Cultural Heritage and Chinatown
+   Morning    Buddha Tooth Relic Temple and Museum  - Discover the rich cultural heritage and stunning architecture in the heart of Chinatown.
+   Afternoon  Chinatown Street Market  - Browse local crafts, souvenirs, and traditional snacks with the family.
+   Evening    Clarke Quay Riverside  - Take a relaxing evening stroll along the historic riverside quayside area.
+Day 4: Sentosa Island Leisure
+   Morning    Palawan Beach Sentosa  - Relax on the family-friendly sandy shores and walk across to the southernmost point of continental Asia.
+   Afternoon  Sentosa Boardwalk  - Enjoy scenic coastal views while walking across the themed gardens linking Sentosa to the mainland.
+   Evening    Wings of Time  - Conclude the trip with a magical night show featuring water, laser, and fire effects.
+
+BUDGET
+   accommodation     1350.00 SGD [estimate] Family room accommodation per night (9 x 150 SGD) 
+   food              1000.00 SGD [estimate] Daily food and hawker meals per person (20 x 50 SGD) 
+   transport          300.00 SGD [estimate] MRT and public transport per person per day (20 x 15 SGD) 
+   activities         150.00 SGD [estimate] Paid attractions and entry tickets per person (5 x 30 SGD) 
+   buffer             280.00 SGD [estimate] 10% contingency buffer 
+   TOTAL 3080.00 vs budget 2500

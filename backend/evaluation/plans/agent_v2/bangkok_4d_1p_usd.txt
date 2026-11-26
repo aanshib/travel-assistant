@@ -1,0 +1,33 @@
+CASE: bangkok_4d_1p_usd   CONFIG: agent   STATUS: awaiting_approval
+Request: Bangkok, 4 days, 1 traveller(s), budget 300 USD, interests: food, temples
+
+Day 1: Grand Temples of the Old City
+   Morning    Grand Palace  - Explore the magnificent palace complex. Remember to dress respectfully, covering shoulders and knees.
+   Midday     Temple of the Emerald Buddha  - Visit the highly revered Buddhist temple located within the precincts of the Grand Palace.
+   Lunch      Lunch in the Old City area  - Enjoy local food options near the historic temple district.
+   Afternoon  Wat Pho  - Visit the famous temple known for its giant reclining Buddha, located close to the palace grounds.
+Day 2: Riverside Temples and Culture
+   Morning    Wat Arun  - Admire the stunning temple on the Thonburi west bank of the Chao Phraya River.
+   Lunch      Lunch near Chao Phraya River  - Dine at a local spot overlooking the river.
+   Afternoon  Chao Phraya River  - Use river boats to navigate around traffic congestion and experience the historic waterway.
+   Evening    Khaosan Road  - Experience the vibrant atmosphere and lively street scene.
+Day 3: Historic Shrines and Chinatown Food
+   Morning    Wat Suthat  - Discover one of the oldest and most impressive Buddhist temples in Bangkok.
+   Midday     Wat Saket  - Climb the Golden Mount for panoramic views of the city.
+   Lunch      Lunch near the historic district  - Sample authentic local dishes in the historic quarter.
+   Evening    Yaowarat Road  - Immerse yourself in Bangkok's bustling Chinatown and vibrant food scene.
+Day 4: Markets and Architectural Masterpieces
+   Morning    Chatuchak Weekend Market  - Explore one of the world's largest weekend markets for local goods and food.
+   Lunch      Lunch at Chatuchak  - Try diverse street food and local delicacies at the market.
+   Afternoon  Wat Benchamabophit  - Visit the stunning Marble Temple, known for its ornate European-influenced architecture.
+   Evening    Wat Traimit  - View the magnificent temple housing the world's largest massive gold Buddha statue.
+
+BUDGET
+   accommodation       72.00 USD [sourced] accommodation: price per room per night, quantity = 3 (3 nights x 1 room(s)) (3 x 24 USD) https://www.momondo.com/hotels/Bangkok-Hotels_Budget.Hbu.26166.hotel.ksp
+   food                80.00 USD [estimate] food: price per person per day, quantity = 4 (4 x 20 USD) 
+   transport           40.00 USD [estimate] transport: local transport price per person per day, quantity = 4 (4 x 10 USD) 
+   activities          14.65 USD [sourced] Grand Palace & Temple of the Emerald Buddha (1 x 500 THB) https://www.emerald-buddha.com/entrance-fee
+   activities           8.79 USD [sourced] Wat Pho (1 x 300 THB) https://wat-pho.org/tickets/
+   activities           5.86 USD [sourced] Wat Arun (1 x 200 THB) https://bangkokauthority.com/en/articles/wat-arun-bangkok-tickets-official-or-which-offer
+   buffer              22.13 USD [estimate] 10% contingency buffer 
+   TOTAL 243.43 vs budget 300

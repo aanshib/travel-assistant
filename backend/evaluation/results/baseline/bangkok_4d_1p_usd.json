@@ -1,0 +1,245 @@
+{
+  "case": {
+    "id": "bangkok_4d_1p_usd",
+    "destination": "Bangkok",
+    "num_days": 4,
+    "travelers": 1,
+    "budget": 300,
+    "currency": "USD",
+    "interests": [
+      "food",
+      "temples"
+    ],
+    "pace": "moderate",
+    "expected_feasible": true,
+    "reference_total": null,
+    "note": "Cheap destination, low budget"
+  },
+  "config": "baseline",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "awaiting_approval",
+  "error": null,
+  "latency_sec": 5.2,
+  "itinerary": {
+    "days": [
+      {
+        "day": 1,
+        "title": "Historic Rattanakosin and Riverside Temples",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Grand Palace and Wat Phra Kaew",
+            "description": "Explore the breathtaking former royal residence and the Temple of the Emerald Buddha.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Midday",
+            "name": "Wat Pho",
+            "description": "Visit the Temple of the Reclining Buddha and enjoy a traditional Thai massage on-site.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Wat Arun",
+            "description": "Cross the Chao Phraya River on a local ferry to admire the stunning porcelain-encrusted spires of the Temple of Dawn.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Tha Tien Street Food",
+            "description": "Sample authentic local Thai dishes at the riverside food stalls near the pier.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Old Town Charms and Chinatown Feasts",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Wat Suthat and Giant Swing",
+            "description": "Marvel at the giant red swing and explore the stunning architecture of Wat Suthat.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Midday",
+            "name": "Loha Prasat (Metal Castle)",
+            "description": "Discover Bangkok's unique multispired metal monastery at Wat Ratchanaddaram.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Golden Mount (Wat Saket)",
+            "description": "Climb the man-made hill for panoramic views of the historic city center.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Yaowarat Road Chinatown Food Walk",
+            "description": "Dine on world-famous street food along Bangkok's bustling Chinatown thoroughfare.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Modern Canals and Cultural Flavors",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Wat Traimit",
+            "description": "See the massive Golden Buddha statue housed in this impressive temple near Chinatown.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Midday",
+            "name": "Jim Thompson House Museum Gardens",
+            "description": "Stroll through the lush traditional teakwood house complex of the silk entrepreneur.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Saen Saep Canal Boat Ride",
+            "description": "Take an authentic local water taxi along the historic Bangkok canal network.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Or Tor Kor Market",
+            "description": "Savor premium local Thai fruits, desserts, and cooked dishes at one of the world's best fresh markets.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Thonburi Canals and Culinary Finale",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Wat Paknam Bhasicharoen",
+            "description": "Admire the colossal giant seated Buddha statue and stunning glass stupa in Thonburi.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Midday",
+            "name": "Artist's House (Baandam Bangkok)",
+            "description": "Walk along the wooden walkways of Khlong Luang to find art galleries and traditional puppet shows.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Wat Kudi Chin",
+            "description": "Explore the historic Portuguese-Thai riverside community and taste local sacred snacks.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Silom Night Market Street Food",
+            "description": "Enjoy a final dinner of spicy papaya salad, pad Thai, and mango sticky rice.",
+            "estimated_cost": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "lines": [
+      {
+        "category": "accommodation",
+        "description": "Budget hostel private room or guesthouse per night (3 x 30 USD)",
+        "amount": 90.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "food",
+        "description": "Daily food budget for street food and local eateries (4 x 25 USD)",
+        "amount": 100.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "transport",
+        "description": "Daily public transit (BTS Skytrain, MRT, and river boats) (4 x 10 USD)",
+        "amount": 40.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Grand Palace and Wat Phra Kaew entry ticket (1 x 15 USD)",
+        "amount": 15.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Wat Pho entry ticket (1 x 8 USD)",
+        "amount": 8.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Wat Arun entry ticket (1 x 6 USD)",
+        "amount": 6.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Golden Mount entry ticket (1 x 3 USD)",
+        "amount": 3.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Wat Traimit entry ticket (1 x 3 USD)",
+        "amount": 3.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "buffer",
+        "description": "10% contingency buffer",
+        "amount": 26.5,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      }
+    ],
+    "user_budget": 300.0,
+    "currency": "USD",
+    "warnings": []
+  },
+  "brief": null,
+  "notes": [],
+  "metrics": {
+    "completed": true,
+    "days_correct": true,
+    "pace_ok_share": 1.0,
+    "duplicate_activities": 0,
+    "grounded_share": null,
+    "total": 291.5,
+    "within_budget": true,
+    "over_by_pct": 0.0,
+    "over_budget_flagged": null,
+    "budget_behaviour_ok": true,
+    "cost_lines": 8,
+    "sourced_share": 0.0,
+    "downgraded_lines": 0,
+    "reference_error_pct": null
+  }
+}

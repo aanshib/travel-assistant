@@ -24,7 +24,13 @@ def build_research_agent(llm) -> Agent:
     )
 
 
+def min_places(num_days: int) -> int:
+    """How many distinct places the brief should contain for a trip this long."""
+    return min(24, max(8, 3 * num_days))
+
+
 def build_research_task(agent: Agent, req: TripRequest) -> Task:
+    need = min_places(req.num_days)
     interests = ", ".join(req.interests) if req.interests else "general sightseeing"
     return Task(
         description=(
@@ -39,6 +45,9 @@ def build_research_task(agent: Agent, req: TripRequest) -> Task:
             "Rules:\n"
             "- Attractions and tips MUST match the traveler's interests (e.g. food and "
             "museums): pick specific named places/dishes from the guide's See/Eat/Do sections.\n"
+            f"- The brief must list AT LEAST {need} different named places (the trip is "
+            f"{req.num_days} days long and each day needs several). Take them from the guide's "
+            "See/Do/Eat sections and from searches; spread across the interests.\n"
             "- List each place ONCE (never both 'Louvre' and 'Musee du Louvre').\n"
             "- Only use facts from tool results. Do NOT invent facts or URLs. If the tools "
             "gave no safety information, write 'No safety information found in sources'.\n"
@@ -48,7 +57,7 @@ def build_research_task(agent: Agent, req: TripRequest) -> Task:
             "- If a tool returns an error, say so in the summary and continue."
         ),
         expected_output=(
-            "A destination brief with: summary, best season, 5-8 attractions matching "
+            f"A destination brief with: summary, best season, at least {need} attractions matching "
             "the interests, local tips, safety notes, a weather note, and sources."
         ),
         agent=agent,

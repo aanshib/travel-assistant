@@ -1,0 +1,33 @@
+CASE: bali_7d_2p_usd   CONFIG: baseline   STATUS: awaiting_approval
+Request: Bali, 7 days, 2 traveller(s), budget 1500 USD, interests: beaches, culture
+
+Day 1: Arrival and Sunset in Seminyak
+   Afternoon  Seminyak Beach  - Check into your hotel and take a leisurely stroll along the sandy shores of Seminyak Beach to shake off any travel fatigue.
+   Evening    Double Six Beach  - Relax at one of the famous beachside beanbag bars and watch the stunning Bali sunset.
+Day 2: Coastal Temples of South Bali
+   Morning    Tanah Lot Temple  - Visit the iconic sea temple perched on a rock formation, taking in the cultural significance and ocean views at a relaxed pace.
+   Afternoon  Canggu Coastal Walk  - Stroll along the bohemian coastline of Canggu, enjoying the relaxed surf culture and ocean breeze.
+Day 3: Journey to Cultural Ubud
+   Morning    Tegenungan Waterfall  - Drive inland towards Ubud and enjoy the refreshing scenery of this accessible lush jungle waterfall.
+   Afternoon  Ubud Art Market  - Wander through the vibrant market stalls showcasing local handicrafts, textiles, and art created by Balinese artisans.
+Day 4: Ubud Royal Heritage and Nature
+   Morning    Ubud Royal Palace  - Explore the historic Puri Saren Agung in the heart of Ubud, admiring the traditional architecture and royal courtyards.
+   Afternoon  Campuhan Ridge Walk  - Take a tranquil, scenic walk along the grassy ridge overlooking lush valleys and traditional hillside villages.
+Day 5: Terraced Landscapes of Central Bali
+   Morning    Tegallalang Rice Terraces  - Admire the breathtaking cascading green rice paddies and learn about the traditional Subak irrigation system.
+   Afternoon  Pura Tirta Empul  - Experience the sacred Hindu Balinese water temple and observe the holy spring purification pools.
+Day 6: Southern Peninsula Cliffs
+   Afternoon  Padang Padang Beach  - Head south to relax on a picturesque hidden beach framed by dramatic limestone cliffs and clear turquoise waters.
+   Evening    Uluwatu Temple  - Visit the majestic cliffside temple overlooking the Indian Ocean to experience the serene sunset atmosphere.
+Day 7: Sanur Seaside Relaxation
+   Morning    Sanur Beach Boardwalk  - Enjoy a peaceful morning walk along the calm, relaxed eastern coastline of Sanur.
+   Afternoon  Le Mayeur Museum  - Discover the former home and art collection of the Belgian impressionist painter Adrien-Jean Le Mayeur, immersed in Balinese culture.
+
+BUDGET
+   accommodation      510.00 USD [estimate] Comfortable hotel room per night (6 x 85 USD) 
+   food               350.00 USD [estimate] Daily meals and drinks per person (14 x 25 USD) 
+   transport          210.00 USD [estimate] Daily scooter rental and fuel / local transport per person (14 x 15 USD) 
+   activities           6.00 USD [estimate] Entry ticket for Tirta Empul Temple (2 x 3 USD) 
+   activities           8.00 USD [estimate] Entry ticket for Uluwatu Temple (2 x 4 USD) 
+   buffer             108.40 USD [estimate] 10% contingency buffer 
+   TOTAL 1192.40 vs budget 1500

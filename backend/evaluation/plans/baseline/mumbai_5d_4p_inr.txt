@@ -1,0 +1,39 @@
+CASE: mumbai_5d_4p_inr   CONFIG: baseline   STATUS: awaiting_approval
+Request: Mumbai, 5 days, 4 traveller(s), budget 50000 INR, interests: food, sightseeing
+
+Day 1: Colaba Heritage and Iconic Streets
+   Morning    Gateway of India  - Start your Mumbai journey at this historic waterfront arch monument overlooking the Arabian Sea.
+   Late Morning Colaba Causeway  - Stroll down the vibrant street market filled with local crafts, clothing, and souvenirs.
+   Afternoon  Café Mondegar  - Enjoy a classic lunch and soak in the retro atmosphere of this legendary Mumbai eatery.
+   Evening    Marine Drive  - Take a relaxing evening walk along the Queen's Necklace promenade as the city lights up.
+Day 2: Fort District and Street Food Tour
+   Morning    Chhatrapati Shivaji Maharaj Vastu Sangrahalaya  - Explore India's premier art and history museum housed in striking Indo-Saracenic architecture.
+   Late Morning Chhatrapati Shivaji Maharaj Terminus  - Admire the magnificent Victorian Gothic architecture of this bustling UNESCO World Heritage railway station.
+   Afternoon  Kyani & Co.  - Savor traditional bun maska and chai at one of Mumbai's oldest surviving Irani cafes.
+   Evening    Mohammed Ali Road  - Dive into an authentic culinary adventure sampling legendary kebabs and sweet treats.
+Day 3: Island Cave Temples and Coastal Views
+   Morning    Elephanta Caves  - Take a scenic ferry ride across the harbor to explore ancient rock-cut cave temples dedicated to Lord Shiva.
+   Afternoon  Bademiya  - Relish a hearty lunch of legendary rolls and Mughlai delicacies near the harbor.
+   Late Afternoon Haji Ali Dargah  - Walk along the narrow causeway to visit the striking Indo-Islamic shrine located on an islet.
+   Evening    Worli Sea Face  - Unwind with gentle sea breezes and panoramic views of the Bandra-Worli Sea Link.
+Day 4: Bandra Bohemian Vibe and Local Flavors
+   Morning    Bandra Fort  - Visit the historic Castella de Aguada for stunning views overlooking the Arabian Sea and the sea link.
+   Late Morning Mount Mary Church  - Explore the serene and historic Catholic basilica nestled on a hill overlooking the sea.
+   Afternoon  Linking Road  - Browse through popular local boutiques and street-side shopping stalls in Mumbai's trendy suburb.
+   Evening    Carter Road Promenade  - Dine at a vibrant seaside café and sample local chaat as the sun sets over the ocean.
+Day 5: Local Markets and Sunset Leisure
+   Morning    Crawford Market  - Experience the bustling sensory overload of Mumbai's historic wholesale produce and pet market.
+   Late Morning Shree Mumbadevi Temple  - Visit the historic temple that gave the city its name, located in the vibrant old market district.
+   Afternoon  Soam  - Relish a comforting and delicious vegetarian Gujarati Thali for a wholesome local lunch.
+   Evening    Girgaon Chowpatty  - End your trip by relaxing on the beach and tasting iconic Mumbai street food like bhel puri.
+
+BUDGET
+   accommodation    20000.00 INR [estimate] Budget hotel room per night for 2 rooms (8 x 2500 INR) 
+   food             16000.00 INR [estimate] Daily food and local eats per person (20 x 800 INR) 
+   transport         8000.00 INR [estimate] Local transport (taxis, trains, auto-rickshaws) per person (20 x 400 INR) 
+   activities         400.00 INR [estimate] CSMVS Museum entry fee per person (4 x 100 INR) 
+   activities        1000.00 INR [estimate] Elephanta Caves ferry ticket per person (4 x 250 INR) 
+   activities         160.00 INR [estimate] Elephanta Caves entry ticket per person (4 x 40 INR) 
+   activities           0.00 INR [estimate] Bandra Fort photography permit/entry per person (4 x 0 INR) 
+   buffer            4556.00 INR [estimate] 10% contingency buffer 
+   TOTAL 50116.00 vs budget 50000

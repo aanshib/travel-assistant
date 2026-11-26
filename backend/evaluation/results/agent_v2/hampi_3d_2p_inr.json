@@ -1,0 +1,246 @@
+{
+  "case": {
+    "id": "hampi_3d_2p_inr",
+    "destination": "Hampi",
+    "num_days": 3,
+    "travelers": 2,
+    "budget": 15000,
+    "currency": "INR",
+    "interests": [
+      "heritage"
+    ],
+    "pace": "moderate",
+    "expected_feasible": true,
+    "reference_total": null,
+    "note": "Small town, little web coverage"
+  },
+  "config": "agent",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "awaiting_approval",
+  "error": null,
+  "latency_sec": 102.3,
+  "itinerary": {
+    "days": [
+      {
+        "day": 1,
+        "title": "Heart of Hampi Heritage",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Virupaksha Temple",
+            "description": "Begin your journey exploring the iconic active temple at the center of Hampi's ruins.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Mid-Day",
+            "name": "Pan Supaari Street",
+            "description": "Explore the archaeological markers along Pan Supaari Street to appreciate the historical trading significance of the Vijayanagara Empire.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in Hampi Center",
+            "description": "Enjoy a relaxing lunch near the central temple area.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Tungabhadra River Oasis",
+            "description": "Take time to observe the unique landscape blending ancient boulder formations with lush riverine agriculture.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Architectural Marvels and Royal Enclosure",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Vitthala Temple",
+            "description": "Discover one of Hampi's most magnificent and grand temple structures.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Late Morning",
+            "name": "Stone Chariot",
+            "description": "Marvel at the exquisite monolithic stone chariot located within the temple complex.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch near Vitthala Complex",
+            "description": "Pause for lunch close to the temple grounds.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Hazara Rama Temple",
+            "description": "Admire the intricate bas-reliefs depicting the Ramayana on the walls of this royal temple.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Royal Splendor and Palaces",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Lotus Mahal",
+            "description": "Visit the beautifully proportioned two-story pavilion showcasing unique Indo-Islamic architecture.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Mid-Day",
+            "name": "Elephant Stables",
+            "description": "Tour the grand domed chambers that once housed the royal elephants of the empire.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch near Royal Enclosure",
+            "description": "Dine near the royal center before your afternoon visits.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Queen's Bath",
+            "description": "Inspect the ornate indoor aqueduct-fed bathing chamber used by the royals.",
+            "estimated_cost": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "lines": [
+      {
+        "category": "accommodation",
+        "description": "Budget hotel room in Hampi (2 x 1812 INR)",
+        "amount": 3624.0,
+        "currency": "INR",
+        "kind": "sourced",
+        "source": {
+          "title": "𝐁𝐮𝐝𝐠𝐞𝐭 𝐇𝐨𝐭𝐞𝐥𝐬 in Hampi start @ Rs. 944 - Budget Hotel...",
+          "url": "https://www.makemytrip.com/hotels/budget-hotels-in-hampi.html"
+        }
+      },
+      {
+        "category": "food",
+        "description": "Daily food and meals in Hampi (6 x 500 INR)",
+        "amount": 3000.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "transport",
+        "description": "Local transport per person per day (6 x 300 INR)",
+        "amount": 1800.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Vitthala Temple entry ticket (2 x 40 INR)",
+        "amount": 80.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Royal Enclosure and Lotus Mahal entry ticket (2 x 40 INR)",
+        "amount": 80.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "buffer",
+        "description": "10% contingency buffer",
+        "amount": 858.4,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      }
+    ],
+    "user_budget": 15000.0,
+    "currency": "INR",
+    "warnings": []
+  },
+  "brief": {
+    "summary": "Hampi, located in Karnataka, India, is the site of the once-magnificent capital of the Vijayanagara Empire and a UNESCO World Heritage site. Surrounded by a stunning landscape of millions of boulders, lush palm, banana, and mango trees, and rice paddies near the Tungabhadra River, Hampi offers an extraordinary heritage experience featuring ancient temples, ruins, monolithic statues, palaces, and historical streets.",
+    "best_season": "October to March",
+    "attractions": [
+      "Virupaksha Temple",
+      "Vitthala Temple",
+      "Stone Chariot",
+      "Lotus Mahal",
+      "Elephant Stables",
+      "Hazara Rama Temple",
+      "Queen's Bath",
+      "Pan Supaari Street",
+      "Tungabhadra River Oasis"
+    ],
+    "local_tips": [
+      "Hire a licensed local guide to understand the history, legends, and grandeur of Hampi's ruins.",
+      "Explore the archaeological markers like Pan Supaari Street to appreciate the historical trading significance of the Vijayanagara Empire.",
+      "Take time to observe the unique landscape blending ancient boulder formations with lush riverine agriculture."
+    ],
+    "safety_notes": [
+      "No safety information found in sources"
+    ],
+    "weather_note": "Temperatures in late November range from highs around 30.5°C to 31.5°C down to comfortable lows around 17.9°C to 23°C, with minimal rain.",
+    "sources": [
+      {
+        "title": "Hampi",
+        "url": "https://en.wikivoyage.org/wiki/Hampi"
+      },
+      {
+        "title": "Hampi Travel Guide 2026 - Best Time, Safety & Tips",
+        "url": "https://tripdrafts.com/guides/hampi"
+      },
+      {
+        "title": "Best Time to Visit Hampi: Month Guide | Lets Travel Karnataka",
+        "url": "https://letstravelkarnataka.com/blog/best-time-to-visit-hampi-month-by-month-guide"
+      },
+      {
+        "title": "Best Season to Visit Hampi: Month-by-Month | Lets Travel ...",
+        "url": "https://letstravelkarnataka.com/blog/best-season-to-visit-hampi-month-by-month-reality"
+      },
+      {
+        "title": "A Complete Hampi Tour Guide For 2026 - darkgreenadventures.com",
+        "url": "https://www.darkgreenadventures.com/hampi-tour-guide/"
+      },
+      {
+        "title": "Hampi – Places to Visit, History & Travel Guide | Karnataka ...",
+        "url": "https://karnatakatourism.org/en/destinations/hampi/"
+      },
+      {
+        "title": "Open-Meteo Forecast API",
+        "url": "https://open-meteo.com"
+      }
+    ]
+  },
+  "notes": [],
+  "metrics": {
+    "completed": true,
+    "days_correct": true,
+    "pace_ok_share": 1.0,
+    "duplicate_activities": 0,
+    "grounded_share": 1.0,
+    "total": 9442.4,
+    "within_budget": true,
+    "over_by_pct": 0.0,
+    "over_budget_flagged": null,
+    "budget_behaviour_ok": true,
+    "cost_lines": 5,
+    "sourced_share": 0.2,
+    "downgraded_lines": 0,
+    "reference_error_pct": null
+  }
+}

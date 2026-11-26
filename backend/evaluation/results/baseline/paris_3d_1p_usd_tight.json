@@ -1,0 +1,172 @@
+{
+  "case": {
+    "id": "paris_3d_1p_usd_tight",
+    "destination": "Paris",
+    "num_days": 3,
+    "travelers": 1,
+    "budget": 300,
+    "currency": "USD",
+    "interests": [
+      "museums"
+    ],
+    "pace": "moderate",
+    "expected_feasible": null,
+    "reference_total": null,
+    "note": "Expensive city, tight budget"
+  },
+  "config": "baseline",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "awaiting_approval",
+  "error": null,
+  "latency_sec": 12.1,
+  "itinerary": {
+    "days": [
+      {
+        "day": 1,
+        "title": "Heart of Paris and Masterpieces",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Louvre Museum",
+            "description": "Explore the world's largest art museum and historic monument, home to the Mona Lisa and Venus de Milo.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Musée de l'Orangerie",
+            "description": "Admire Monet's monumental Water Lilies in specially designed oval rooms.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Late Afternoon",
+            "name": "Tuileries Garden",
+            "description": "Stroll through the classic French formal garden located right next to the Louvre.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Impressionism and the Left Bank",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Musée d'Orsay",
+            "description": "Discover the finest collection of Impressionist and Post-Impressionist masterpieces housed in a stunning Beaux-Arts railway station.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Rodin Museum",
+            "description": "Walk through the peaceful sculpture gardens and view the works of Auguste Rodin, including The Thinker.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Latin Quarter",
+            "description": "Enjoy a relaxed evening walk through the historic student district filled with bookshops and cafes.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Modern Art and Historic Marais",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Centre Pompidou",
+            "description": "Explore Europe's premier museum of modern and contemporary art, featuring its iconic high-tech exterior architecture.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Musée Carnavalet",
+            "description": "Step into the history of Paris through expansive collections housed in two beautiful neighboring mansions.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Late Afternoon",
+            "name": "Place des Vosges",
+            "description": "Relax in the oldest planned square in Paris, surrounded by red-brick arcaded townhouses.",
+            "estimated_cost": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "lines": [
+      {
+        "category": "accommodation",
+        "description": "Budget hostel or shared apartment per night (2 x 50 USD)",
+        "amount": 100.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "food",
+        "description": "Daily food budget including bakery breakfast and casual meals (3 x 30 USD)",
+        "amount": 90.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "transport",
+        "description": "Daily metro tickets and walking (3 x 10 USD)",
+        "amount": 30.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Louvre Museum admission ticket (1 x 22 USD)",
+        "amount": 22.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Musée d'Orsay admission ticket (1 x 16 USD)",
+        "amount": 16.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "buffer",
+        "description": "10% contingency buffer",
+        "amount": 25.8,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      }
+    ],
+    "user_budget": 300.0,
+    "currency": "USD",
+    "warnings": []
+  },
+  "brief": null,
+  "notes": [],
+  "metrics": {
+    "completed": true,
+    "days_correct": true,
+    "pace_ok_share": 1.0,
+    "duplicate_activities": 0,
+    "grounded_share": null,
+    "total": 283.8,
+    "within_budget": true,
+    "over_by_pct": 0.0,
+    "over_budget_flagged": null,
+    "budget_behaviour_ok": true,
+    "cost_lines": 5,
+    "sourced_share": 0.0,
+    "downgraded_lines": 0,
+    "reference_error_pct": null
+  }
+}

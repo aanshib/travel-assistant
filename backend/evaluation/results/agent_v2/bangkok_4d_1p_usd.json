@@ -1,0 +1,276 @@
+{
+  "case": {
+    "id": "bangkok_4d_1p_usd",
+    "destination": "Bangkok",
+    "num_days": 4,
+    "travelers": 1,
+    "budget": 300,
+    "currency": "USD",
+    "interests": [
+      "food",
+      "temples"
+    ],
+    "pace": "moderate",
+    "expected_feasible": true,
+    "reference_total": null,
+    "note": "Cheap destination, low budget"
+  },
+  "config": "agent",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "awaiting_approval",
+  "error": null,
+  "latency_sec": 135.4,
+  "itinerary": {
+    "days": [
+      {
+        "day": 1,
+        "title": "Grand Temples of the Old City",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Grand Palace",
+            "description": "Explore the magnificent palace complex. Remember to dress respectfully, covering shoulders and knees.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Midday",
+            "name": "Temple of the Emerald Buddha",
+            "description": "Visit the highly revered Buddhist temple located within the precincts of the Grand Palace.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in the Old City area",
+            "description": "Enjoy local food options near the historic temple district.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Wat Pho",
+            "description": "Visit the famous temple known for its giant reclining Buddha, located close to the palace grounds.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Riverside Temples and Culture",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Wat Arun",
+            "description": "Admire the stunning temple on the Thonburi west bank of the Chao Phraya River.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch near Chao Phraya River",
+            "description": "Dine at a local spot overlooking the river.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Chao Phraya River",
+            "description": "Use river boats to navigate around traffic congestion and experience the historic waterway.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Khaosan Road",
+            "description": "Experience the vibrant atmosphere and lively street scene.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Historic Shrines and Chinatown Food",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Wat Suthat",
+            "description": "Discover one of the oldest and most impressive Buddhist temples in Bangkok.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Midday",
+            "name": "Wat Saket",
+            "description": "Climb the Golden Mount for panoramic views of the city.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch near the historic district",
+            "description": "Sample authentic local dishes in the historic quarter.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Yaowarat Road",
+            "description": "Immerse yourself in Bangkok's bustling Chinatown and vibrant food scene.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Markets and Architectural Masterpieces",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Chatuchak Weekend Market",
+            "description": "Explore one of the world's largest weekend markets for local goods and food.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch at Chatuchak",
+            "description": "Try diverse street food and local delicacies at the market.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Wat Benchamabophit",
+            "description": "Visit the stunning Marble Temple, known for its ornate European-influenced architecture.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Wat Traimit",
+            "description": "View the magnificent temple housing the world's largest massive gold Buddha statue.",
+            "estimated_cost": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "lines": [
+      {
+        "category": "accommodation",
+        "description": "accommodation: price per room per night, quantity = 3 (3 nights x 1 room(s)) (3 x 24 USD)",
+        "amount": 72.0,
+        "currency": "USD",
+        "kind": "sourced",
+        "source": {
+          "title": "Best Budget Hotels in Bangkok from $9 | momondo",
+          "url": "https://www.momondo.com/hotels/Bangkok-Hotels_Budget.Hbu.26166.hotel.ksp"
+        }
+      },
+      {
+        "category": "food",
+        "description": "food: price per person per day, quantity = 4 (4 x 20 USD)",
+        "amount": 80.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "transport",
+        "description": "transport: local transport price per person per day, quantity = 4 (4 x 10 USD)",
+        "amount": 40.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Grand Palace & Temple of the Emerald Buddha (1 x 500 THB)",
+        "amount": 14.65,
+        "currency": "USD",
+        "kind": "sourced",
+        "source": {
+          "title": "ENTRANCE FEE FOR THE GRAND PALACE & EMERALD BUDDHA TEMPLE BANGKOK",
+          "url": "https://www.emerald-buddha.com/entrance-fee"
+        }
+      },
+      {
+        "category": "activities",
+        "description": "Wat Pho (1 x 300 THB)",
+        "amount": 8.79,
+        "currency": "USD",
+        "kind": "sourced",
+        "source": {
+          "title": "Wat Pho Entrance Fee 2026: Ticket Price, What It Includes, Rules",
+          "url": "https://wat-pho.org/tickets/"
+        }
+      },
+      {
+        "category": "activities",
+        "description": "Wat Arun (1 x 200 THB)",
+        "amount": 5.86,
+        "currency": "USD",
+        "kind": "sourced",
+        "source": {
+          "title": "Wat Arun Entrance Fee: 200 THB, Hours and Tours",
+          "url": "https://bangkokauthority.com/en/articles/wat-arun-bangkok-tickets-official-or-which-offer"
+        }
+      },
+      {
+        "category": "buffer",
+        "description": "10% contingency buffer",
+        "amount": 22.13,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      }
+    ],
+    "user_budget": 300.0,
+    "currency": "USD",
+    "warnings": []
+  },
+  "brief": {
+    "summary": "Bangkok is the capital and largest city of Thailand, featuring magnificent temples, palaces, authentic canals, busy markets, opulent shopping malls, and a vibrant food scene tailored for a 4-day trip.",
+    "best_season": "",
+    "attractions": [
+      "Grand Palace",
+      "Wat Pho",
+      "Wat Arun",
+      "Temple of the Emerald Buddha",
+      "Wat Suthat",
+      "Wat Saket",
+      "Wat Traimit",
+      "Wat Benchamabophit",
+      "Chao Phraya River",
+      "Chatuchak Weekend Market",
+      "Khaosan Road",
+      "Yaowarat Road"
+    ],
+    "local_tips": [
+      "Dress respectfully when visiting temples, covering shoulders and knees.",
+      "Use river boats and public transit to navigate around traffic congestion."
+    ],
+    "safety_notes": [
+      "No safety information found in sources"
+    ],
+    "weather_note": "Temperatures in Bangkok range between 24.9°C and 35.2°C over the upcoming week with occasional light rain.",
+    "sources": [
+      {
+        "title": "Bangkok",
+        "url": "https://en.wikivoyage.org/wiki/Bangkok"
+      },
+      {
+        "title": "Open-Meteo Forecast API",
+        "url": "https://open-meteo.com"
+      }
+    ]
+  },
+  "notes": [],
+  "metrics": {
+    "completed": true,
+    "days_correct": true,
+    "pace_ok_share": 1.0,
+    "duplicate_activities": 0,
+    "grounded_share": 1.0,
+    "total": 243.43,
+    "within_budget": true,
+    "over_by_pct": 0.0,
+    "over_budget_flagged": null,
+    "budget_behaviour_ok": true,
+    "cost_lines": 6,
+    "sourced_share": 0.667,
+    "downgraded_lines": 0,
+    "reference_error_pct": null
+  }
+}

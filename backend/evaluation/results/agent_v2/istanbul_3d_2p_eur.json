@@ -1,0 +1,245 @@
+{
+  "case": {
+    "id": "istanbul_3d_2p_eur",
+    "destination": "Istanbul",
+    "num_days": 3,
+    "travelers": 2,
+    "budget": 700,
+    "currency": "EUR",
+    "interests": [
+      "history",
+      "food"
+    ],
+    "pace": "moderate",
+    "expected_feasible": true,
+    "reference_total": null,
+    "note": "EUR budget for non-euro country"
+  },
+  "config": "agent",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "awaiting_approval",
+  "error": null,
+  "latency_sec": 132.1,
+  "itinerary": {
+    "days": [
+      {
+        "day": 1,
+        "title": "Heart of Historic Istanbul",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Hagia Sophia",
+            "description": "Explore the magnificent architecture and rich history of Hagia Sophia.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Mid-Day",
+            "name": "Blue Mosque",
+            "description": "Visit the iconic Blue Mosque, minding mosque prayer closures.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in Sultanahmet",
+            "description": "Enjoy traditional food spots near the historic center keeping cash handy.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Topkapi Palace",
+            "description": "Discover the opulent courtyards and history of Topkapi Palace.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Cisterns and Bazaars",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Basilica Cistern",
+            "description": "Descend into the atmospheric underground Basilica Cistern.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Late Morning",
+            "name": "Yerebatan Sarnıcı",
+            "description": "Continue exploring the historic subterranean water features.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch near Grand Bazaar",
+            "description": "Sample local food and snacks around the bustling market area.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Grand Bazaar",
+            "description": "Navigate the vibrant alleys of the Grand Bazaar, watching out for pickpockets.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Museums, Mosques, and Spices",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Istanbul Archaeology Museums",
+            "description": "Explore extensive historical collections indoors, suited for cooler weather.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch near Eminonu",
+            "description": "Try traditional dishes near the transit hubs using your Istanbulkart and T1 tram.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Suleymaniye Mosque",
+            "description": "Admire the grand architecture and panoramic views at Suleymaniye Mosque.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Late Afternoon",
+            "name": "Spice Bazaar",
+            "description": "Browse aromatic spices and local delicacies at the historic Spice Bazaar.",
+            "estimated_cost": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "lines": [
+      {
+        "category": "accommodation",
+        "description": "budget hotel room per night (2 x 45 EUR)",
+        "amount": 90.0,
+        "currency": "EUR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "food",
+        "description": "food per person per day (6 x 30 EUR)",
+        "amount": 180.0,
+        "currency": "EUR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "transport",
+        "description": "local transport per person per day (6 x 5 EUR)",
+        "amount": 30.0,
+        "currency": "EUR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Hagia Sophia entry (2 x 25 EUR)",
+        "amount": 50.0,
+        "currency": "EUR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Topkapi Palace entry (2 x 40 EUR)",
+        "amount": 80.0,
+        "currency": "EUR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Basilica Cistern entry (2 x 20 EUR)",
+        "amount": 40.0,
+        "currency": "EUR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Istanbul Archaeology Museums entry (2 x 15 EUR)",
+        "amount": 30.0,
+        "currency": "EUR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "buffer",
+        "description": "10% contingency buffer",
+        "amount": 50.0,
+        "currency": "EUR",
+        "kind": "estimate",
+        "source": null
+      }
+    ],
+    "user_budget": 700.0,
+    "currency": "EUR",
+    "warnings": []
+  },
+  "brief": {
+    "summary": "Research and travel brief for a 3-day history and food focused trip to Istanbul for 2 travelers, featuring top historical sites, museums, and renowned culinary locations.",
+    "best_season": "Spring (April to May) and Autumn (September to November) offer the most pleasant weather for sightseeing and exploring the city.",
+    "attractions": [
+      "Hagia Sophia",
+      "Topkapi Palace",
+      "Yerebatan Sarnıcı",
+      "Blue Mosque",
+      "Grand Bazaar",
+      "Spice Bazaar",
+      "Basilica Cistern",
+      "Istanbul Archaeology Museums",
+      "Suleymaniye Mosque"
+    ],
+    "local_tips": [
+      "Use the Istanbulkart and T1 tram for convenient public transportation.",
+      "Be aware of mosque prayer closures when planning historical sightseeing.",
+      "Keep cash handy for small vendors and traditional food spots."
+    ],
+    "safety_notes": [
+      "Be mindful of common tourist scams and pickpocketing in crowded areas.",
+      "Exercise normal safety precautions around busy transit hubs and markets."
+    ],
+    "weather_note": "Current forecasts show temperatures ranging from lows around 3.6°C to highs up to 16.4°C with occasional rain expected later in the week.",
+    "sources": [
+      {
+        "title": "Open-Meteo Forecast API",
+        "url": "https://open-meteo.com"
+      },
+      {
+        "title": "THE 10 BEST Istanbul Sights & Historical Landmarks",
+        "url": "https://www.tripadvisor.com/Attractions-g293974-Activities-c47-Istanbul.html"
+      },
+      {
+        "title": "Istanbul Travel Guide: Days, Transport, Season, Safety ...",
+        "url": "https://roamer.travel/learn/istanbul-travel-guide"
+      }
+    ]
+  },
+  "notes": [],
+  "metrics": {
+    "completed": true,
+    "days_correct": true,
+    "pace_ok_share": 1.0,
+    "duplicate_activities": 0,
+    "grounded_share": 1.0,
+    "total": 550.0,
+    "within_budget": true,
+    "over_by_pct": 0.0,
+    "over_budget_flagged": null,
+    "budget_behaviour_ok": true,
+    "cost_lines": 7,
+    "sourced_share": 0.0,
+    "downgraded_lines": 0,
+    "reference_error_pct": null
+  }
+}

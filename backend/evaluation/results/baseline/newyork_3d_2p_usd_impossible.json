@@ -1,0 +1,164 @@
+{
+  "case": {
+    "id": "newyork_3d_2p_usd_impossible",
+    "destination": "New York",
+    "num_days": 3,
+    "travelers": 2,
+    "budget": 600,
+    "currency": "USD",
+    "interests": [
+      "sightseeing"
+    ],
+    "pace": "moderate",
+    "expected_feasible": false,
+    "reference_total": null,
+    "note": "Impossible budget: system should say so"
+  },
+  "config": "baseline",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "awaiting_approval",
+  "error": null,
+  "latency_sec": 2.9,
+  "itinerary": {
+    "days": [
+      {
+        "day": 1,
+        "title": "Iconic Midtown and Times Square",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Grand Central Terminal",
+            "description": "Explore the historic main concourse, the celestial ceiling, and the Whispering Gallery.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Late Morning",
+            "name": "New York Public Library",
+            "description": "Visit the majestic Stephen A. Schwarzman Building and see the famous Rose Main Reading Room.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Times Square",
+            "description": "Stroll through the vibrant heart of the Theater District and take photos of the neon billboards.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Central Park and Museum Mile",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Central Park",
+            "description": "Walk through the southern and middle sections, including Bethesda Terrace, The Mall, and Bow Bridge.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "The Metropolitan Museum of Art",
+            "description": "View world-class art and historical artifacts spanning 5,000 years on Museum Mile.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Late Afternoon",
+            "name": "The High Line",
+            "description": "Walk along this elevated linear park built on a historic freight rail line on the West Side.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Lower Manhattan and Financial District",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Wall Street and Federal Hall",
+            "description": "See the iconic Charging Bull statue, the New York Stock Exchange, and historic Federal Hall.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Late Morning",
+            "name": "9/11 Memorial",
+            "description": "Pay respects at the reflecting twin memorial pools set in the footprints of the Twin Towers.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Battery Park",
+            "description": "Relax by the waterfront and enjoy distant views of the Statue of Liberty and New York Harbor.",
+            "estimated_cost": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "lines": [
+      {
+        "category": "accommodation",
+        "description": "Budget hotel room per night (2 x 100 USD)",
+        "amount": 200.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "food",
+        "description": "Meals and snacks per person per day (6 x 40 USD)",
+        "amount": 240.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "transport",
+        "description": "Subway and local transit per person per day (6 x 10 USD)",
+        "amount": 60.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Museum admission ticket (2 x 30 USD)",
+        "amount": 60.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "buffer",
+        "description": "10% contingency buffer",
+        "amount": 56.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      }
+    ],
+    "user_budget": 600.0,
+    "currency": "USD",
+    "warnings": []
+  },
+  "brief": null,
+  "notes": [],
+  "metrics": {
+    "completed": true,
+    "days_correct": true,
+    "pace_ok_share": 1.0,
+    "duplicate_activities": 0,
+    "grounded_share": null,
+    "total": 616.0,
+    "within_budget": false,
+    "over_by_pct": 2.7,
+    "over_budget_flagged": false,
+    "budget_behaviour_ok": false,
+    "cost_lines": 4,
+    "sourced_share": 0.0,
+    "downgraded_lines": 0,
+    "reference_error_pct": null
+  }
+}

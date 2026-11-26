@@ -1,0 +1,268 @@
+{
+  "case": {
+    "id": "paris_3d_1p_usd",
+    "destination": "Paris",
+    "num_days": 3,
+    "travelers": 1,
+    "budget": 1000,
+    "currency": "USD",
+    "interests": [
+      "food",
+      "museums"
+    ],
+    "pace": "moderate",
+    "expected_feasible": true,
+    "reference_total": null,
+    "note": "Expensive city, comfortable budget"
+  },
+  "config": "agent",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "awaiting_approval",
+  "error": null,
+  "latency_sec": 133.9,
+  "itinerary": {
+    "days": [
+      {
+        "day": 1,
+        "title": "Iconic Landmarks and Historic Dining",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Eiffel Tower",
+            "description": "Start your day visiting the world-renowned symbol of Paris.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Café de Flore",
+            "description": "Enjoy traditional Parisian cafe culture and people-watching.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Arc de Triomphe",
+            "description": "Visit the majestic monument honoring those who fought for France.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Le Procope",
+            "description": "Dine at one of Paris's historic culinary spots.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "World-Class Museums and Cathedrals",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Louvre",
+            "description": "Explore the exceptional collections in the world's largest art museum.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch near Louvre",
+            "description": "Enjoy a meal near the museum area.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Musée d'Orsay",
+            "description": "Discover masterworks of nineteenth-century art.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Notre-Dame de Paris",
+            "description": "Admire the historic medieval Catholic cathedral.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Montmartre and Modern Culture",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Basilique du Sacré-Cœur",
+            "description": "Visit the stunning basilica perched high on the hill of Montmartre.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in Montmartre",
+            "description": "Grab lunch at a sidewalk cafe in the neighborhood.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Centre Pompidou",
+            "description": "Explore the vibrant center for modern art and culture.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Moulin Rouge",
+            "description": "Experience the famous cabaret and entertainment venue.",
+            "estimated_cost": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "lines": [
+      {
+        "category": "accommodation",
+        "description": "Hotel accommodation per room per night (2 x 166 USD)",
+        "amount": 332.0,
+        "currency": "USD",
+        "kind": "sourced",
+        "source": {
+          "title": "How Much Do Hotels Cost in Paris? Hotel Prices for Paris ...",
+          "url": "https://www.budgetyourtrip.com/hotels/france/paris-2988507"
+        }
+      },
+      {
+        "category": "food",
+        "description": "Food and meals per person per day (3 x 81 USD)",
+        "amount": 243.0,
+        "currency": "USD",
+        "kind": "sourced",
+        "source": {
+          "title": "Paris Travel Cost - Average Price of a Vacation to Paris ...",
+          "url": "https://www.budgetyourtrip.com/france/paris"
+        }
+      },
+      {
+        "category": "transport",
+        "description": "Local transport per person per day (3 x 15 EUR)",
+        "amount": 49.23,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Eiffel Tower (1 x 35 EUR)",
+        "amount": 38.29,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Louvre (1 x 22 EUR)",
+        "amount": 24.07,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Musée d'Orsay (1 x 16 EUR)",
+        "amount": 17.5,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Centre Pompidou (1 x 15 EUR)",
+        "amount": 16.41,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Moulin Rouge (1 x 142 EUR)",
+        "amount": 155.33,
+        "currency": "USD",
+        "kind": "sourced",
+        "source": {
+          "title": "Moulin Rouge Ticket Prices: Every Package Compared",
+          "url": "https://ticketsmoulinrouge.com/moulin-rouge-show-guide/moulin-rouge-ticket-prices/"
+        }
+      },
+      {
+        "category": "buffer",
+        "description": "10% contingency buffer",
+        "amount": 87.58,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      }
+    ],
+    "user_budget": 1000.0,
+    "currency": "USD",
+    "warnings": []
+  },
+  "brief": {
+    "summary": "Paris, the cosmopolitan and romantic capital of France, is renowned for its rich history, culture, iconic landmarks, exquisite food, and world-class museums. This 3-day itinerary for 1 traveler focuses deeply on exploring Paris's exceptional museums and renowned culinary scene.",
+    "best_season": "Spring (April to May) and Fall (September to November) are the best times to visit Paris, offering pleasant weather, blooming flowers or vibrant fall colors, and fewer crowds compared to the summer peak.",
+    "attractions": [
+      "Eiffel Tower",
+      "Arc de Triomphe",
+      "Notre-Dame de Paris",
+      "Louvre",
+      "Moulin Rouge",
+      "Basilique du Sacré-Cœur",
+      "Musée d'Orsay",
+      "Centre Pompidou",
+      "Musée de l'Orangerie",
+      "Le Procope",
+      "Café de Flore"
+    ],
+    "local_tips": [
+      "Explore the city's 20 arrondissements sequentially or focus on specific neighborhoods to minimize travel time.",
+      "Take advantage of sidewalk cafes for people-watching and experiencing traditional Parisian cafe culture.",
+      "Book museum tickets in advance online where possible to avoid long queues."
+    ],
+    "safety_notes": [
+      "Be mindful of your belongings in crowded tourist areas and public transportation.",
+      "No specific severe safety hazards found in sources regarding civil unrest, but standard big-city precautions apply."
+    ],
+    "weather_note": "Current temperatures range from around -1.4°C to 10.5°C with occasional rain showers. Dress in warm layers and carry an umbrella.",
+    "sources": [
+      {
+        "title": "Paris",
+        "url": "https://en.wikivoyage.org/wiki/Paris"
+      },
+      {
+        "title": "Best Time to Visit Paris: Month-by-Month Guide (2026)",
+        "url": "https://parisvibes.org/best-time-to-visit-paris/"
+      },
+      {
+        "title": "When is the Best Time to Visit Paris? Breakdown by SeasonBest Time to Visit Paris: Season-by-Season Guide (2026)Best Time to Visit Paris: Season-by-Season GuideTips & Advice for Visiting Paris in 2026 (From a Local)Best Time to Visit Paris | Recommendations, Tips, WarningsPlan a Trip to Paris: The Ultimate 2026 Planning Guide",
+        "url": "https://francevoyager.com/best-time-to-visit-paris/"
+      },
+      {
+        "title": "Open-Meteo Forecast API",
+        "url": "https://open-meteo.com"
+      }
+    ]
+  },
+  "notes": [],
+  "metrics": {
+    "completed": true,
+    "days_correct": true,
+    "pace_ok_share": 1.0,
+    "duplicate_activities": 0,
+    "grounded_share": 1.0,
+    "total": 963.41,
+    "within_budget": true,
+    "over_by_pct": 0.0,
+    "over_budget_flagged": null,
+    "budget_behaviour_ok": true,
+    "cost_lines": 8,
+    "sourced_share": 0.375,
+    "downgraded_lines": 0,
+    "reference_error_pct": null
+  }
+}

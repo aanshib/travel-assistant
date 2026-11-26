@@ -1,0 +1,325 @@
+{
+  "case": {
+    "id": "goa_5d_2p_inr",
+    "destination": "Goa",
+    "num_days": 5,
+    "travelers": 2,
+    "budget": 30000,
+    "currency": "INR",
+    "interests": [
+      "beaches",
+      "food"
+    ],
+    "pace": "moderate",
+    "expected_feasible": true,
+    "reference_total": null,
+    "note": "Domestic, comfortable budget"
+  },
+  "config": "agent",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "awaiting_approval",
+  "error": null,
+  "latency_sec": 83.6,
+  "itinerary": {
+    "days": [
+      {
+        "day": 1,
+        "title": "North Goa Beaches - Calangute and Baga",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Calangute Beach",
+            "description": "Start your exploration of North Goa beaches.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in Calangute area",
+            "description": "Enjoy traditional local dishes influenced by Portuguese and Indian flavors.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Baga Beach",
+            "description": "Continue beach hopping to experience the vibrant coastline.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Candolim Beach",
+            "description": "Relax and watch the sunset along the shore.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Historical Forts and Coastal Views",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Fort Aguada",
+            "description": "Explore the historic Portuguese fort overlooking the sea.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch near Fort Aguada",
+            "description": "Savor regional culinary specialties.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Chapora Fort",
+            "description": "Visit the iconic fort for panoramic views of the surrounding coast.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Vagator Beach",
+            "description": "Unwind at the beach near the fort as evening approaches.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Heritage and Culture",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Basilica of Bom Jesus",
+            "description": "Discover the rich Portuguese heritage and historic architecture.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in Heritage area",
+            "description": "Try traditional local dishes.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Fontainhas",
+            "description": "Walk through the historic Latin Quarter known for its unique culture and colorful streets.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Anjuna Beach",
+            "description": "Experience the famous coastline as the day winds down.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Northern Coastlines and Waterfalls",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Dudhsagar Falls",
+            "description": "Marvel at the majestic cascading waterfall.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch near Dudhsagar area",
+            "description": "Enjoy local food after exploring nature.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Morjim Beach",
+            "description": "Visit the scenic coastline of North Goa.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Arambol Beach",
+            "description": "Relax by the shore and enjoy the evening atmosphere.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "title": "South Goa Serenity",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Palolem Beach",
+            "description": "Explore the beautiful coastline in South Goa.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch near Palolem",
+            "description": "Taste authentic coastal cuisine.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Patnem Beach",
+            "description": "Stroll along this quieter beach destination.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Colva Beach",
+            "description": "Conclude your trip with a peaceful evening by the sea.",
+            "estimated_cost": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "lines": [
+      {
+        "category": "accommodation",
+        "description": "accommodation: price per room per night, quantity = 4 (4 nights x 1 room(s)) (4 x 2000 INR)",
+        "amount": 8000.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "food",
+        "description": "food: price per person per day, quantity = 10 (10 x 1000 INR)",
+        "amount": 10000.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "transport",
+        "description": "transport: local transport price per person per day, quantity = 10 (10 x 800 INR)",
+        "amount": 8000.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Fort Aguada entry fee (1 x 50 INR)",
+        "amount": 50.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Basilica of Bom Jesus entry fee (1 x 50 INR)",
+        "amount": 50.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "buffer",
+        "description": "10% contingency buffer",
+        "amount": 2610.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      }
+    ],
+    "user_budget": 30000.0,
+    "currency": "INR",
+    "warnings": []
+  },
+  "brief": {
+    "summary": "Goa is a state on India's west coast, a former Portuguese colony renowned for its unique mix of Indian and Portuguese cultures, beautiful coastline, and vibrant culinary scene.",
+    "best_season": "No safety information found in sources",
+    "attractions": [
+      "Calangute Beach",
+      "Baga Beach",
+      "Anjuna Beach",
+      "Palolem Beach",
+      "Vagator Beach",
+      "Arambol Beach",
+      "Candolim Beach",
+      "Morjim Beach",
+      "Colva Beach",
+      "Patnem Beach",
+      "Basilica of Bom Jesus",
+      "Fort Aguada",
+      "Dudhsagar Falls",
+      "Chapora Fort",
+      "Fontainhas"
+    ],
+    "local_tips": [
+      "Explore the beaches across both North and South Goa for diverse experiences.",
+      "Try traditional local dishes influenced by Portuguese and Indian flavors."
+    ],
+    "safety_notes": [
+      "No safety information found in sources"
+    ],
+    "weather_note": "Forecast data retrieved from Open-Meteo Forecast API.",
+    "sources": [
+      {
+        "title": "Goa",
+        "url": "https://en.wikivoyage.org/wiki/Goa"
+      },
+      {
+        "title": "Open-Meteo Forecast API",
+        "url": "https://open-meteo.com"
+      },
+      {
+        "title": "7 Best Beaches in Goa - Lonely Planet",
+        "url": "https://www.lonelyplanet.com/articles/best-beaches-in-goa"
+      },
+      {
+        "title": "50 Best Beaches in Goa – Complete Travel Guide - Goa beach",
+        "url": "https://goabeach.co.in/50-best-beaches-in-goa-complete-travel-guide/"
+      },
+      {
+        "title": "12 Best Beaches in Goa 2026 [Guide]",
+        "url": "https://opentravelguide.com/india/goa/beaches/"
+      },
+      {
+        "title": "Complete Goa Travel Guide — Beaches, Food & Hidden Gems ...",
+        "url": "https://goadiaries.in/"
+      },
+      {
+        "title": "Best Beaches in Goa — Complete Beach Guide (2026)",
+        "url": "https://goaitinerary.com/goa-beaches-guide/"
+      },
+      {
+        "title": "THE 10 BEST Restaurants in Goa (Updated November 2026)",
+        "url": "https://www.tripadvisor.in/Restaurants-g297604-Goa.html"
+      },
+      {
+        "title": "Goa Has 13 Of India's 50 Best Restaurants In 2026: Here's ...",
+        "url": "https://www.esquireindia.co.in/food-and-drinks/what-to-eat/goa-has-13-of-indias-50-best-restaurants-in-2026-heres-where-to-eat"
+      },
+      {
+        "title": "50 Best Restaurants In Goa That Are A Great Culinary ... - LBB",
+        "url": "https://lbb.in/goa/must-visit-restaurants-in-goa/"
+      },
+      {
+        "title": "The Tastiest Food in Goa: 10 Must-Try Local Dishes - GetYourGuide",
+        "url": "https://www.getyourguide.com/explorer/goa-ttd825/food-in-goa/"
+      }
+    ]
+  },
+  "notes": [],
+  "metrics": {
+    "completed": true,
+    "days_correct": true,
+    "pace_ok_share": 1.0,
+    "duplicate_activities": 0,
+    "grounded_share": 1.0,
+    "total": 28710.0,
+    "within_budget": true,
+    "over_by_pct": 0.0,
+    "over_budget_flagged": null,
+    "budget_behaviour_ok": true,
+    "cost_lines": 5,
+    "sourced_share": 0.0,
+    "downgraded_lines": 0,
+    "reference_error_pct": null
+  }
+}

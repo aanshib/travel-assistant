@@ -1,0 +1,191 @@
+{
+  "case": {
+    "id": "istanbul_3d_2p_eur",
+    "destination": "Istanbul",
+    "num_days": 3,
+    "travelers": 2,
+    "budget": 700,
+    "currency": "EUR",
+    "interests": [
+      "history",
+      "food"
+    ],
+    "pace": "moderate",
+    "expected_feasible": true,
+    "reference_total": null,
+    "note": "EUR budget for non-euro country"
+  },
+  "config": "baseline",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "awaiting_approval",
+  "error": null,
+  "latency_sec": 13.5,
+  "itinerary": {
+    "days": [
+      {
+        "day": 1,
+        "title": "Historic Heart of Sultanahmet",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Hagia Sophia",
+            "description": "Marvel at the stunning Byzantine architecture and massive dome of this former cathedral and mosque.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Late Morning",
+            "name": "Blue Mosque",
+            "description": "Admire the iconic blue iznik tiles and majestic cascading domes of the Sultan Ahmed Mosque.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Basilica Cistern",
+            "description": "Descend into the cavernous ancient underground water reservoir supported by hundreds of marble columns.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Tarihi Sultanahmet Köftecisi",
+            "description": "Enjoy traditional grilled Turkish meatballs at one of the oldest and most famous eateries in the historic district.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Ottoman Splendor & Bazaars",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Topkapi Palace",
+            "description": "Explore the lavish courtyards, imperial treasury, and opulent rooms of the Ottoman Sultans.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Grand Bazaar",
+            "description": "Wander through one of the largest and oldest covered markets in the world, filled with spices, carpets, and crafts.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Late Afternoon",
+            "name": "Suleymaniye Mosque",
+            "description": "Visit the masterpiece of Ottoman architect Mimar Sinan, offering peaceful courtyards and panoramic views.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Pandeli Restaurant",
+            "description": "Savor historic Ottoman cuisine located above the Spice Bazaar entrance, frequented by famous travelers for decades.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Galata, Beyoglu & Bosphorus Views",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Spice Bazaar",
+            "description": "Immerse your senses in the vibrant aromas of Turkish delight, teas, dried fruits, and exotic spices.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Late Morning",
+            "name": "Galata Bridge",
+            "description": "Stroll across the bustling bridge lined with fishermen, watching ferries cross the Golden Horn.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Galata Tower",
+            "description": "Take in 360-degree views of Istanbul's historic skyline from the medieval stone Genoese tower.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Karaköy Güllüoğlu",
+            "description": "Indulge in authentic, world-renowned flaky pistachio baklava paired with traditional Turkish tea.",
+            "estimated_cost": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "lines": [
+      {
+        "category": "accommodation",
+        "description": "Central boutique hotel in Sultanahmet per room per night (2 x 150 EUR)",
+        "amount": 300.0,
+        "currency": "EUR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "food",
+        "description": "Daily meals including traditional Turkish restaurants and street food per person (6 x 30 EUR)",
+        "amount": 180.0,
+        "currency": "EUR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "transport",
+        "description": "Public transit Istanbulkart and occasional tram/ferry rides per person per day (6 x 5 EUR)",
+        "amount": 30.0,
+        "currency": "EUR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Topkapi Palace museum admission ticket per traveler (2 x 35 EUR)",
+        "amount": 70.0,
+        "currency": "EUR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Basilica Cistern entry ticket per traveler (2 x 20 EUR)",
+        "amount": 40.0,
+        "currency": "EUR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "buffer",
+        "description": "10% contingency buffer",
+        "amount": 62.0,
+        "currency": "EUR",
+        "kind": "estimate",
+        "source": null
+      }
+    ],
+    "user_budget": 700.0,
+    "currency": "EUR",
+    "warnings": []
+  },
+  "brief": null,
+  "notes": [],
+  "metrics": {
+    "completed": true,
+    "days_correct": true,
+    "pace_ok_share": 1.0,
+    "duplicate_activities": 0,
+    "grounded_share": null,
+    "total": 682.0,
+    "within_budget": true,
+    "over_by_pct": 0.0,
+    "over_budget_flagged": null,
+    "budget_behaviour_ok": true,
+    "cost_lines": 5,
+    "sourced_share": 0.0,
+    "downgraded_lines": 0,
+    "reference_error_pct": null
+  }
+}

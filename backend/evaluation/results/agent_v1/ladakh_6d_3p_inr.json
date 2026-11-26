@@ -1,0 +1,365 @@
+{
+  "case": {
+    "id": "ladakh_6d_3p_inr",
+    "destination": "Ladakh",
+    "num_days": 6,
+    "travelers": 3,
+    "budget": 60000,
+    "currency": "INR",
+    "interests": [
+      "monasteries",
+      "trekking"
+    ],
+    "pace": "moderate",
+    "expected_feasible": null,
+    "reference_total": null,
+    "note": "Remote region, borderline"
+  },
+  "config": "agent",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "awaiting_approval",
+  "error": null,
+  "latency_sec": 138.3,
+  "itinerary": {
+    "days": [
+      {
+        "day": 1,
+        "title": "Arrival and Acclimatization",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Arrival in Ladakh",
+            "description": "Take adequate time to acclimatize to the high altitude upon arrival to avoid altitude sickness.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in Leh",
+            "description": "Enjoy a light lunch while resting and adjusting to the cold weather conditions.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Spituk Monastery",
+            "description": "Visit Spituk Monastery, respecting local customs and dressing modestly.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Rest and Acclimatization",
+            "description": "Rest early to prepare for the upcoming trek and sightseeing.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Monastery Exploration",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Thiksey Monastery",
+            "description": "Explore the magnificent Tibetan-style Buddhist monastery and its stunning architecture.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch near Thiksey",
+            "description": "Have lunch in the local area.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Hemis Monastery",
+            "description": "Visit Hemis Monastery, keeping in mind that photography and shoes are restricted inside prayer halls.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Return to Leh",
+            "description": "Return to base for relaxation and dinner.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Sham Valley Trek Day 1",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Sham Valley Trek Start",
+            "description": "Begin the scenic high-altitude trekking trail suited for adventure seekers.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Trail Lunch",
+            "description": "Enjoy packed lunch along the trekking route.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Sham Valley Trek Continuation",
+            "description": "Continue trekking through Himalayan landscapes.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Campsite Stay",
+            "description": "Set up camp and rest under the Himalayan skies.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Sham Valley Trek Day 2 & Alchi",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Sham Valley Trek Completion",
+            "description": "Complete the final stretch of the Sham Valley Trek.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch near Alchi",
+            "description": "Lunch near the Alchi area.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Alchi Monastery",
+            "description": "Visit the ancient Alchi Monastery, admiring its unique cultural heritage.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Return and Relax",
+            "description": "Relax and prepare for the next leg of the adventure.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "title": "Nubra Valley and Diskit",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Journey to Diskit",
+            "description": "Travel through Himalayan landscapes towards the northern region.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in Diskit",
+            "description": "Enjoy lunch locally in Diskit.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Diskit Monastery",
+            "description": "Explore Diskit Monastery while respecting local customs and dress codes.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Evening in Diskit",
+            "description": "Enjoy the serene mountain surroundings.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 6,
+        "title": "Trekking Expedition and Departure",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Markha Valley Trek",
+            "description": "Experience a segment of the exceptional high-altitude Markha Valley Trek.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Trail Lunch",
+            "description": "Lunch amidst the stunning Himalayan mountain views.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Zanskar Trek",
+            "description": "Explore the legendary trail of the Zanskar Trek region.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Departure",
+            "description": "Wrap up the Ladakh trip and prepare for departure.",
+            "estimated_cost": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "lines": [
+      {
+        "category": "accommodation",
+        "description": "Budget accommodation / hostel private room (10 x 1500 INR)",
+        "amount": 15000.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "food",
+        "description": "Daily food expenses per person (18 x 600 INR)",
+        "amount": 10800.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "transport",
+        "description": "Local transport / shared cabs per person per day (18 x 800 INR)",
+        "amount": 14400.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Spituk Monastery entry fee (3 x 30 INR)",
+        "amount": 90.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "buffer",
+        "description": "10% contingency buffer",
+        "amount": 4029.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      }
+    ],
+    "user_budget": 60000.0,
+    "currency": "INR",
+    "warnings": []
+  },
+  "brief": {
+    "summary": "Ladakh is a mountainous region in northern South Asia, often described as 'Little Tibet' due to its geographical and cultural similarity with Tibet. Known for its stunning Himalayan landscapes, ancient Tibetan-style Buddhist monasteries (gompas), and exceptional high-altitude trekking trails, Ladakh offers a unique and spiritual travel experience for adventure seekers and culture enthusiasts alike.",
+    "best_season": "June to September, when mountain passes are open, the region is accessible by road as well as air, and weather conditions are most favorable for trekking and sightseeing.",
+    "attractions": [
+      "Hemis Monastery",
+      "Thiksey Monastery",
+      "Diskit Monastery",
+      "Alchi Monastery",
+      "Spituk Monastery",
+      "Markha Valley Trek",
+      "Sham Valley Trek",
+      "Zanskar Trek"
+    ],
+    "local_tips": [
+      "Take adequate time to acclimatize to the high altitude upon arrival in Leh to avoid altitude sickness.",
+      "Respect local customs and dress modestly when visiting monasteries.",
+      "Be aware that photography and shoes are often restricted inside certain monastery prayer halls."
+    ],
+    "safety_notes": [
+      "No safety information found in sources"
+    ],
+    "weather_note": "Temperatures in Leh currently range from maximums around 3.3°C to 9.8°C down to minimums between -1.7°C and 7.1°C.",
+    "sources": [
+      {
+        "title": "Ladakh",
+        "url": "https://en.wikivoyage.org/wiki/Ladakh"
+      },
+      {
+        "title": "Open-Meteo Forecast API",
+        "url": "https://open-meteo.com"
+      },
+      {
+        "title": "Best Time to Visit Ladakh — Month-by-Month Guide 2026",
+        "url": "https://www.ladakhtripplanner.com/guides/best-time-to-visit-ladakh.html"
+      },
+      {
+        "title": "The Best Time to Visit Ladakh: A Season-by-Season Guide",
+        "url": "https://www.elevatedindia.com/journal/best-time-to-visit-ladakh"
+      },
+      {
+        "title": "Best Time to Visit Ladakh – Complete Season-by-Season Guide",
+        "url": "https://hillcrestladakh.com/blog/best-time-to-visit-ladakh/"
+      },
+      {
+        "title": "Best Time to Visit Ladakh: A Season-by-Season Guide",
+        "url": "https://fullontravel.com/blog/best-time-to-visit-ladakh"
+      },
+      {
+        "title": "Best Time to Visit Ladakh | Weather, Seasons & Travel Guide",
+        "url": "https://www.authenticjourneysindia.com/best-time-to-visit-ladakh-weather-seasons-travel-conditions/"
+      },
+      {
+        "title": "Category:Buddhist monasteries in Ladakh - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Category:Buddhist_monasteries_in_Ladakh"
+      },
+      {
+        "title": "19 Buddhist Monasteries In Ladakh To Visit In 2026",
+        "url": "https://traveltriangle.com/blog/monasteries-in-ladakh/"
+      },
+      {
+        "title": "Ladakh Monasteries | Buddhist Monasteries in LadakhMonasteries in LadakhMonasteries in Ladakh: Best Gompas, Timings, Fees & Festivals20 Must-Visit Monasteries in Ladakh - HolidifyUltimate Guide to All Monasteries in Ladakh: From Hidden ...Category:Buddhist monasteries in Ladakh - Wikipedia",
+        "url": "https://www.lehladakhindia.com/monasteries/"
+      },
+      {
+        "title": "Monasteries in Ladakh",
+        "url": "https://ladakh.info/monasteries/"
+      },
+      {
+        "title": "Monasteries in Ladakh: Best Gompas, Timings, Fees & Festivals",
+        "url": "https://wanderon.in/blogs/monasteries-in-ladakh"
+      },
+      {
+        "title": "Ladakh Treks - Trek The Himalayas",
+        "url": "https://trekthehimalayas.com/region/ladakh"
+      },
+      {
+        "title": "Ladakh Trekking Guide 2026: Best Treks, Seasons & Costs",
+        "url": "https://lifeontheplanetladakh.com/blog/trekking-in-ladakh/"
+      },
+      {
+        "title": "8 best treks in Ladakh (2026)",
+        "url": "https://www.dreamladakh.com/blog/best-treks-in-ladakh/"
+      },
+      {
+        "title": "10 Best trails and hikes in Ladakh | AllTrailsTrekking in Ladakh 2026–2027 | Local Ladakh Trek Experts14 Treks in Ladakh for a Thrilling Experience - Holidify",
+        "url": "https://www.alltrails.com/india/ladakh"
+      },
+      {
+        "title": "Trekking in Ladakh 2026–2027 | Local Ladakh Trek Experts",
+        "url": "https://www.trekinladakh.com/"
+      }
+    ]
+  },
+  "notes": [],
+  "metrics": {
+    "completed": true,
+    "days_correct": true,
+    "pace_ok_share": 1.0,
+    "duplicate_activities": 1,
+    "grounded_share": 0.5,
+    "total": 44319.0,
+    "within_budget": true,
+    "over_by_pct": 0.0,
+    "over_budget_flagged": null,
+    "budget_behaviour_ok": true,
+    "cost_lines": 4,
+    "sourced_share": 0.0,
+    "downgraded_lines": 0,
+    "reference_error_pct": null
+  }
+}

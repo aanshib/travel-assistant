@@ -1,0 +1,199 @@
+{
+  "case": {
+    "id": "paris_3d_1p_usd",
+    "destination": "Paris",
+    "num_days": 3,
+    "travelers": 1,
+    "budget": 1000,
+    "currency": "USD",
+    "interests": [
+      "food",
+      "museums"
+    ],
+    "pace": "moderate",
+    "expected_feasible": true,
+    "reference_total": null,
+    "note": "Expensive city, comfortable budget"
+  },
+  "config": "baseline",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "awaiting_approval",
+  "error": null,
+  "latency_sec": 15.9,
+  "itinerary": {
+    "days": [
+      {
+        "day": 1,
+        "title": "Classic Louvre and Palais Royal",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Musée du Louvre",
+            "description": "Explore world-famous masterpieces like the Mona Lisa and Venus de Milo in the former royal palace.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Midday",
+            "name": "Café Marly",
+            "description": "Enjoy upscale French lunch with a direct view of the Louvre pyramid.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Palais Royal Gardens",
+            "description": "Stroll through the tranquil inner courtyards and historic arcades nearby.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Bistrot Vivienne",
+            "description": "Dine on traditional French bistro fare in the historic Passage des Panoramas district.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Orsay Masterpieces and Saint-Germain-des-Prés",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Musée d'Orsay",
+            "description": "Admire the world's largest collection of Impressionist and Post-Impressionist masterpieces housed in a stunning Beaux-Arts railway station.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Midday",
+            "name": "Les Deux Magots",
+            "description": "Have lunch at the legendary literary café in the heart of Saint-Germain-des-Prés.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Luxembourg Gardens",
+            "description": "Relax and walk through Paris's most beloved manicured formal gardens.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Le Comptoir du Relais",
+            "description": "Savor classic bistro dishes crafted by renowned chef Yves Camdeborde.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Modern Art and Marais Gastronomy",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Centre Pompidou",
+            "description": "Discover cutting-edge modern and contemporary art inside the iconic high-tech architecture building.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Midday",
+            "name": "L'As du Fallafel",
+            "description": "Grab a famous falafel pita in the historic Jewish quarter of Le Marais.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Place des Vosges",
+            "description": "Stroll through the oldest planned square in Paris and the surrounding chic Marais boutiques.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Breizh Café",
+            "description": "Indulge in gourmet buckwheat galettes and artisanal cider for dinner.",
+            "estimated_cost": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "lines": [
+      {
+        "category": "accommodation",
+        "description": "Hotel room per night (2 x 150 EUR)",
+        "amount": 329.7,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "food",
+        "description": "Food and dining per person per day (3 x 90 EUR)",
+        "amount": 296.73,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "transport",
+        "description": "Public transit per person per day (3 x 15 EUR)",
+        "amount": 49.45,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Musée du Louvre admission ticket (1 x 22 EUR)",
+        "amount": 24.18,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Musée d'Orsay admission ticket (1 x 16 EUR)",
+        "amount": 17.58,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Centre Pompidou admission ticket (1 x 15 EUR)",
+        "amount": 16.48,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "buffer",
+        "description": "10% contingency buffer",
+        "amount": 73.41,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      }
+    ],
+    "user_budget": 1000.0,
+    "currency": "USD",
+    "warnings": []
+  },
+  "brief": null,
+  "notes": [],
+  "metrics": {
+    "completed": true,
+    "days_correct": true,
+    "pace_ok_share": 1.0,
+    "duplicate_activities": 0,
+    "grounded_share": null,
+    "total": 807.53,
+    "within_budget": true,
+    "over_by_pct": 0.0,
+    "over_budget_flagged": null,
+    "budget_behaviour_ok": true,
+    "cost_lines": 6,
+    "sourced_share": 0.0,
+    "downgraded_lines": 0,
+    "reference_error_pct": null
+  }
+}

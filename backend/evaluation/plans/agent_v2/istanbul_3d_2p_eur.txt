@@ -1,0 +1,29 @@
+CASE: istanbul_3d_2p_eur   CONFIG: agent   STATUS: awaiting_approval
+Request: Istanbul, 3 days, 2 traveller(s), budget 700 EUR, interests: history, food
+
+Day 1: Heart of Historic Istanbul
+   Morning    Hagia Sophia  - Explore the magnificent architecture and rich history of Hagia Sophia.
+   Mid-Day    Blue Mosque  - Visit the iconic Blue Mosque, minding mosque prayer closures.
+   Lunch      Lunch in Sultanahmet  - Enjoy traditional food spots near the historic center keeping cash handy.
+   Afternoon  Topkapi Palace  - Discover the opulent courtyards and history of Topkapi Palace.
+Day 2: Cisterns and Bazaars
+   Morning    Basilica Cistern  - Descend into the atmospheric underground Basilica Cistern.
+   Late Morning Yerebatan Sarnıcı  - Continue exploring the historic subterranean water features.
+   Lunch      Lunch near Grand Bazaar  - Sample local food and snacks around the bustling market area.
+   Afternoon  Grand Bazaar  - Navigate the vibrant alleys of the Grand Bazaar, watching out for pickpockets.
+Day 3: Museums, Mosques, and Spices
+   Morning    Istanbul Archaeology Museums  - Explore extensive historical collections indoors, suited for cooler weather.
+   Lunch      Lunch near Eminonu  - Try traditional dishes near the transit hubs using your Istanbulkart and T1 tram.
+   Afternoon  Suleymaniye Mosque  - Admire the grand architecture and panoramic views at Suleymaniye Mosque.
+   Late Afternoon Spice Bazaar  - Browse aromatic spices and local delicacies at the historic Spice Bazaar.
+
+BUDGET
+   accommodation       90.00 EUR [estimate] budget hotel room per night (2 x 45 EUR) 
+   food               180.00 EUR [estimate] food per person per day (6 x 30 EUR) 
+   transport           30.00 EUR [estimate] local transport per person per day (6 x 5 EUR) 
+   activities          50.00 EUR [estimate] Hagia Sophia entry (2 x 25 EUR) 
+   activities          80.00 EUR [estimate] Topkapi Palace entry (2 x 40 EUR) 
+   activities          40.00 EUR [estimate] Basilica Cistern entry (2 x 20 EUR) 
+   activities          30.00 EUR [estimate] Istanbul Archaeology Museums entry (2 x 15 EUR) 
+   buffer              50.00 EUR [estimate] 10% contingency buffer 
+   TOTAL 550.00 vs budget 700

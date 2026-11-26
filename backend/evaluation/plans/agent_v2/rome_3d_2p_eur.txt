@@ -1,0 +1,25 @@
+CASE: rome_3d_2p_eur   CONFIG: agent   STATUS: awaiting_approval
+Request: Rome, 3 days, 2 traveller(s), budget 1500 EUR, interests: history, food
+
+Day 1: Ancient Rome and Markets
+   Morning    Colosseum  - Explore the iconic ancient amphitheater. Remember to book skip-the-line tickets in advance.
+   Midday     Roman Forum  - Walk among the ruins of the ancient political and social center of Rome.
+   Lunch      Testaccio Market  - Explore local food markets for authentic street food and traditional delicacies, and try classic Roman pasta dishes such as Cacio e Pepe, Carbonara, and Amatriciana.
+   Afternoon  Testaccio neighborhood  - Continue exploring the authentic food hub and surrounding streets.
+Day 2: Vatican City and Historic Squares
+   Morning    Vatican Museums  - Discover world-famous historical sites and art collections. Book skip-the-line tickets in advance.
+   Midday     St. Peter's Basilica  - Visit one of the world's most renowned Renaissance churches.
+   Lunch      Trastevere neighborhood  - Enjoy lunch in the vibrant Trastevere neighborhood.
+Day 3: Heart of Rome
+   Morning    Pantheon  - Marvel at the ancient Roman temple with its famous dome.
+   Midday     Piazza Navona  - Stir through the historic square featuring magnificent fountains and architecture.
+   Afternoon  Campo de' Fiori  - Experience the bustling atmosphere of this historic square and market.
+
+BUDGET
+   accommodation      240.00 EUR [estimate] mid-range hotel room per night (2 x 120 EUR) None
+   food               300.00 EUR [estimate] daily food per person (6 x 50 EUR) None
+   transport           42.00 EUR [estimate] local transport per person per day (6 x 7 EUR) None
+   activities          36.00 EUR [estimate] Colosseum and Roman Forum entry ticket (2 x 18 EUR) None
+   activities          40.00 EUR [sourced] Vatican Museums entry ticket (2 x 20 EUR) https://www.museivaticani.va/content/museivaticani/en/organizza-visita/tariffe-e-biglietti.html
+   buffer              65.80 EUR [estimate] 10% contingency buffer 
+   TOTAL 723.80 vs budget 1500

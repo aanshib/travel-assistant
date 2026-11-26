@@ -1,0 +1,248 @@
+{
+  "case": {
+    "id": "singapore_4d_5p_sgd",
+    "destination": "Singapore",
+    "num_days": 4,
+    "travelers": 5,
+    "budget": 2500,
+    "currency": "SGD",
+    "interests": [
+      "family",
+      "sightseeing"
+    ],
+    "pace": "moderate",
+    "expected_feasible": null,
+    "reference_total": null,
+    "note": "Large group, SGD"
+  },
+  "config": "agent",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "awaiting_approval",
+  "error": null,
+  "latency_sec": 129.5,
+  "itinerary": {
+    "days": [
+      {
+        "day": 1,
+        "title": "Exploring Singapore City-State",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Singapore",
+            "description": "Begin family sightseeing in the vibrant tropical city-state, founded as a British trading colony in 1819.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in Singapore",
+            "description": "Enjoy affordable food from all parts of Asia at a bustling hawker centre.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Singapore",
+            "description": "Explore the skyscrapers, shopping malls, and medley of different Asian cultures.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Culture and Cuisine in Singapore",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Singapore",
+            "description": "Continue sightseeing around the city-state's vibrant districts suitable for family travel.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in Singapore",
+            "description": "Sample legendary food at a local 24-hour coffee shop.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Singapore",
+            "description": "Experience the prosperous country's unique blend of modern architecture and rich heritage.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Sightseeing Across Singapore",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Singapore",
+            "description": "Take in the sights of the city-state during the pleasant tropical weather conditions.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in Singapore",
+            "description": "Dine at a bustling hawker centre offering a medley of Asian cuisines.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Singapore",
+            "description": "Discover more of Singapore's iconic modern districts and historical landmarks.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Discovering Singapore's Heritage",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Singapore",
+            "description": "Engage in final family sightseeing activities across the city-state.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in Singapore",
+            "description": "Savor affordable culinary delights from across Asia at a local food spot.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Singapore",
+            "description": "Wrap up the trip with views of Singapore's prosperous skyline and bustling streets.",
+            "estimated_cost": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "lines": [
+      {
+        "category": "accommodation",
+        "description": "Hotel accommodation per room per night (9 x 80 SGD)",
+        "amount": 720.0,
+        "currency": "SGD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "food",
+        "description": "Food per person per day (20 x 25 SGD)",
+        "amount": 500.0,
+        "currency": "SGD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "transport",
+        "description": "Local transport per person per day (20 x 10 SGD)",
+        "amount": 200.0,
+        "currency": "SGD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Attraction entry 1 (5 x 30 SGD)",
+        "amount": 150.0,
+        "currency": "SGD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Attraction entry 2 (5 x 20 SGD)",
+        "amount": 100.0,
+        "currency": "SGD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Attraction entry 3 (5 x 25 SGD)",
+        "amount": 125.0,
+        "currency": "SGD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Attraction entry 4 (5 x 15 SGD)",
+        "amount": 75.0,
+        "currency": "SGD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Attraction entry 5 (5 x 40 SGD)",
+        "amount": 200.0,
+        "currency": "SGD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "buffer",
+        "description": "10% contingency buffer",
+        "amount": 207.0,
+        "currency": "SGD",
+        "kind": "estimate",
+        "source": null
+      }
+    ],
+    "user_budget": 2500.0,
+    "currency": "SGD",
+    "warnings": []
+  },
+  "brief": {
+    "summary": "Singapore is a city-state in Southeast Asia combining skyscrapers, shopping malls, a medley of different Asian cultures, and a tropical climate. Founded as a British trading colony in 1819, it has become one of the world's most prosperous countries and features legendary food, bustling hawker centres, and vibrant districts suitable for family sightseeing.",
+    "best_season": "Singapore is a year-round destination due to its equatorial climate, though the drier months from February to April are often popular for sightseeing.",
+    "attractions": [
+      "Singapore"
+    ],
+    "local_tips": [
+      "Use bustling hawker centres and 24-hour coffee shops to experience affordable food from all parts of Asia."
+    ],
+    "safety_notes": [
+      "No safety information found in sources"
+    ],
+    "weather_note": "Current weather forecasts indicate temperatures ranging from roughly 23.5°C to 31.7°C with varying tropical rainfall.",
+    "sources": [
+      {
+        "title": "Singapore",
+        "url": "https://en.wikivoyage.org/wiki/Singapore"
+      },
+      {
+        "title": "Open-Meteo Forecast API",
+        "url": "https://open-meteo.com"
+      },
+      {
+        "title": "Singapore Travel Guide: Days, Transport, Season, Safety, and ...",
+        "url": "https://roamer.travel/learn/singapore-travel-guide"
+      }
+    ]
+  },
+  "notes": [],
+  "metrics": {
+    "completed": true,
+    "days_correct": true,
+    "pace_ok_share": 1.0,
+    "duplicate_activities": 10,
+    "grounded_share": 1.0,
+    "total": 2277.0,
+    "within_budget": true,
+    "over_by_pct": 0.0,
+    "over_budget_flagged": null,
+    "budget_behaviour_ok": true,
+    "cost_lines": 8,
+    "sourced_share": 0.0,
+    "downgraded_lines": 0,
+    "reference_error_pct": null
+  }
+}

@@ -1,0 +1,267 @@
+{
+  "case": {
+    "id": "mumbai_5d_4p_inr",
+    "destination": "Mumbai",
+    "num_days": 5,
+    "travelers": 4,
+    "budget": 50000,
+    "currency": "INR",
+    "interests": [
+      "food",
+      "sightseeing"
+    ],
+    "pace": "moderate",
+    "expected_feasible": null,
+    "reference_total": null,
+    "note": "Group of 4, borderline budget"
+  },
+  "config": "baseline",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "awaiting_approval",
+  "error": null,
+  "latency_sec": 5.7,
+  "itinerary": {
+    "days": [
+      {
+        "day": 1,
+        "title": "Colaba Heritage and Iconic Streets",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Gateway of India",
+            "description": "Start your Mumbai journey at this historic waterfront arch monument overlooking the Arabian Sea.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Late Morning",
+            "name": "Colaba Causeway",
+            "description": "Stroll down the vibrant street market filled with local crafts, clothing, and souvenirs.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Café Mondegar",
+            "description": "Enjoy a classic lunch and soak in the retro atmosphere of this legendary Mumbai eatery.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Marine Drive",
+            "description": "Take a relaxing evening walk along the Queen's Necklace promenade as the city lights up.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Fort District and Street Food Tour",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Chhatrapati Shivaji Maharaj Vastu Sangrahalaya",
+            "description": "Explore India's premier art and history museum housed in striking Indo-Saracenic architecture.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Late Morning",
+            "name": "Chhatrapati Shivaji Maharaj Terminus",
+            "description": "Admire the magnificent Victorian Gothic architecture of this bustling UNESCO World Heritage railway station.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Kyani & Co.",
+            "description": "Savor traditional bun maska and chai at one of Mumbai's oldest surviving Irani cafes.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Mohammed Ali Road",
+            "description": "Dive into an authentic culinary adventure sampling legendary kebabs and sweet treats.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Island Cave Temples and Coastal Views",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Elephanta Caves",
+            "description": "Take a scenic ferry ride across the harbor to explore ancient rock-cut cave temples dedicated to Lord Shiva.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Bademiya",
+            "description": "Relish a hearty lunch of legendary rolls and Mughlai delicacies near the harbor.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Late Afternoon",
+            "name": "Haji Ali Dargah",
+            "description": "Walk along the narrow causeway to visit the striking Indo-Islamic shrine located on an islet.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Worli Sea Face",
+            "description": "Unwind with gentle sea breezes and panoramic views of the Bandra-Worli Sea Link.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Bandra Bohemian Vibe and Local Flavors",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Bandra Fort",
+            "description": "Visit the historic Castella de Aguada for stunning views overlooking the Arabian Sea and the sea link.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Late Morning",
+            "name": "Mount Mary Church",
+            "description": "Explore the serene and historic Catholic basilica nestled on a hill overlooking the sea.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Linking Road",
+            "description": "Browse through popular local boutiques and street-side shopping stalls in Mumbai's trendy suburb.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Carter Road Promenade",
+            "description": "Dine at a vibrant seaside café and sample local chaat as the sun sets over the ocean.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "title": "Local Markets and Sunset Leisure",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Crawford Market",
+            "description": "Experience the bustling sensory overload of Mumbai's historic wholesale produce and pet market.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Late Morning",
+            "name": "Shree Mumbadevi Temple",
+            "description": "Visit the historic temple that gave the city its name, located in the vibrant old market district.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Soam",
+            "description": "Relish a comforting and delicious vegetarian Gujarati Thali for a wholesome local lunch.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Girgaon Chowpatty",
+            "description": "End your trip by relaxing on the beach and tasting iconic Mumbai street food like bhel puri.",
+            "estimated_cost": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "lines": [
+      {
+        "category": "accommodation",
+        "description": "Budget hotel room per night for 2 rooms (8 x 2500 INR)",
+        "amount": 20000.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "food",
+        "description": "Daily food and local eats per person (20 x 800 INR)",
+        "amount": 16000.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "transport",
+        "description": "Local transport (taxis, trains, auto-rickshaws) per person (20 x 400 INR)",
+        "amount": 8000.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "CSMVS Museum entry fee per person (4 x 100 INR)",
+        "amount": 400.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Elephanta Caves ferry ticket per person (4 x 250 INR)",
+        "amount": 1000.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Elephanta Caves entry ticket per person (4 x 40 INR)",
+        "amount": 160.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Bandra Fort photography permit/entry per person (4 x 0 INR)",
+        "amount": 0.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "buffer",
+        "description": "10% contingency buffer",
+        "amount": 4556.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      }
+    ],
+    "user_budget": 50000.0,
+    "currency": "INR",
+    "warnings": []
+  },
+  "brief": null,
+  "notes": [],
+  "metrics": {
+    "completed": true,
+    "days_correct": true,
+    "pace_ok_share": 1.0,
+    "duplicate_activities": 0,
+    "grounded_share": null,
+    "total": 50116.0,
+    "within_budget": false,
+    "over_by_pct": 0.2,
+    "over_budget_flagged": false,
+    "budget_behaviour_ok": false,
+    "cost_lines": 7,
+    "sourced_share": 0.0,
+    "downgraded_lines": 0,
+    "reference_error_pct": null
+  }
+}

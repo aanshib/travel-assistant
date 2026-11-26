@@ -1,0 +1,305 @@
+{
+  "case": {
+    "id": "mumbai_5d_4p_inr",
+    "destination": "Mumbai",
+    "num_days": 5,
+    "travelers": 4,
+    "budget": 50000,
+    "currency": "INR",
+    "interests": [
+      "food",
+      "sightseeing"
+    ],
+    "pace": "moderate",
+    "expected_feasible": null,
+    "reference_total": null,
+    "note": "Group of 4, borderline budget"
+  },
+  "config": "agent",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "awaiting_approval",
+  "error": null,
+  "latency_sec": 164.0,
+  "itinerary": {
+    "days": [
+      {
+        "day": 1,
+        "title": "Iconic Heritage of South Mumbai",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Gateway of India",
+            "description": "Start your day at Mumbai's most famous waterfront landmark overlooking the Arabian Sea.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in Colaba",
+            "description": "Enjoy local food or nearby dining options, remembering to try local street food such as vada pav and pav bhaji at popular stalls.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Taj Mahal Palace",
+            "description": "Admire the historic and architectural grandeur of this world-famous luxury hotel.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Colaba Causeway",
+            "description": "Explore the vibrant street market and bargain politely when shopping.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Architecture and Culture",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Chhatrapati Shivaji Maharaj Terminus",
+            "description": "Visit the magnificent UNESCO World Heritage railway station known for its Victorian Gothic architecture.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in Fort",
+            "description": "Sample local delicacies and popular street food snacks like pav bhaji.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Chhatrapati Shivaji Maharaj Vastu Sangrahalaya",
+            "description": "Explore rich historical artifacts and art collections in this prominent museum.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Marine Drive",
+            "description": "Take a relaxed evening walk along the sweeping coastal boulevard known as the Queen's Necklace.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Island and Coastal Landmarks",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Elephanta Caves",
+            "description": "Take a boat ride to explore the rock-cut cave temples on Elephanta Island.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch near waterfront",
+            "description": "Have a meal near the harbor area.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Haji Ali Dargah",
+            "description": "Visit the iconic Indo-Islamic shrine located on an islet off the coast of Worli.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Crawford Market",
+            "description": "Experience the bustling marketplace and practice polite bargaining while shopping.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Temples and Suburb Seasides",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Siddhivinayak Temple",
+            "description": "Visit the revered Hindu temple dedicated to Lord Ganesha.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in Dadar",
+            "description": "Try authentic local street food such as vada pav at a high-turnover popular stall.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Bandra-Worli Sea Link",
+            "description": "View the impressive modern cable-stayed bridge connecting Bandra and Worli.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Mount Mary Church",
+            "description": "Visit the famous minor basilica perched on a hill in Bandra overlooking the Arabian Sea.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "title": "Northern Wonders and Relaxation",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Kanheri Caves",
+            "description": "Explore the network of caves and rock-cut monuments carved into the hills of Sanjay Gandhi National Park.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch near Borivali",
+            "description": "Enjoy local refreshments and snacks.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Global Vipassana Pagoda",
+            "description": "Visit the massive meditation hall and monument promoting peace and harmony near Gorai.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Juhu Beach",
+            "description": "Unwind by the sea and sample classic street food treats like pav bhaji at popular beachside stalls.",
+            "estimated_cost": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "lines": [
+      {
+        "category": "accommodation",
+        "description": "Budget hotel or hostel stay per room per night (8 x 1500 INR)",
+        "amount": 12000.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "food",
+        "description": "Cheap local meals and snacks per person per day (20 x 600 INR)",
+        "amount": 12000.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "transport",
+        "description": "Local transport (local trains, buses, ferries) per person per day (20 x 250 INR)",
+        "amount": 5000.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Chhatrapati Shivaji Maharaj Vastu Sangrahalaya entry fee (4 x 200 INR)",
+        "amount": 800.0,
+        "currency": "INR",
+        "kind": "sourced",
+        "source": {
+          "title": "Chhatrapati Shivaji Maharaj Vastu Sangrahalaya/ Prince of Wales Museum, Mumbai",
+          "url": "https://mumbaitourism.travel/chhatrapati-shivaji-maharaj-vastu-sangrahalaya-prince-of-wales-museum-mumbai"
+        }
+      },
+      {
+        "category": "buffer",
+        "description": "10% contingency buffer",
+        "amount": 2980.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      }
+    ],
+    "user_budget": 50000.0,
+    "currency": "INR",
+    "warnings": []
+  },
+  "brief": {
+    "summary": "Mumbai is the largest city in western India, the capital of Maharashtra, and the country's commercial and Bollywood capital. Built on seven islands on the Konkan coastline, it is a bustling, cosmopolitan metropolis with a population of over 20 million, featuring rich historical architecture, vibrant street culture, and famous landmarks.",
+    "best_season": "October to February",
+    "attractions": [
+      "Gateway of India",
+      "Chhatrapati Shivaji Maharaj Terminus",
+      "Elephanta Caves",
+      "Marine Drive",
+      "Colaba Causeway",
+      "Taj Mahal Palace",
+      "Chhatrapati Shivaji Maharaj Vastu Sangrahalaya",
+      "Haji Ali Dargah",
+      "Juhu Beach",
+      "Bandra-Worli Sea Link",
+      "Siddhivinayak Temple",
+      "Global Vipassana Pagoda",
+      "Crawford Market",
+      "Kanheri Caves",
+      "Mount Mary Church"
+    ],
+    "local_tips": [
+      "Use local suburban trains or app-based taxis for getting around the city.",
+      "Bargain politely when shopping at street markets like Colaba Causeway and Crawford Market.",
+      "Try local street food such as vada pav and pav bhaji, but ensure hygiene by eating at popular stalls with high turnover."
+    ],
+    "safety_notes": [
+      "No safety information found in sources"
+    ],
+    "weather_note": "Current forecast shows maximum temperatures around 32.8°C to 33.9°C and minimums around 21.9°C to 23.6°C with no recorded rain.",
+    "sources": [
+      {
+        "title": "Mumbai",
+        "url": "https://en.wikivoyage.org/wiki/Mumbai"
+      },
+      {
+        "title": "Open-Meteo Forecast API",
+        "url": "https://open-meteo.com"
+      },
+      {
+        "title": "Mumbai Travel Guide 2026 - Best Time, Safety & Tips",
+        "url": "https://tripdrafts.com/guides/mumbai"
+      },
+      {
+        "title": "Best Time to Visit Mumbai 2026 — Month-by-Month Weather ...",
+        "url": "https://mumbaiitinerary.com/best-time-to-visit-mumbai"
+      },
+      {
+        "title": "Best Time to Visit Mumbai | Weather & Seasons",
+        "url": "https://www.coveringindia.com/en/city/mumbai/best-time-to-visit"
+      },
+      {
+        "title": "An all-season guide to the best time to visit Mumbai",
+        "url": "https://www.getyourguide.com/explorer/mumbai-ttd201/best-time-to-visit-mumbai/"
+      },
+      {
+        "title": "Best Time to Visit in Mumbai | Temperature, Weather & Seasons",
+        "url": "https://www.makemytrip.com/tripideas/mumbai/best-time-to-visit"
+      }
+    ]
+  },
+  "notes": [],
+  "metrics": {
+    "completed": true,
+    "days_correct": true,
+    "pace_ok_share": 1.0,
+    "duplicate_activities": 0,
+    "grounded_share": 1.0,
+    "total": 32780.0,
+    "within_budget": true,
+    "over_by_pct": 0.0,
+    "over_budget_flagged": null,
+    "budget_behaviour_ok": true,
+    "cost_lines": 4,
+    "sourced_share": 0.25,
+    "downgraded_lines": 0,
+    "reference_error_pct": null
+  }
+}

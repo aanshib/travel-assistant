@@ -1,0 +1,381 @@
+{
+  "case": {
+    "id": "ladakh_6d_3p_inr",
+    "destination": "Ladakh",
+    "num_days": 6,
+    "travelers": 3,
+    "budget": 60000,
+    "currency": "INR",
+    "interests": [
+      "monasteries",
+      "trekking"
+    ],
+    "pace": "moderate",
+    "expected_feasible": null,
+    "reference_total": null,
+    "note": "Remote region, borderline"
+  },
+  "config": "agent",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "awaiting_approval",
+  "error": null,
+  "latency_sec": 127.0,
+  "itinerary": {
+    "days": [
+      {
+        "day": 1,
+        "title": "Arrival and Acclimatization in Leh",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Arrival in Leh",
+            "description": "Arrive in the mountainous region of Ladakh. Allow at least 2 days for proper acclimatization to the high altitude upon arrival.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Spituk Monastery",
+            "description": "Light local exploration near Leh visiting Spituk Monastery, respecting local Buddhist customs by walking clockwise around stupas and mani stones.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Acclimatization Rest",
+            "description": "Rest indoors and wear adequate warm layers as temperatures can drop drastically.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Continued Acclimatization and Local Monasteries",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Shey Monastery",
+            "description": "Continue acclimatization with a visit to Shey Monastery, observing local Buddhist traditions.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in Shey area",
+            "description": "Lunch in Shey area.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Thiksey Monastery",
+            "description": "Explore Thiksey Monastery, renowned for its architectural resemblance to Tibet's Potala Palace.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Stakna Monastery",
+            "description": "Visit Stakna Monastery overlooking the Indus River.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Monasteries South of Leh",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Hemis Monastery",
+            "description": "Head out to discover Hemis Monastery, one of the most prominent Buddhist gompas in the region.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in Hemis area",
+            "description": "Lunch in Hemis area.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Matho Monastery",
+            "description": "Visit Matho Monastery, known for its unique monastic traditions.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Return to Leh",
+            "description": "Return to Leh for dinner and rest with warm layers.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Sham Valley Exploration",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Sham Valley Trek",
+            "description": "Embark on a segment of the Sham Valley Trek through picturesque mountain landscapes.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch on the trail",
+            "description": "Lunch on the trail.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Alchi Monastery",
+            "description": "Visit the historic Alchi Monastery, famous for its unique wall paintings.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Likir Monastery",
+            "description": "Explore Likir Monastery and its massive outdoor Buddha statue.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "title": "Nubra Valley and Northern Gompas",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Diskit Monastery",
+            "description": "Travel north to visit Diskit Monastery, featuring a towering Maitreya Buddha statue facing Shyok River.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in Diskit",
+            "description": "Lunch in Diskit.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Lamayuru Monastery",
+            "description": "Head towards Lamayuru to explore one of the oldest and most spectacular monasteries in Ladakh.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Evening Warm Rest",
+            "description": "Relax and prepare warm layers for chilly high-altitude evening temperatures.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 6,
+        "title": "High Altitude Trekking Experience",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Markha Valley Trek",
+            "description": "Experience a day hike along a section of the premier Markha Valley Trek route.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in the valley",
+            "description": "Lunch in the valley.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Phugtal Monastery",
+            "description": "Visit the dramatic cliff-side Phugtal Monastery if accessible, or reflect on your Himalayan journey.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Departure Preparations",
+            "description": "Pack bags and review Buddhist customs and memories from your Ladakh journey.",
+            "estimated_cost": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "lines": [
+      {
+        "category": "accommodation",
+        "description": "Budget hotel or guesthouse room in Leh per night (10 x 2500 INR)",
+        "amount": 25000.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "food",
+        "description": "Daily food expenses per person in Ladakh (18 x 400 INR)",
+        "amount": 7200.0,
+        "currency": "INR",
+        "kind": "sourced",
+        "source": {
+          "title": "Leh Ladakh Trip Budget 2026 — Complete Cost Breakdown Per Person",
+          "url": "https://www.ladakhtripplanner.com/guides/leh-ladakh-trip-budget.html"
+        }
+      },
+      {
+        "category": "transport",
+        "description": "Local transport and shared travel per person per day (18 x 800 INR)",
+        "amount": 14400.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Thiksey Monastery entry ticket fee (3 x 40 INR)",
+        "amount": 120.0,
+        "currency": "INR",
+        "kind": "sourced",
+        "source": {
+          "title": "Thiksey Monastery 2026 | Entry Fee, Timings, Guide",
+          "url": "https://discoverwithdheeraj.com/thiksey-monastery-travel-guide-leh-ladakh/"
+        }
+      },
+      {
+        "category": "activities",
+        "description": "Hemis Monastery entry ticket fee (3 x 50 INR)",
+        "amount": 150.0,
+        "currency": "INR",
+        "kind": "sourced",
+        "source": {
+          "title": "Hemis Monastery Ladakh 2026 | Entry Fee, Timings, Festival Dates",
+          "url": "https://discoverwithdheeraj.com/hemis-monastery-ladakh-travel-guide/"
+        }
+      },
+      {
+        "category": "activities",
+        "description": "Alchi Monastery entry ticket fee (3 x 25 INR)",
+        "amount": 75.0,
+        "currency": "INR",
+        "kind": "sourced",
+        "source": {
+          "title": "Alchi Monastery Ladakh Timings, Entry Fee, HistoryAlchi Monastery, Leh | Ticket Price | Timings | Address: TripHoboAlchi Monastery Ladakh, Alchi Monastery of Ladakh, Alchi GompaAlchi Monastery Travel Guide 2025: Timings, Entry Fee & MoreAlchi Monastery, Leh | Timings, Entry Fee, Travel Guide 2026 ...Alchi Monastery Leh Ladakh 2026 – A Complete Travel Guide",
+          "url": "https://chalbanjare.com/leh-ladakh/tourist-attraction/alchi-monastery"
+        }
+      },
+      {
+        "category": "buffer",
+        "description": "10% contingency buffer",
+        "amount": 4694.5,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      }
+    ],
+    "user_budget": 60000.0,
+    "currency": "INR",
+    "warnings": [
+      "'Budget hotel or guesthouse room in Leh per night' was labelled sourced but the price 2500 was not found in the cited page's text, so it is shown as an estimate."
+    ]
+  },
+  "brief": {
+    "summary": "Ladakh is a mountainous region in northern South Asia, described as 'Little Tibet' due to its geographical and cultural similarity with Tibet. The settled population lives between 2,700 m and 4,500 m, and in nomadic encampments even higher. It is a premier destination for discovering ancient Buddhist monasteries and undertaking high-altitude Himalayan treks.",
+    "best_season": "May to September",
+    "attractions": [
+      "Thiksey Monastery",
+      "Hemis Monastery",
+      "Diskit Monastery",
+      "Alchi Monastery",
+      "Lamayuru Monastery",
+      "Likir Monastery",
+      "Stakna Monastery",
+      "Matho Monastery",
+      "Shey Monastery",
+      "Spituk Monastery",
+      "Phugtal Monastery",
+      "Markha Valley Trek",
+      "Sham Valley Trek",
+      "Chadar Trek",
+      "Stok Kangri Trek",
+      "Kang Yatse Trek",
+      "Zanskar River Trek",
+      "Padum to Darcha Trek"
+    ],
+    "local_tips": [
+      "Allow at least 2 days for proper acclimatization to the high altitude upon arrival in Leh.",
+      "Always respect local Buddhist customs by walking clockwise around stupas and mani stones.",
+      "Carry adequate warm layers as temperatures can drop drastically, even in warmer months."
+    ],
+    "safety_notes": [
+      "No safety information found in sources"
+    ],
+    "weather_note": "Current weather shows mild daytime temperatures around 6°C to 11°C with occasional precipitation.",
+    "sources": [
+      {
+        "title": "Ladakh",
+        "url": "https://en.wikivoyage.org/wiki/Ladakh"
+      },
+      {
+        "title": "Open-Meteo Forecast API",
+        "url": "https://open-meteo.com"
+      },
+      {
+        "title": "Monasteries in Ladakh: Best Gompas, Timings, Fees & Festivals",
+        "url": "https://wanderon.in/blogs/monasteries-in-ladakh"
+      },
+      {
+        "title": "19 Buddhist Monasteries In Ladakh To Visit In 2026",
+        "url": "https://traveltriangle.com/blog/monasteries-in-ladakh/"
+      },
+      {
+        "title": "Best Monasteries to Visit in Ladakh | Complete Travel Guide ...",
+        "url": "https://takeabreak.org.in/blog/best-monasteries-to-visit-in-ladakh"
+      },
+      {
+        "title": "15 Best Monasteries in Leh Ladakh to Visit",
+        "url": "https://cliffhangersindia.com/leh-ladakh-monastery/"
+      },
+      {
+        "title": "17 The Best Monasteries in Ladakh | Ladakh Monastery",
+        "url": "https://www.tourism-of-india.com/monasteries-ladakh.html"
+      },
+      {
+        "title": "10 Best trails and hikes in Ladakh | AllTrails",
+        "url": "https://www.alltrails.com/india/ladakh"
+      },
+      {
+        "title": "10 Best trails and hikes in Ladakh | AllTrailsLadakh Trekking Guide 2026: Best Treks, Seasons & CostsTrekking in Leh Ladakh 2026 — Best Treks, Routes & Difficulty8 best treks in Ladakh (2026)10 best treks in Ladakh (2026) - Ju-Leh AdventureTrekking in Ladakh: Top 13 Treks, Costs, Tips & Complete ...",
+        "url": "https://www.alltrails.com/india/jammu-and-kashmir/ladakh"
+      },
+      {
+        "title": "Ladakh Trekking Guide 2026: Best Treks, Seasons & Costs",
+        "url": "https://lifeontheplanetladakh.com/blog/trekking-in-ladakh/"
+      },
+      {
+        "title": "Trekking in Leh Ladakh 2026 — Best Treks, Routes & Difficulty",
+        "url": "https://www.ladakhtripplanner.com/guides/leh-ladakh-trekking-guide.html"
+      },
+      {
+        "title": "8 best treks in Ladakh (2026)",
+        "url": "https://www.dreamladakh.com/blog/best-treks-in-ladakh/"
+      }
+    ]
+  },
+  "notes": [
+    "'Budget hotel or guesthouse room in Leh per night' was labelled sourced but the price 2500 was not found in the cited page's text, so it is shown as an estimate."
+  ],
+  "metrics": {
+    "completed": true,
+    "days_correct": true,
+    "pace_ok_share": 1.0,
+    "duplicate_activities": 0,
+    "grounded_share": 0.778,
+    "total": 51639.5,
+    "within_budget": true,
+    "over_by_pct": 0.0,
+    "over_budget_flagged": null,
+    "budget_behaviour_ok": true,
+    "cost_lines": 6,
+    "sourced_share": 0.667,
+    "downgraded_lines": 1,
+    "reference_error_pct": null
+  }
+}

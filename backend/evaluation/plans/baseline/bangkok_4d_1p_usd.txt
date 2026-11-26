@@ -1,0 +1,35 @@
+CASE: bangkok_4d_1p_usd   CONFIG: baseline   STATUS: awaiting_approval
+Request: Bangkok, 4 days, 1 traveller(s), budget 300 USD, interests: food, temples
+
+Day 1: Historic Rattanakosin and Riverside Temples
+   Morning    Grand Palace and Wat Phra Kaew  - Explore the breathtaking former royal residence and the Temple of the Emerald Buddha.
+   Midday     Wat Pho  - Visit the Temple of the Reclining Buddha and enjoy a traditional Thai massage on-site.
+   Afternoon  Wat Arun  - Cross the Chao Phraya River on a local ferry to admire the stunning porcelain-encrusted spires of the Temple of Dawn.
+   Evening    Tha Tien Street Food  - Sample authentic local Thai dishes at the riverside food stalls near the pier.
+Day 2: Old Town Charms and Chinatown Feasts
+   Morning    Wat Suthat and Giant Swing  - Marvel at the giant red swing and explore the stunning architecture of Wat Suthat.
+   Midday     Loha Prasat (Metal Castle)  - Discover Bangkok's unique multispired metal monastery at Wat Ratchanaddaram.
+   Afternoon  Golden Mount (Wat Saket)  - Climb the man-made hill for panoramic views of the historic city center.
+   Evening    Yaowarat Road Chinatown Food Walk  - Dine on world-famous street food along Bangkok's bustling Chinatown thoroughfare.
+Day 3: Modern Canals and Cultural Flavors
+   Morning    Wat Traimit  - See the massive Golden Buddha statue housed in this impressive temple near Chinatown.
+   Midday     Jim Thompson House Museum Gardens  - Stroll through the lush traditional teakwood house complex of the silk entrepreneur.
+   Afternoon  Saen Saep Canal Boat Ride  - Take an authentic local water taxi along the historic Bangkok canal network.
+   Evening    Or Tor Kor Market  - Savor premium local Thai fruits, desserts, and cooked dishes at one of the world's best fresh markets.
+Day 4: Thonburi Canals and Culinary Finale
+   Morning    Wat Paknam Bhasicharoen  - Admire the colossal giant seated Buddha statue and stunning glass stupa in Thonburi.
+   Midday     Artist's House (Baandam Bangkok)  - Walk along the wooden walkways of Khlong Luang to find art galleries and traditional puppet shows.
+   Afternoon  Wat Kudi Chin  - Explore the historic Portuguese-Thai riverside community and taste local sacred snacks.
+   Evening    Silom Night Market Street Food  - Enjoy a final dinner of spicy papaya salad, pad Thai, and mango sticky rice.
+
+BUDGET
+   accommodation       90.00 USD [estimate] Budget hostel private room or guesthouse per night (3 x 30 USD) 
+   food               100.00 USD [estimate] Daily food budget for street food and local eateries (4 x 25 USD) 
+   transport           40.00 USD [estimate] Daily public transit (BTS Skytrain, MRT, and river boats) (4 x 10 USD) 
+   activities          15.00 USD [estimate] Grand Palace and Wat Phra Kaew entry ticket (1 x 15 USD) 
+   activities           8.00 USD [estimate] Wat Pho entry ticket (1 x 8 USD) 
+   activities           6.00 USD [estimate] Wat Arun entry ticket (1 x 6 USD) 
+   activities           3.00 USD [estimate] Golden Mount entry ticket (1 x 3 USD) 
+   activities           3.00 USD [estimate] Wat Traimit entry ticket (1 x 3 USD) 
+   buffer              26.50 USD [estimate] 10% contingency buffer 
+   TOTAL 291.50 vs budget 300

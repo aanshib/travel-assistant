@@ -1,0 +1,28 @@
+CASE: london_4d_1p_gbp   CONFIG: baseline   STATUS: awaiting_approval
+Request: London, 4 days, 1 traveller(s), budget 1200 GBP, interests: museums, history
+
+Day 1: Royal History and Political Heart
+   Morning    Westminster Abbey  - Explore the historic site of royal coronations and weddings, holding over a thousand years of British history.
+   Afternoon  Churchill War Rooms  - Step underground into the secret wartime bunker where Winston Churchill and his cabinet directed WWII.
+   Late Afternoon St. James's Park  - Stroll through London's oldest royal park leading toward Buckingham Palace.
+Day 2: Ancient Treasures and River Views
+   Morning    The British Museum  - Discover a vast collection of world art and artifacts, including the Rosetta Stone and Egyptian mummies.
+   Afternoon  The National Gallery  - View masterpieces of European painting from the 13th to the 19th centuries in Trafalgar Square.
+   Evening    South Bank Walk  - Walk along the Thames from the London Eye to the South Bank for iconic views of the illuminated city.
+Day 3: Maritime Heritage and Royal Borough
+   Morning    Tower of London  - Discover nearly a thousand years of fortress history, royal imprisonment, and the dazzling Crown Jewels.
+   Afternoon  Tower Bridge Exhibition  - Walk across the high-level glass floor walkways and explore the historic Victorian engine rooms.
+   Late Afternoon HMS Belfast  - Step aboard the historic Royal Navy light cruiser moored permanently on the River Thames.
+Day 4: Science, Nature, and South Kensington
+   Morning    Natural History Museum  - Marvel at dinosaur skeletons, the iconic Hintze Hall, and vast natural science collections in a stunning Romanesque building.
+   Afternoon  Science Museum  - Immerse yourself in historic scientific achievements, interactive galleries, and technological innovations.
+   Late Afternoon Victoria and Albert Museum  - Browse the world's leading museum of art, design, and performance with extensive historical decorative arts.
+
+BUDGET
+   accommodation      660.00 GBP [estimate] Central London hotel room per night (3 x 220 GBP) 
+   food               260.00 GBP [estimate] Daily food and dining allowance per person (4 x 65 GBP) 
+   transport           60.00 GBP [estimate] Daily public transit and Oyster card allowance per person (4 x 15 GBP) 
+   activities          35.00 GBP [estimate] Tower of London admission ticket (1 x 35 GBP) 
+   activities          30.00 GBP [estimate] Churchill War Rooms admission ticket (1 x 30 GBP) 
+   buffer             104.50 GBP [estimate] 10% contingency buffer 
+   TOTAL 1149.50 vs budget 1200

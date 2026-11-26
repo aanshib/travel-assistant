@@ -1,0 +1,27 @@
+CASE: hampi_3d_2p_inr   CONFIG: agent   STATUS: awaiting_approval
+Request: Hampi, 3 days, 2 traveller(s), budget 15000 INR, interests: heritage
+
+Day 1: Heart of Hampi Heritage
+   Morning    Virupaksha Temple  - Begin your journey exploring the iconic active temple at the center of Hampi's ruins.
+   Mid-Day    Pan Supaari Street  - Explore the archaeological markers along Pan Supaari Street to appreciate the historical trading significance of the Vijayanagara Empire.
+   Lunch      Lunch in Hampi Center  - Enjoy a relaxing lunch near the central temple area.
+   Evening    Tungabhadra River Oasis  - Take time to observe the unique landscape blending ancient boulder formations with lush riverine agriculture.
+Day 2: Architectural Marvels and Royal Enclosure
+   Morning    Vitthala Temple  - Discover one of Hampi's most magnificent and grand temple structures.
+   Late Morning Stone Chariot  - Marvel at the exquisite monolithic stone chariot located within the temple complex.
+   Lunch      Lunch near Vitthala Complex  - Pause for lunch close to the temple grounds.
+   Afternoon  Hazara Rama Temple  - Admire the intricate bas-reliefs depicting the Ramayana on the walls of this royal temple.
+Day 3: Royal Splendor and Palaces
+   Morning    Lotus Mahal  - Visit the beautifully proportioned two-story pavilion showcasing unique Indo-Islamic architecture.
+   Mid-Day    Elephant Stables  - Tour the grand domed chambers that once housed the royal elephants of the empire.
+   Lunch      Lunch near Royal Enclosure  - Dine near the royal center before your afternoon visits.
+   Afternoon  Queen's Bath  - Inspect the ornate indoor aqueduct-fed bathing chamber used by the royals.
+
+BUDGET
+   accommodation     3624.00 INR [sourced] Budget hotel room in Hampi (2 x 1812 INR) https://www.makemytrip.com/hotels/budget-hotels-in-hampi.html
+   food              3000.00 INR [estimate] Daily food and meals in Hampi (6 x 500 INR) 
+   transport         1800.00 INR [estimate] Local transport per person per day (6 x 300 INR) 
+   activities          80.00 INR [estimate] Vitthala Temple entry ticket (2 x 40 INR) 
+   activities          80.00 INR [estimate] Royal Enclosure and Lotus Mahal entry ticket (2 x 40 INR) 
+   buffer             858.40 INR [estimate] 10% contingency buffer 
+   TOTAL 9442.40 vs budget 15000

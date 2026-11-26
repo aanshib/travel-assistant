@@ -43,7 +43,7 @@ def _itinerary_text(it: Itinerary) -> str:
 
 def build_budget_task(agent: Agent, req: TripRequest, brief: DestinationBrief,
                       itinerary: Itinerary, feedback: str = "") -> Task:
-    nights = max(1, req.num_days - 1)
+    nights = max(0, req.num_days - 1)
     rooms = math.ceil(req.travelers / 2)
     person_days = req.travelers * req.num_days
     per_person_day = req.budget / person_days
@@ -54,9 +54,12 @@ def build_budget_task(agent: Agent, req: TripRequest, brief: DestinationBrief,
             f"(about {per_person_day:.0f} {req.currency} per person per day).\n"
             f"Itinerary:\n{_itinerary_text(itinerary)}\n\n"
             "Make these lines. Give UNIT prices; do not multiply or add anything yourself:\n"
-            f"1. accommodation: price per room per night, quantity = {nights * rooms} "
-            f"({nights} nights x {rooms} room(s)). Choose a class (hostel / budget / "
-            "mid-range) that fits the budget per day above.\n"
+            + (f"1. accommodation: price per room per night, quantity = {nights * rooms} "
+               f"({nights} nights x {rooms} room(s)). Choose a class (hostel / budget / "
+               "mid-range) that fits the budget per day above.\n"
+               if nights > 0 else
+               "1. NO accommodation line: this is a day trip with no overnight stay.\n")
+            +
             f"2. food: price per person per day, quantity = {person_days}.\n"
             f"3. transport: local transport price per person per day, quantity = {person_days}.\n"
             f"4. activities: one line per attraction with a paid entry in the itinerary "

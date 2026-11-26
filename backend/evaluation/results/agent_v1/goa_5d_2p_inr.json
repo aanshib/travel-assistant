@@ -1,0 +1,240 @@
+{
+  "case": {
+    "id": "goa_5d_2p_inr",
+    "destination": "Goa",
+    "num_days": 5,
+    "travelers": 2,
+    "budget": 30000,
+    "currency": "INR",
+    "interests": [
+      "beaches",
+      "food"
+    ],
+    "pace": "moderate",
+    "expected_feasible": true,
+    "reference_total": null,
+    "note": "Domestic, comfortable budget"
+  },
+  "config": "agent",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "awaiting_approval",
+  "error": null,
+  "latency_sec": 142.9,
+  "itinerary": {
+    "days": [
+      {
+        "day": 1,
+        "title": "North Goa Beaches and Shacks",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Baga Beach",
+            "description": "Start the trip with a visit to Baga Beach to enjoy the vibrant coastline.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Local beach shack",
+            "description": "Try traditional Goan dishes like fish curry rice at a local beach shack.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Calangute Beach",
+            "description": "Head over to Calangute Beach to relax by the shore and take in the sea breeze.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Northern Exploration",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Arambol Beach",
+            "description": "Explore Arambol Beach, renting a scooter or motorbike to easily navigate the area.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in Arambol",
+            "description": "Enjoy local food near the coastal area.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Bebinca tasting",
+            "description": "Taste traditional bebinca at a local beach shack.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Historical Goa",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Basilica of Bom Jesus",
+            "description": "Visit the Basilica of Bom Jesus to explore the rich history and unique blend of cultures.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in Old Goa",
+            "description": "Enjoy a traditional Goan meal featuring fish curry rice.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Waterfalls Adventure",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Dudhsagar Falls",
+            "description": "Experience the majestic Dudhsagar Falls as part of your outdoor activities.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch near Dudhsagar Falls",
+            "description": "Have lunch near the waterfall area.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "title": "Southern Relaxation",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Palolem Beach",
+            "description": "Relax at Palolem Beach, enjoying the scenic coastline and peaceful atmosphere.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Local beach shack",
+            "description": "Have a final meal of fish curry rice and bebinca at a local beach shack.",
+            "estimated_cost": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "lines": [
+      {
+        "category": "accommodation",
+        "description": "budget hotel room per night (4 x 2000 INR)",
+        "amount": 8000.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "food",
+        "description": "meals per person per day (10 x 1000 INR)",
+        "amount": 10000.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "transport",
+        "description": "local transport per person per day (10 x 500 INR)",
+        "amount": 5000.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Basilica of Bom Jesus entry (2 x 0 INR)",
+        "amount": 0.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Dudhsagar Falls entry and jeep safari (2 x 500 INR)",
+        "amount": 1000.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "buffer",
+        "description": "10% contingency buffer",
+        "amount": 2400.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      }
+    ],
+    "user_budget": 30000.0,
+    "currency": "INR",
+    "warnings": []
+  },
+  "brief": {
+    "summary": "Goa is a vibrant state on India's west coast known for its unique blend of Indian and Portuguese cultures, beautiful coastline, waterfalls, and rich history.",
+    "best_season": "Mid-November to mid-February offers the most pleasant weather for exploring beaches and enjoying outdoor activities.",
+    "attractions": [
+      "Arambol Beach",
+      "Baga Beach",
+      "Calangute Beach",
+      "Palolem Beach",
+      "Dudhsagar Falls",
+      "Basilica of Bom Jesus"
+    ],
+    "local_tips": [
+      "Rent a scooter or motorbike to easily explore different beaches and towns.",
+      "Try traditional Goan dishes like fish curry rice and bebinca at local beach shacks."
+    ],
+    "safety_notes": [
+      "No safety information found in sources"
+    ],
+    "weather_note": "Current weather forecast data indicates variable temperatures and conditions; please check real-time updates before traveling.",
+    "sources": [
+      {
+        "title": "Goa",
+        "url": "https://en.wikivoyage.org/wiki/Goa"
+      },
+      {
+        "title": "Open-Meteo Forecast API",
+        "url": "https://open-meteo.com"
+      },
+      {
+        "title": "THE 10 BEST Goa Beaches (2026) - with Reviews - Tripadvisor",
+        "url": "https://www.tripadvisor.in/Attractions-g297604-Activities-c61-t52-Goa.html"
+      },
+      {
+        "title": "THE 10 BEST Restaurants in Goa (Updated November 2026)",
+        "url": "https://www.tripadvisor.in/Restaurants-g297604-Goa.html"
+      }
+    ]
+  },
+  "notes": [],
+  "metrics": {
+    "completed": true,
+    "days_correct": true,
+    "pace_ok_share": 0.4,
+    "duplicate_activities": 1,
+    "grounded_share": 0.889,
+    "total": 26400.0,
+    "within_budget": true,
+    "over_by_pct": 0.0,
+    "over_budget_flagged": null,
+    "budget_behaviour_ok": true,
+    "cost_lines": 5,
+    "sourced_share": 0.0,
+    "downgraded_lines": 0,
+    "reference_error_pct": null
+  }
+}

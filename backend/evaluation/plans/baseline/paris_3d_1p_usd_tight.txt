@@ -1,0 +1,24 @@
+CASE: paris_3d_1p_usd_tight   CONFIG: baseline   STATUS: awaiting_approval
+Request: Paris, 3 days, 1 traveller(s), budget 300 USD, interests: museums
+
+Day 1: Heart of Paris and Masterpieces
+   Morning    Louvre Museum  - Explore the world's largest art museum and historic monument, home to the Mona Lisa and Venus de Milo.
+   Afternoon  Musée de l'Orangerie  - Admire Monet's monumental Water Lilies in specially designed oval rooms.
+   Late Afternoon Tuileries Garden  - Stroll through the classic French formal garden located right next to the Louvre.
+Day 2: Impressionism and the Left Bank
+   Morning    Musée d'Orsay  - Discover the finest collection of Impressionist and Post-Impressionist masterpieces housed in a stunning Beaux-Arts railway station.
+   Afternoon  Rodin Museum  - Walk through the peaceful sculpture gardens and view the works of Auguste Rodin, including The Thinker.
+   Evening    Latin Quarter  - Enjoy a relaxed evening walk through the historic student district filled with bookshops and cafes.
+Day 3: Modern Art and Historic Marais
+   Morning    Centre Pompidou  - Explore Europe's premier museum of modern and contemporary art, featuring its iconic high-tech exterior architecture.
+   Afternoon  Musée Carnavalet  - Step into the history of Paris through expansive collections housed in two beautiful neighboring mansions.
+   Late Afternoon Place des Vosges  - Relax in the oldest planned square in Paris, surrounded by red-brick arcaded townhouses.
+
+BUDGET
+   accommodation      100.00 USD [estimate] Budget hostel or shared apartment per night (2 x 50 USD) 
+   food                90.00 USD [estimate] Daily food budget including bakery breakfast and casual meals (3 x 30 USD) 
+   transport           30.00 USD [estimate] Daily metro tickets and walking (3 x 10 USD) 
+   activities          22.00 USD [estimate] Louvre Museum admission ticket (1 x 22 USD) 
+   activities          16.00 USD [estimate] Musée d'Orsay admission ticket (1 x 16 USD) 
+   buffer              25.80 USD [estimate] 10% contingency buffer 
+   TOTAL 283.80 vs budget 300

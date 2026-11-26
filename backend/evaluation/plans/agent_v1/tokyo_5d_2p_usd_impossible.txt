@@ -1,0 +1,36 @@
+CASE: tokyo_5d_2p_usd_impossible   CONFIG: agent   STATUS: awaiting_approval
+Request: Tokyo, 5 days, 2 traveller(s), budget 400 USD, interests: food
+
+Day 1: Historical Tokyo and Neighborhood Dining
+   Morning    Imperial Palace  - Explore the historic heart of Tokyo and remnants of old Japan.
+   Lunch      Lunch near Imperial Palace  - Enjoy a meal exploring diverse neighborhood dining options.
+   Afternoon  Asakusa  - Discover Asakusa and experience remnants of old Japan.
+   Evening    Dinner in Asakusa  - Dine at a neighborhood izakaya in Asakusa.
+Day 2: Modern Tokyo: Shinjuku and Shibuya
+   Morning    Shinjuku  - Explore the bustling commercial and dynamic metropolis of Shinjuku.
+   Lunch      Lunch in Shinjuku  - Sample local culinary options in Shinjuku.
+   Afternoon  Shibuya  - Experience consumer culture and global business in Shibuya.
+   Evening    Dinner in Shibuya  - Enjoy dinner at a local izakaya or restaurant in Shibuya.
+Day 3: Culinary Market and Luxury Shopping
+   Morning    Tsukiji  - Immerse yourself in Tokyo's world-class culinary scene at Tsukiji.
+   Lunch      Lunch at Tsukiji  - Savor fresh food offerings available around Tsukiji.
+   Afternoon  Ginza  - Explore the wealthy commercial and high-end shopping district of Ginza.
+   Evening    Dinner in Ginza  - Indulge in high-end Michelin-starred omakase or dining in Ginza.
+Day 4: Culture and Neighborhood Exploration
+   Morning    Imperial Palace  - Revisit or further explore the surroundings of the Imperial Palace.
+   Lunch      Lunch in Ginza  - Enjoy culinary delights in the Ginza district.
+   Afternoon  Asakusa  - Wander through Asakusa to soak in more of Tokyo's traditional culture.
+   Evening    Dinner in Asakusa  - Experience local izakaya dining in Asakusa.
+Day 5: Metropolitan Finale
+   Morning    Shibuya  - Take in the vibrant atmosphere and commerce of Shibuya.
+   Lunch      Lunch in Shibuya  - Enjoy a final meal in Shibuya's diverse food scene.
+   Afternoon  Shinjuku  - Conclude your trip exploring more of Shinjuku's dynamic streets.
+   Evening    Dinner in Shinjuku  - Celebrate your last night with dinner in Shinjuku.
+
+BUDGET
+   accommodation       75.64 USD [estimate] Hostel bed per night (4 x 3000 JPY) 
+   food               157.59 USD [estimate] Food per person per day (10 x 2500 JPY) 
+   transport           63.03 USD [estimate] Local transport per person per day (10 x 1000 JPY) 
+   activities           0.00 USD [estimate] Imperial Palace East Gardens or paid exhibition entry (2 x 0 JPY) 
+   buffer              29.63 USD [estimate] 10% contingency buffer 
+   TOTAL 325.89 vs budget 400

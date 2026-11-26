@@ -1,0 +1,219 @@
+{
+  "case": {
+    "id": "goa_5d_2p_inr",
+    "destination": "Goa",
+    "num_days": 5,
+    "travelers": 2,
+    "budget": 30000,
+    "currency": "INR",
+    "interests": [
+      "beaches",
+      "food"
+    ],
+    "pace": "moderate",
+    "expected_feasible": true,
+    "reference_total": null,
+    "note": "Domestic, comfortable budget"
+  },
+  "config": "baseline",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "awaiting_approval",
+  "error": null,
+  "latency_sec": 9.6,
+  "itinerary": {
+    "days": [
+      {
+        "day": 1,
+        "title": "North Goa Sunset and Coastal Flavors",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Calangute Beach",
+            "description": "Start your Goan trip with a relaxed morning stroll along the golden sands of popular Calangute Beach.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Baga Beach",
+            "description": "Walk over to neighboring Baga Beach and enjoy a vibrant seaside lunch featuring fresh Goan fish curry.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Chapora Fort",
+            "description": "Head up to Chapora Fort to catch a panoramic sunset view overlooking the Vagator coastline.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Night",
+            "name": "Vagator Cliffside Dining",
+            "description": "Unwind with dinner at a cliffside shack overlooking the moonlit waves near Vagator.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Historic Panaji and Mandovi River Vibes",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Fontainhas Latin Quarter",
+            "description": "Explore the narrow, colorful streets and Portuguese-style heritage homes of Panaji's old Latin Quarter.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Panaji Waterfront",
+            "description": "Savor authentic Goan-Portuguese delicacies like bebinca and pork vindaloo at a local heritage café.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Miramar Beach",
+            "description": "Relax on the peaceful sands of Miramar Beach as the sun dips below the Arabian Sea.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "North-West Coastal Exploration",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Anjuna Beach",
+            "description": "Visit the iconic rocky shores of Anjuna Beach, famous for its bohemian heritage and scenic coast.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Arambol Beach",
+            "description": "Travel further north to Arambol Beach for a relaxed beachside lunch and a bohemian atmosphere.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Arambol Sweet Water Lake",
+            "description": "Take a short walk through the coastal jungle to reach the tranquil Sweet Water Lake and sunset point.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "title": "South Goa Serenity and Heritage",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Colva Beach",
+            "description": "Head south to experience the peaceful, wide stretches of white sand at Colva Beach.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Benaulim Beach",
+            "description": "Stroll down to Benaulim Beach and enjoy a seafood lunch featuring authentic coastal spices.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Cavelossim Beach",
+            "description": "Watch the sunset where the Sal River meets the Arabian Sea at scenic Cavelossim Beach.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "title": "Hidden Coves and Farewell Feast",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Palolem Beach",
+            "description": "Discover the picturesque crescent-shaped bay of Palolem Beach in the deep south.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Patnem Beach",
+            "description": "Enjoy a quiet, laid-back lunch right on the sand at the adjacent Patnem Beach.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Agonda Beach",
+            "description": "Conclude your trip with a peaceful evening walk along the pristine, untouched shores of Agonda Beach.",
+            "estimated_cost": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "lines": [
+      {
+        "category": "accommodation",
+        "description": "Standard budget hotel room per night (4 x 2500 INR)",
+        "amount": 10000.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "food",
+        "description": "Daily food and local cuisine per person (10 x 800 INR)",
+        "amount": 8000.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "transport",
+        "description": "Scooter rental and local travel per person (10 x 400 INR)",
+        "amount": 4000.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Optional heritage site entry fees (2 x 100 INR)",
+        "amount": 200.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "buffer",
+        "description": "10% contingency buffer",
+        "amount": 2220.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      }
+    ],
+    "user_budget": 30000.0,
+    "currency": "INR",
+    "warnings": []
+  },
+  "brief": null,
+  "notes": [],
+  "metrics": {
+    "completed": true,
+    "days_correct": true,
+    "pace_ok_share": 1.0,
+    "duplicate_activities": 0,
+    "grounded_share": null,
+    "total": 24420.0,
+    "within_budget": true,
+    "over_by_pct": 0.0,
+    "over_budget_flagged": null,
+    "budget_behaviour_ok": true,
+    "cost_lines": 4,
+    "sourced_share": 0.0,
+    "downgraded_lines": 0,
+    "reference_error_pct": null
+  }
+}

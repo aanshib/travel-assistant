@@ -1,5 +1,6 @@
 """Intake Agent: free text -> structured TripRequest.
 The LLM only EXTRACTS. Code decides what is missing/invalid and what to ask."""
+import re
 from typing import Optional
 
 from crewai import Agent, Task, Crew, Process
@@ -83,10 +84,89 @@ PACE_WORDS = ("relax", "slow", "leisure", "easy", "chill", "laid", "packed", "bu
               "medium", "normal")
 
 
+MIN_PLAUSIBLE_BUDGET = 50   # a real trip budget is never below this in any currency
+NUMBER_WORDS = {"one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7,
+                "eight": 8, "nine": 9, "ten": 10, "eleven": 11, "twelve": 12, "fourteen": 14,
+                "fifteen": 15, "twenty": 20, "thirty": 30}
+MULTIPLIERS = {"k": 1_000, "thousand": 1_000, "lakh": 100_000, "lakhs": 100_000,
+               "lac": 100_000, "lacs": 100_000, "m": 1_000_000, "million": 1_000_000,
+               "crore": 10_000_000, "crores": 10_000_000, "cr": 10_000_000}
+NOT_MONEY_AFTER = {"day", "days", "night", "nights", "people", "persons", "person", "pax",
+                   "travelers", "travellers", "adults", "kids", "children", "friends",
+                   "members", "guys", "week", "weeks", "d", "n"}
+TRAVELER_WORDS = ("couple", "honeymoon", "family", "friends", "group", "kids", "children",
+                  "solo", "alone", "myself", "wife", "husband", "partner", "parents",
+                  "girlfriend", "boyfriend", "siblings", "brother", "sister", "mom", "dad")
+CURRENCY_WORDS = ("rupee", "rupaye", "rupay", "rupiya", "rs", "dollar", "euro", "pound", "yen", "yuan", "rmb", "baht",
+                  "won", "franc", "dirham", "ringgit", "rupiah", "peso", "lira", "krona",
+                  "krone", "zloty", "forint", "rand", "real", "shekel", "bucks", "quid")
+CURRENCY_SYMBOLS = ("₹", "$", "€", "£", "¥", "฿", "₩")
+_NUM_RE = re.compile(r"(\d[\d,]*(?:\.\d+)?)\s*([a-zA-Z]*)")
+
+
+def _money_candidates(text: str):
+    """Every number in the text that could be a money amount (k / lakh / 2,00,000 handled)."""
+    out = []
+    for m in _NUM_RE.finditer(text.lower()):
+        raw, word = m.group(1), m.group(2)
+        try:
+            val = float(raw.replace(",", ""))
+        except ValueError:
+            continue
+        if word in NOT_MONEY_AFTER:
+            continue
+        if word in MULTIPLIERS:
+            val *= MULTIPLIERS[word]
+        out.append(val)
+    return out
+
+
+def find_budget(text: str, travelers: Optional[int] = None) -> Optional[float]:
+    """Budget read straight from the user's words, or None if unclear."""
+    c = _money_candidates(text)
+    c = [v for v in c if v >= 50]            # ignore small counts like '2 people'
+    return c[-1] if len(c) == 1 else None
+
+
+def _has_number(low: str, n: int) -> bool:
+    if n in [int(float(x.replace(",", ""))) for x in re.findall(r"\d[\d,]*(?:\.\d+)?", low)]:
+        return True
+    return any(NUMBER_WORDS.get(w) == n for w in re.findall(r"[a-z]+", low))
+
+
+CURRENCY_ALIASES = {
+    "yen": "JPY", "¥": "JPY", "rupee": "INR", "rupees": "INR", "rs": "INR", "rs.": "INR",
+    "rupaye": "INR", "₹": "INR", "dollar": "USD", "dollars": "USD", "usd$": "USD", "$": "USD",
+    "euro": "EUR", "euros": "EUR", "€": "EUR", "pound": "GBP", "pounds": "GBP", "£": "GBP",
+    "yuan": "CNY", "rmb": "CNY", "baht": "THB", "won": "KRW", "ringgit": "MYR",
+    "rupiah": "IDR", "lira": "TRY", "franc": "CHF", "krona": "SEK", "zloty": "PLN",
+}
+
+
+def normalize_currency(c):
+    """'yen' -> 'JPY', 'rupees' -> 'INR', 'inr' -> 'INR' (LLMs often write the word)."""
+    if not c:
+        return c
+    c = c.strip()
+    return CURRENCY_ALIASES.get(c.lower(), c.upper())
+
+
+def _currency_in_text(code: str, low: str) -> bool:
+    if re.search(rf"\b{re.escape(code.lower())}\b", low):
+        return True
+    if any(sym in low for sym in CURRENCY_SYMBOLS):
+        return True
+    return any(re.search(rf"\b{w}s?\b", low) for w in CURRENCY_WORDS)
+
+
 def ground_parsed(new: ParsedIntake, text: str) -> ParsedIntake:
     """Drop details the LLM invented, using the user's actual words."""
     low = text.lower()
     updates = {}
+    if new.currency:
+        norm = normalize_currency(new.currency)
+        if norm != new.currency:
+            new = new.model_copy(update={"currency": norm})
     # origin must be in the text AND differ from the destination
     if new.origin:
         o = new.origin.strip().lower()
@@ -96,6 +176,32 @@ def ground_parsed(new: ParsedIntake, text: str) -> ParsedIntake:
     # pace only counts if the user used a pace-related word
     if new.pace and not any(w in low for w in PACE_WORDS):
         updates["pace"] = None
+    # number of days must be written by the user (digit, word, or 'week')
+    if new.num_days is not None:
+        said_week = any(w in low for w in ("week", "fortnight"))
+        if not (_has_number(low, new.num_days) or _has_number(low, new.num_days - 1) or said_week):
+            updates["num_days"] = None
+    # travellers: a count or a group word must be present
+    if new.travelers is not None and new.travelers > 1:
+        if not (_has_number(low, new.travelers) or any(w in low for w in TRAVELER_WORDS)):
+            updates["travelers"] = None
+    # budget must match a number the user wrote (or that number x travellers)
+    cands = _money_candidates(text)
+    if new.budget is not None and new.budget < MIN_PLAUSIBLE_BUDGET:
+        updates["budget"] = None        # too small to be a real trip budget: re-read the text
+    elif new.budget is not None:
+        ok = any(abs(new.budget - c) <= max(1.0, c * 0.01) or
+                 (new.travelers and abs(new.budget - c * new.travelers) <= max(1.0, c * 0.01))
+                 for c in cands)
+        if not ok:
+            updates["budget"] = None
+    if updates.get("budget", new.budget) is None:
+        guess = find_budget(text, new.travelers)
+        if guess is not None:
+            updates["budget"] = guess
+    # currency must be indicated in the text
+    if new.currency and not _currency_in_text(new.currency, low):
+        updates["currency"] = None
     return new.model_copy(update=updates) if updates else new
 
 

@@ -1,0 +1,26 @@
+CASE: newyork_3d_2p_usd_impossible   CONFIG: agent   STATUS: awaiting_approval
+Request: New York, 3 days, 2 traveller(s), budget 600 USD, interests: sightseeing
+
+Day 1: Downtown and Financial District
+   Morning    Statue of Liberty  - Visit the iconic global center landmark in New York.
+   Lunch      Lunch in Downtown  - Lunch in the downtown area near Wall Street.
+   Afternoon  Wall Street  - Explore iconic streets and neighborhoods ingrained in the American consciousness.
+   Evening    Empire State Building  - Evening sightseeing at this famous landmark.
+Day 2: Midtown and Parks
+   Morning    Central Park  - Explore the iconic green space in the heart of the city.
+   Lunch      Lunch in Midtown  - Lunch in the Midtown area.
+   Afternoon  Times Square  - Experience the bustling media and entertainment center.
+Day 3: Stadiums and Coastal Attractions
+   Morning    Yankee Stadium  - Visit the famous stadium using the subway system.
+   Lunch      Lunch near Coney Island  - Lunch in the borough area.
+   Afternoon  Coney Island  - Explore the coastal neighborhood and entertainment destination.
+
+BUDGET
+   accommodation      160.00 USD [estimate] Hostel private room or budget accommodation per room per night (2 x 80 USD) 
+   food               270.00 USD [estimate] Food and meals per person per day (6 x 45 USD) 
+   transport           90.00 USD [estimate] Local transport per person per day (6 x 15 USD) 
+   activities          50.00 USD [estimate] Statue of Liberty Ferry Ticket (2 x 25 USD) 
+   activities          90.00 USD [estimate] Empire State Building Admission (2 x 45 USD) 
+   buffer              66.00 USD [estimate] 10% contingency buffer 
+   TOTAL 726.00 vs budget 600
+NOTE: Could not fit the budget after 3 attempt(s). Cheapest estimate: 726.0 USD vs your budget 600 (about 126.0 over). Consider a higher budget or fewer days.

@@ -1,0 +1,18 @@
+CASE: delhi_1d_1p_inr   CONFIG: baseline   STATUS: awaiting_approval
+Request: Delhi, 1 days, 1 traveller(s), budget 3000 INR, interests: heritage, food
+
+Day 1: Old Delhi Heritage & Culinary Blitz
+   Morning    Red Fort  - Explore the majestic 17th-century Mughal fortress and its stunning historical museums.
+   Late Morning Jama Masjid  - Visit one of India's largest mosques and admire its grand sandstone and marble architecture.
+   Midday     Chandni Chowk Street Food Walk  - Sample iconic Old Delhi snacks like parathas, jalebis, and chaat in the bustling historic market.
+   Early Afternoon Fatehpuri Masjid  - Discover the 17th-century mosque located at the western end of the vibrant Chandni Chowk street.
+   Late Afternoon Gurudwara Sis Ganj Sahib  - Experience the peaceful atmosphere and community kitchen of this historic Sikh shrine.
+   Evening    Karim's Restaurant  - Conclude the packed day with a legendary Mughlai dinner near Jama Masjid.
+
+BUDGET
+   food              1500.00 INR [estimate] All-day heritage food tour and meals in Old Delhi (1 x 1500 INR) 
+   transport          500.00 INR [estimate] Metro travel and cycle rickshaw rides in Old Delhi (1 x 500 INR) 
+   activities         500.00 INR [estimate] Red Fort entry ticket (1 x 500 INR) 
+   activities         500.00 INR [estimate] Miscellaneous heritage site donation and camera fees (1 x 500 INR) 
+   buffer             300.00 INR [estimate] 10% contingency buffer 
+   TOTAL 3300.00 vs budget 3000

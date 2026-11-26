@@ -1,4 +1,4 @@
-"""Test the Itinerary Agent:  python run_itinerary.py Paris
+"""Test the Itinerary Agent:  python run_itinerary.py 
 Research result is cached in .cache/ so you don't re-spend API calls."""
 import sys, os
 from app.schemas.trip import TripRequest, DestinationBrief

@@ -1,0 +1,255 @@
+{
+  "case": {
+    "id": "newyork_3d_2p_usd_impossible",
+    "destination": "New York",
+    "num_days": 3,
+    "travelers": 2,
+    "budget": 600,
+    "currency": "USD",
+    "interests": [
+      "sightseeing"
+    ],
+    "pace": "moderate",
+    "expected_feasible": false,
+    "reference_total": null,
+    "note": "Impossible budget: system should say so"
+  },
+  "config": "agent",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "awaiting_approval",
+  "error": null,
+  "latency_sec": 226.9,
+  "itinerary": {
+    "days": [
+      {
+        "day": 1,
+        "title": "Downtown Exploration",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Statue of Liberty",
+            "description": "Explore the iconic symbol of freedom.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in Downtown",
+            "description": "Enjoy local food options around the area.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Wall Street",
+            "description": "Walk through the historic financial district.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Coney Island",
+            "description": "Visit the famous seaside neighborhood.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Midtown Sights",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Times Square",
+            "description": "Experience the bustling commercial intersection.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in Midtown",
+            "description": "Grab a meal near Midtown.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Empire State Building",
+            "description": "View the city from the landmark skyscraper.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "SUMMIT One Vanderbilt",
+            "description": "Enjoy immersive views of the city.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Parks and Culture",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Central Park",
+            "description": "Stroll through the expansive urban park.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch near Central Park",
+            "description": "Dine close to the park area.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Intrepid Museum",
+            "description": "Explore the maritime and air space museum.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Yankee Stadium",
+            "description": "Visit the legendary sports venue.",
+            "estimated_cost": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "lines": [
+      {
+        "category": "accommodation",
+        "description": "Hostel bed per night (2 x 55 USD)",
+        "amount": 110.0,
+        "currency": "USD",
+        "kind": "sourced",
+        "source": {
+          "title": "Hostels in New York from $55/night - KAYAK",
+          "url": "https://www.kayak.com/New-York-Hotels_Hostel.Thostel.15830.hotel.ksp"
+        }
+      },
+      {
+        "category": "food",
+        "description": "Budget meals per person per day (6 x 30 USD)",
+        "amount": 180.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "transport",
+        "description": "Local transport per person per day (6 x 10 USD)",
+        "amount": 60.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Statue of Liberty ferry and entry (2 x 25 USD)",
+        "amount": 50.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Empire State Building admission (2 x 44 USD)",
+        "amount": 88.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "SUMMIT One Vanderbilt admission (2 x 43 USD)",
+        "amount": 86.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Intrepid Museum admission (2 x 36 USD)",
+        "amount": 72.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Yankee Stadium tour/ticket (2 x 25 USD)",
+        "amount": 50.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "buffer",
+        "description": "10% contingency buffer",
+        "amount": 69.6,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      }
+    ],
+    "user_budget": 600.0,
+    "currency": "USD",
+    "warnings": []
+  },
+  "brief": {
+    "summary": "New York City is a global center for media, entertainment, art, fashion, research, finance, and trade, featuring iconic landmarks like the Statue of Liberty, Empire State Building, and Central Park.",
+    "best_season": "Spring and autumn offer pleasant weather for sightseeing across the city's famous boroughs.",
+    "attractions": [
+      "Statue of Liberty",
+      "Empire State Building",
+      "Times Square",
+      "Central Park",
+      "Wall Street",
+      "Yankee Stadium",
+      "Coney Island",
+      "Intrepid Museum",
+      "SUMMIT One Vanderbilt"
+    ],
+    "local_tips": [
+      "Use the extensive subway system to navigate between the city's diverse neighborhoods efficiently.",
+      "Wear comfortable walking shoes to fully explore large open spaces like Central Park and various iconic streets."
+    ],
+    "safety_notes": [
+      "No safety information found in sources"
+    ],
+    "weather_note": "Temperatures over the coming week range from highs around 8.5°C to 12.4°C with occasional light rain.",
+    "sources": [
+      {
+        "title": "New York City",
+        "url": "https://en.wikivoyage.org/wiki/New_York_City"
+      },
+      {
+        "title": "Open-Meteo Forecast API",
+        "url": "https://open-meteo.com"
+      },
+      {
+        "title": "Nyc Best Places To Visit - Things to Do in New York",
+        "url": "https://www.bing.com/aclick?ld=e8jnfnalE1RSTwsuZp_WczeTVUCUwl7k5Sx1bv7ujw_sRAYJf4hWpqxGhqwOWQGcWonhBTIrRPsWrniN1-zt9Ck6-07ImXTR7mjf5YDy3wKH9N7lwDzjtqXNcUrIcs9YjZt9mTCPkfInEWRIw8ApETTmx_kdyrvYhUxpFSZMa1yx8NnKbSYKcFwR7gthz4J4mzuLFiqw&u=aHR0cHMlM2ElMmYlMmZ3d3cubmV3eW9ya3RpY2tldHMuY29tJTJmJTNmY2klM2QxJTI2Y20lM2Q1NTU3NjQ0MTNfMTMwNzMyMDYyNTU5NDA3NV9jX29fbnljJTI1MjBiZXN0JTI1MjBwbGFjZXMlMjUyMHRvJTI1MjB2aXNpdF9lXyU3YmV4dGVuc2lvbmlkJTdkX2t3ZC04MTcwNzg1NjkyNjM0OCUyNm1zY2xraWQlM2Q3YTVlYzFhYmNiMzUxOGI3ZmQ3Y2FhYWMzNDY0YTU4YyUyNnV0bV9zb3VyY2UlM2RiaW5nJTI2dXRtX21lZGl1bSUzZGNwYyUyNnV0bV9jYW1wYWlnbiUzZE5ldyUyNTIwWW9yayUyNTIwLSUyNTIwVGhpbnglMjUyMFRvJTI1MjBEbyUyNTIwLSUyNTIwT3RoZXIlMjUyMExhbmd1YWdlcyUyNTIwLSUyNTIwQWxsJTI1MjAtJTI1MjB_QWxsJTI1MjAtJTI1MjB_QWxsJTI2dXRtX3Rlcm0lM2RueWMlMjUyMGJlc3QlMjUyMHBsYWNlcyUyNTJvJTI1MjB2aXNpdCUyNnV0bV9jb250ZW50JTNkR2VuZXJpYyUyNTIwLSUyNTIwQnJvYWQlMjUyMC0lMjUyMC1FbmdsaXNoJTI1MjAtJTI1MjBQbGFjZXMlMjUyMHRvJTI1MjBfcmlzaXR&rlid=7a5ec1abcb3518b7fd7caaac3464a58c"
+      }
+    ]
+  },
+  "notes": [
+    "Could not fit the budget after 3 attempt(s). Cheapest estimate: 765.6 USD vs your budget 600 (about 165.6 over). Consider a higher budget or fewer days."
+  ],
+  "metrics": {
+    "completed": true,
+    "days_correct": true,
+    "pace_ok_share": 1.0,
+    "duplicate_activities": 0,
+    "grounded_share": 1.0,
+    "total": 765.6,
+    "within_budget": false,
+    "over_by_pct": 27.6,
+    "over_budget_flagged": true,
+    "budget_behaviour_ok": true,
+    "cost_lines": 8,
+    "sourced_share": 0.125,
+    "downgraded_lines": 0,
+    "reference_error_pct": null
+  }
+}

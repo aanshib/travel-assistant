@@ -1,0 +1,23 @@
+CASE: newyork_3d_2p_usd_impossible   CONFIG: baseline   STATUS: awaiting_approval
+Request: New York, 3 days, 2 traveller(s), budget 600 USD, interests: sightseeing
+
+Day 1: Iconic Midtown and Times Square
+   Morning    Grand Central Terminal  - Explore the historic main concourse, the celestial ceiling, and the Whispering Gallery.
+   Late Morning New York Public Library  - Visit the majestic Stephen A. Schwarzman Building and see the famous Rose Main Reading Room.
+   Afternoon  Times Square  - Stroll through the vibrant heart of the Theater District and take photos of the neon billboards.
+Day 2: Central Park and Museum Mile
+   Morning    Central Park  - Walk through the southern and middle sections, including Bethesda Terrace, The Mall, and Bow Bridge.
+   Afternoon  The Metropolitan Museum of Art  - View world-class art and historical artifacts spanning 5,000 years on Museum Mile.
+   Late Afternoon The High Line  - Walk along this elevated linear park built on a historic freight rail line on the West Side.
+Day 3: Lower Manhattan and Financial District
+   Morning    Wall Street and Federal Hall  - See the iconic Charging Bull statue, the New York Stock Exchange, and historic Federal Hall.
+   Late Morning 9/11 Memorial  - Pay respects at the reflecting twin memorial pools set in the footprints of the Twin Towers.
+   Afternoon  Battery Park  - Relax by the waterfront and enjoy distant views of the Statue of Liberty and New York Harbor.
+
+BUDGET
+   accommodation      200.00 USD [estimate] Budget hotel room per night (2 x 100 USD) 
+   food               240.00 USD [estimate] Meals and snacks per person per day (6 x 40 USD) 
+   transport           60.00 USD [estimate] Subway and local transit per person per day (6 x 10 USD) 
+   activities          60.00 USD [estimate] Museum admission ticket (2 x 30 USD) 
+   buffer              56.00 USD [estimate] 10% contingency buffer 
+   TOTAL 616.00 vs budget 600

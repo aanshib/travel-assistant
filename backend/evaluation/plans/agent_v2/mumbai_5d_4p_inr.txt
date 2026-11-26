@@ -1,0 +1,36 @@
+CASE: mumbai_5d_4p_inr   CONFIG: agent   STATUS: awaiting_approval
+Request: Mumbai, 5 days, 4 traveller(s), budget 50000 INR, interests: food, sightseeing
+
+Day 1: Iconic Heritage of South Mumbai
+   Morning    Gateway of India  - Start your day at Mumbai's most famous waterfront landmark overlooking the Arabian Sea.
+   Lunch      Lunch in Colaba  - Enjoy local food or nearby dining options, remembering to try local street food such as vada pav and pav bhaji at popular stalls.
+   Afternoon  Taj Mahal Palace  - Admire the historic and architectural grandeur of this world-famous luxury hotel.
+   Evening    Colaba Causeway  - Explore the vibrant street market and bargain politely when shopping.
+Day 2: Architecture and Culture
+   Morning    Chhatrapati Shivaji Maharaj Terminus  - Visit the magnificent UNESCO World Heritage railway station known for its Victorian Gothic architecture.
+   Lunch      Lunch in Fort  - Sample local delicacies and popular street food snacks like pav bhaji.
+   Afternoon  Chhatrapati Shivaji Maharaj Vastu Sangrahalaya  - Explore rich historical artifacts and art collections in this prominent museum.
+   Evening    Marine Drive  - Take a relaxed evening walk along the sweeping coastal boulevard known as the Queen's Necklace.
+Day 3: Island and Coastal Landmarks
+   Morning    Elephanta Caves  - Take a boat ride to explore the rock-cut cave temples on Elephanta Island.
+   Lunch      Lunch near waterfront  - Have a meal near the harbor area.
+   Afternoon  Haji Ali Dargah  - Visit the iconic Indo-Islamic shrine located on an islet off the coast of Worli.
+   Evening    Crawford Market  - Experience the bustling marketplace and practice polite bargaining while shopping.
+Day 4: Temples and Suburb Seasides
+   Morning    Siddhivinayak Temple  - Visit the revered Hindu temple dedicated to Lord Ganesha.
+   Lunch      Lunch in Dadar  - Try authentic local street food such as vada pav at a high-turnover popular stall.
+   Afternoon  Bandra-Worli Sea Link  - View the impressive modern cable-stayed bridge connecting Bandra and Worli.
+   Evening    Mount Mary Church  - Visit the famous minor basilica perched on a hill in Bandra overlooking the Arabian Sea.
+Day 5: Northern Wonders and Relaxation
+   Morning    Kanheri Caves  - Explore the network of caves and rock-cut monuments carved into the hills of Sanjay Gandhi National Park.
+   Lunch      Lunch near Borivali  - Enjoy local refreshments and snacks.
+   Afternoon  Global Vipassana Pagoda  - Visit the massive meditation hall and monument promoting peace and harmony near Gorai.
+   Evening    Juhu Beach  - Unwind by the sea and sample classic street food treats like pav bhaji at popular beachside stalls.
+
+BUDGET
+   accommodation    12000.00 INR [estimate] Budget hotel or hostel stay per room per night (8 x 1500 INR) 
+   food             12000.00 INR [estimate] Cheap local meals and snacks per person per day (20 x 600 INR) 
+   transport         5000.00 INR [estimate] Local transport (local trains, buses, ferries) per person per day (20 x 250 INR) 
+   activities         800.00 INR [sourced] Chhatrapati Shivaji Maharaj Vastu Sangrahalaya entry fee (4 x 200 INR) https://mumbaitourism.travel/chhatrapati-shivaji-maharaj-vastu-sangrahalaya-prince-of-wales-museum-mumbai
+   buffer            2980.00 INR [estimate] 10% contingency buffer 
+   TOTAL 32780.00 vs budget 50000

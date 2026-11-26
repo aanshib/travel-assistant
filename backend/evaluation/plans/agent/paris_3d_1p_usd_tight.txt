@@ -1,0 +1,23 @@
+CASE: paris_3d_1p_usd_tight   CONFIG: agent   STATUS: awaiting_approval
+Request: Paris, 3 days, 1 traveller(s), budget 300 USD, interests: museums
+
+Day 1: Museum and Central Paris
+   Morning    Louvre  - Explore the world-famous museum and its historic collections.
+   Lunch      Lunch in 1st arrondissement  - Enjoy lunch near the central district.
+   Afternoon  Notre-Dame de Paris  - Visit the historic cathedral and surrounding area.
+Day 2: Monuments and Iconic Sights
+   Morning    Eiffel Tower  - View the iconic landmark of Paris.
+   Lunch      Lunch near Eiffel Tower  - Eat lunch close to the monument.
+   Afternoon  Arc de Triomphe  - Visit the famous triumphal arch at the top of the Champs-Élysées.
+Day 3: Northern Heights
+   Morning    Basilique du Sacré-Cœur  - Explore the stunning basilica located high in the district.
+   Lunch      Lunch in the area  - Lunch around the northern districts.
+
+BUDGET
+   accommodation       54.95 USD [sourced] Hostel dorm bed per night (2 x 25 EUR) https://www.touristsecrets.com/destinations/europe/france/how-much-does-staying-in-a-hostel-in-paris-cost/
+   food                98.91 USD [estimate] Cheap local food and meals per day (3 x 30 EUR) 
+   transport           32.97 USD [estimate] Local public transport per day (3 x 10 EUR) 
+   activities          24.18 USD [estimate] Louvre Museum entry (1 x 22 EUR) 
+   activities          38.46 USD [estimate] Eiffel Tower entry (1 x 35 EUR) 
+   buffer              24.95 USD [estimate] 10% contingency buffer 
+   TOTAL 274.42 vs budget 300

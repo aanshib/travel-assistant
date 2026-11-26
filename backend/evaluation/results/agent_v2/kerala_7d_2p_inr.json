@@ -1,0 +1,342 @@
+{
+  "case": {
+    "id": "kerala_7d_2p_inr",
+    "destination": "Kerala",
+    "num_days": 7,
+    "travelers": 2,
+    "budget": 100000,
+    "currency": "INR",
+    "interests": [
+      "backwaters",
+      "food"
+    ],
+    "pace": "relaxed",
+    "expected_feasible": true,
+    "reference_total": null,
+    "note": "Long trip, region not a city"
+  },
+  "config": "agent",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "awaiting_approval",
+  "error": null,
+  "latency_sec": 70.5,
+  "itinerary": {
+    "days": [
+      {
+        "day": 1,
+        "title": "Arrival in Thiruvananthapuram and Thiruvallam Backwaters",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Thiruvananthapuram",
+            "description": "Arrive in the capital city of Kerala and begin your relaxed trip.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Appam with Stew",
+            "description": "Enjoy a traditional lunch featuring soft appam with flavorful vegetable or meat stew.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Thiruvallam Backwaters",
+            "description": "Explore the serene Thiruvallam Backwaters, known for their tranquil surroundings.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Kollam and Paravur Backwaters",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Kollam Backwaters",
+            "description": "Discover the scenic Kollam Backwaters, perfect for a peaceful boat experience.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Puttu and Kadala Curry",
+            "description": "Relish a delicious meal of steamed puttu cylinders served with spiced black chickpea curry.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Paravur Backwaters",
+            "description": "Visit the beautiful Paravur Backwaters to take in the coastal greenery and calm waters.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Alappuzha and Surrounding Waters",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Alappuzha",
+            "description": "Arrive in Alappuzha, the hub of Kerala's famous backwater network.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Kerala Fish Curry",
+            "description": "Taste the authentic and spicy Kerala Fish Curry prepared with local coastal spices.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Ashtamudi Lake",
+            "description": "Relax by the shores of Ashtamudi Lake and enjoy the gentle tropical breeze.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Houseboat and Kuttanad Exploration",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Kuttanad Backwaters",
+            "description": "Rent a traditional houseboat to experience the serene backwaters of Alappuzha and Kuttanad.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Karimeen Pollichathu",
+            "description": "Savor Karimeen Pollichathu, pearl spot fish marinated in spices, wrapped in plantain leaves, and pan-roasted.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Pathiramanal Island",
+            "description": "Take a scenic boat cruise around Pathiramanal Island situated in the backwaters.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "title": "Vembanad Lake and Kumarakom Retreat",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Vembanad Lake",
+            "description": "Spend a leisurely morning admiring the vast expanse and birdlife of Vembanad Lake.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Kerala Sadya",
+            "description": "Try a traditional Kerala Sadya banana leaf meal during lunch for an authentic food experience.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Kumarakom Backwater Resort",
+            "description": "Unwind at the Kumarakom Backwater Resort, surrounded by lush vegetation and waving palms.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 6,
+        "title": "Kochi Backwaters and Local Delicacies",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Kochi Backwaters",
+            "description": "Explore the peaceful Kochi Backwaters and enjoy the picturesque coastal scenery.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Malabar Parotta with Beef Curry",
+            "description": "Enjoy flaky layered Malabar Parotta paired with a rich and aromatic beef curry.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Banana Fritters (Pazham Pori)",
+            "description": "Treat yourself to sweet banana fritters (Pazham Pori) as an evening snack.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 7,
+        "title": "Northern Kerala and Thalassery Feast",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Kavvayi Backwaters",
+            "description": "Visit the scenic Kavvayi Backwaters in the northern part of Kerala for a quiet final excursion.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Thalassery Biryani",
+            "description": "Conclude your culinary journey with a flavorful plate of authentic Thalassery Biryani.",
+            "estimated_cost": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "lines": [
+      {
+        "category": "accommodation",
+        "description": "Mid-range hotel accommodation in Kerala (6 x 2500 INR)",
+        "amount": 15000.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "food",
+        "description": "Daily food and meals per person (14 x 800 INR)",
+        "amount": 11200.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "transport",
+        "description": "Local transport per person per day (14 x 600 INR)",
+        "amount": 8400.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Pathiramanal Island boat ride and visit (2 x 80 INR)",
+        "amount": 160.0,
+        "currency": "INR",
+        "kind": "sourced",
+        "source": {
+          "title": "Pathiramanal Island • Entry Fee, Timings, Boat Service ...",
+          "url": "https://tripinic.com/place/pathiramanal-island/"
+        }
+      },
+      {
+        "category": "buffer",
+        "description": "10% contingency buffer",
+        "amount": 3476.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      }
+    ],
+    "user_budget": 100000.0,
+    "currency": "INR",
+    "warnings": []
+  },
+  "brief": {
+    "summary": "Kerala, officially Keralam and known as God's own Country, is a tropical paradise in South India of waving palms, wide sandy beaches, lush green vegetation, and an extensive network of backwaters. Famous for its coconuts, spices, backwaters, and rich cultural heritage, it offers travelers an unforgettable tropical getaway focusing on natural beauty and culinary traditions.",
+    "best_season": "September to March offers pleasant winter weather ideal for exploring backwaters and outdoor sightseeing.",
+    "attractions": [
+      "Thiruvananthapuram",
+      "Alappuzha",
+      "Alleppey Backwaters",
+      "Vembanad Lake",
+      "Ashtamudi Lake",
+      "Kochi Backwaters",
+      "Kumarakom Backwater Resort",
+      "Kuttanad Backwaters",
+      "Kollam Backwaters",
+      "Thiruvallam Backwaters",
+      "Kavvayi Backwaters",
+      "Paravur Backwaters",
+      "Pathiramanal Island",
+      "Appam with Stew",
+      "Kerala Sadya",
+      "Puttu and Kadala Curry",
+      "Karimeen Pollichathu",
+      "Malabar Parotta with Beef Curry",
+      "Kerala Fish Curry",
+      "Banana Fritters (Pazham Pori)",
+      "Thalassery Biryani"
+    ],
+    "local_tips": [
+      "Rent a traditional houseboat to experience the serene backwaters of Alappuzha and Kumarakom.",
+      "Try a traditional Kerala Sadya banana leaf meal during lunch for an authentic food experience."
+    ],
+    "safety_notes": [
+      "No safety information found in sources"
+    ],
+    "weather_note": "Weather ranges from tropical warmth to pleasant winter conditions depending on the season.",
+    "sources": [
+      {
+        "title": "Kerala",
+        "url": "https://en.wikivoyage.org/wiki/Kerala"
+      },
+      {
+        "title": "Open-Meteo Forecast API",
+        "url": "https://open-meteo.com"
+      },
+      {
+        "title": "Best Time to Visit Kerala: Season Guide for Sightseeing",
+        "url": "https://www.paradise-kerala.com/blog/best-time-to-visit-kerala-sightseeing-outdoor-activities/"
+      },
+      {
+        "title": "Best Time to Visit Kerala – Weather, Seasons & Tips",
+        "url": "https://tourgrids.com/guide/kerala/best-time-to-visit"
+      },
+      {
+        "title": "Best Time to Visit Kerala | Season-by-Season Weather & Travel ...",
+        "url": "https://keralatripbooking.com/guide/the-best-time-to-visit-kerala"
+      },
+      {
+        "title": "Best Time to Visit Kerala: A Season-by-Season Guide",
+        "url": "https://www.travme.com/blog/best-time-to-visit-kerala-a-season-by-season-guide"
+      },
+      {
+        "title": "20 Things to Know Before Visiting Kerala | Best Time to Visit ...",
+        "url": "https://www.keralatourism.org/faq/20-things-to-know-before-you-visit-kerala"
+      },
+      {
+        "title": "Top 12 Popular Backwaters in Kerala - Kerala Tourism",
+        "url": "https://keralatourism.travel/backwaters-in-kerala"
+      },
+      {
+        "title": "The Most Beautiful Backwaters in Kerala, India - Backpack ...",
+        "url": "https://www.backpackadventures.org/kerala-backwaters/"
+      },
+      {
+        "title": "Backwaters in Kerala - Best Backwaters Destinations ...",
+        "url": "https://exploringkerala.com/destinations/backwaters/"
+      },
+      {
+        "title": "25 Beautiful Kerala Backwaters in 2026 - Kerala Houseboats",
+        "url": "https://www.holidify.com/pages/kerala-backwaters-18.html"
+      },
+      {
+        "title": "Kerala Backwaters – Top Backwaters Destinations in Kerala",
+        "url": "https://www.ekeralatourism.net/backwaters/"
+      }
+    ]
+  },
+  "notes": [],
+  "metrics": {
+    "completed": true,
+    "days_correct": true,
+    "pace_ok_share": 1.0,
+    "duplicate_activities": 0,
+    "grounded_share": 1.0,
+    "total": 38236.0,
+    "within_budget": true,
+    "over_by_pct": 0.0,
+    "over_budget_flagged": null,
+    "budget_behaviour_ok": true,
+    "cost_lines": 4,
+    "sourced_share": 0.25,
+    "downgraded_lines": 0,
+    "reference_error_pct": null
+  }
+}

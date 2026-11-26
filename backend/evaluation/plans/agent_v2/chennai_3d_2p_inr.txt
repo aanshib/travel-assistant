@@ -1,0 +1,26 @@
+CASE: chennai_3d_2p_inr   CONFIG: agent   STATUS: awaiting_approval
+Request: Chennai, 3 days, 2 traveller(s), budget 40000 INR, interests: food, temples
+
+Day 1: Historic Temples of Chennai
+   Morning    Kapaleeshwarar Temple  - Visit the magnificent Kapaleeshwarar Temple during the cooler part of the day; remember to dress modestly covering shoulders and legs.
+   Lunch      Lunch in Chennai  - Try traditional South Indian dishes like masala dosa and local regional specialties.
+   Afternoon  Parthasarathy Temple  - Explore the historic Parthasarathy Temple following modest dress guidelines.
+   Evening    Ashtalakshmi Temple  - Experience the coastal Ashtalakshmi Temple during the cooler evening hours.
+Day 2: Excursion to Mamallapuram and Sriperumbudur
+   Morning    Mamallapuram  - Head out to Mamallapuram to explore its rich history and architectural wonders.
+   Lunch      Lunch in Mamallapuram  - Enjoy local regional specialties and South Indian cuisine.
+   Afternoon  Sriperumbudur  - Visit Sriperumbudur to learn more about the region's history.
+   Evening    Vedanthangal  - Take an evening trip to Vedanthangal as weather permits.
+Day 3: Heritage and Cultural Explorations
+   Morning    Kanchipuram  - Travel to Kanchipuram to discover its magnificent temples and heritage.
+   Lunch      Lunch in Kanchipuram  - Sample traditional South Indian dishes and regional specialties.
+   Afternoon  Tirupati  - Visit Tirupati during the cooler part of the day.
+   Evening    Pondicherry ashram  - Conclude the trip with a visit to the Pondicherry ashram.
+
+BUDGET
+   accommodation     1978.00 INR [sourced] Budget hotel per room per night (2 x 989 INR) https://www.makemytrip.com/hotels/budget-hotels-in-chennai.html
+   food              3000.00 INR [estimate] Food per person per day (6 x 500 INR) 
+   transport         2400.00 INR [estimate] Local transport per person per day (6 x 400 INR) 
+   activities          80.00 INR [estimate] Mamallapuram entry fee (2 x 40 INR) 
+   buffer             745.80 INR [estimate] 10% contingency buffer 
+   TOTAL 8203.80 vs budget 40000

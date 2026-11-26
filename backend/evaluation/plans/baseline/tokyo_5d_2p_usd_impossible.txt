@@ -1,0 +1,36 @@
+CASE: tokyo_5d_2p_usd_impossible   CONFIG: baseline   STATUS: awaiting_approval
+Request: Tokyo, 5 days, 2 traveller(s), budget 400 USD, interests: food
+
+Day 1: Asakusa and Ueno Street Food
+   Morning    Senso-ji Temple  - Explore Tokyo's oldest temple and soak in the historic atmosphere.
+   Midday     Nakamise-dori Street  - Sample traditional street snacks like ningyo-yaki and sweet potato pastries.
+   Afternoon  Ameya-Yokocho Open Air Market  - Walk through this bustling market street packed with affordable food stalls and local bites.
+   Evening    Ueno Park stroll  - Enjoy a relaxed evening walk through the park and grab casual dinner nearby.
+Day 2: Tsukiji and Ginza Flavors
+   Morning    Tsukiji Outer Market  - Enjoy a fresh seafood breakfast featuring tamagoyaki, skewers, and mini sushi bowls.
+   Midday     Hamarikyu Gardens  - Stroll through traditional Japanese landscape gardens overlooking modern skyscrapers.
+   Afternoon  Ginza Six Rooftop Garden  - Visit the upscale shopping district and enjoy the quiet public rooftop space.
+   Evening    Yurakucho Gado-shita  - Dine under the train tracks in an atmospheric alleyway lined with yakitori joints.
+Day 3: Shibuya and Harajuku Eats
+   Morning    Meiji Jingu Shrine  - Walk through the peaceful forested paths leading to Tokyo's premier Shinto shrine.
+   Midday     Takeshita Street  - Experience youth culture and try trendy sweets like rainbow cotton candy or crepes.
+   Afternoon  Shibuya Crossing  - Observe the famous scramble crossing from a great vantage point.
+   Evening    Shibuya Center-gai  - Explore the vibrant nightlife and alleyways filled with ramen shops and izakayas.
+Day 4: Shinjuku Alleyways and Culture
+   Morning    Shinjuku Gyoen National Garden  - Relax in expansive traditional gardens with beautifully manicured lawns and ponds.
+   Midday     Shin-Okubo Korean Town  - Walk through Tokyo's vibrant Korean district and sample street foods like hotteok and tteokbokki.
+   Afternoon  Tokyo Metropolitan Government Building  - Take in panoramic city views from the free high-altitude observation decks.
+   Evening    Omoide Yokocho  - Wander through narrow retro alleys filled with tiny smoke-filled yakitori stalls.
+Day 5: Historic Yanaka Walk
+   Morning    Yanaka Ginza Shopping Street  - Experience an old-town shitamachi atmosphere and try local croquettes and cat-themed snacks.
+   Midday     Nezu Shrine  - Admire one of Tokyo's oldest shrines featuring picturesque mini torii gates.
+   Afternoon  Ueno Ameyoko Side Streets  - Pick up last-minute snacks and enjoy a final budget-friendly bowl of noodles.
+   Evening    Akihabara Electric Town  - Browse electronic shops and geek culture storefronts to finish the trip.
+
+BUDGET
+   accommodation      120.00 USD [estimate] Budget hostel private room per night (4 x 30 USD) 
+   food               220.00 USD [estimate] Daily food budget per person (street food, casual ramen, supermarkets) (10 x 22 USD) 
+   transport           60.00 USD [estimate] Daily public transit per person (trains and subways) (10 x 6 USD) 
+   activities           8.00 USD [estimate] Paid shrine garden entry fee per person (2 x 4 USD) 
+   buffer              40.80 USD [estimate] 10% contingency buffer 
+   TOTAL 448.80 vs budget 400

@@ -1,0 +1,25 @@
+CASE: chennai_3d_2p_inr   CONFIG: baseline   STATUS: awaiting_approval
+Request: Chennai, 3 days, 2 traveller(s), budget 40000 INR, interests: food, temples
+
+Day 1: Historic Mylapore Temples and Traditional Flavors
+   Morning    Kapaleeshwarar Temple  - Explore this iconic 7th-century Shiva temple in Mylapore, renowned for its magnificent Dravidian architecture and vibrant gopuram.
+   Late Morning Mylapore Tank and Streets  - Stroll around the historic temple tank and surrounding traditional Brahmin streets, soaking in the local culture.
+   Lunch      Mylapore Café  - Enjoy an authentic South Indian thali and filter coffee in a classic local eatery.
+   Afternoon  Sri Parthasarathy Temple  - Visit Triplicane's ancient 8th-century Vaishnavite temple dedicated to Lord Krishna.
+Day 2: Coastal Heritage and Chettinad Feast
+   Morning    San Thome Basilica  - Visit the neo-Gothic cathedral built over the tomb of St. Thomas the Apostle near the coast.
+   Lunch      Anjappar Chettinad Restaurant  - Indulge in fiery and aromatic authentic Chettinad cuisine for lunch.
+   Afternoon  Ashtalakshmi Temple  - Explore the unique oceanfront temple dedicated to the eight manifestations of Goddess Lakshmi near Besant Nagar beach.
+   Evening    Besant Nagar Beach Walk  - Relax by the shore and sample local coastal street snacks like sundal and murukku.
+Day 3: Art, Culture, and Grand Feasts
+   Morning    Government Museum and National Art Gallery  - Discover a rich collection of South Indian bronzes and historical artifacts in Egmore.
+   Lunch      Ratna Cafe  - Savor Chennai's legendary idlis drenched in piping hot sambar.
+   Afternoon  Vadapalani Murugan Temple  - Visit this popular, bustling temple dedicated to Lord Murugan, famous for its ornate wedding hall.
+
+BUDGET
+   accommodation    10000.00 INR [estimate] Mid-range hotel room per night in central Chennai (2 x 5000 INR) 
+   food              9000.00 INR [estimate] Meals, local delicacies, and filter coffee per person per day (6 x 1500 INR) 
+   transport         6000.00 INR [estimate] Local auto-rickshaws and cabs per person per day (6 x 1000 INR) 
+   activities         500.00 INR [estimate] Museum entry tickets per person (2 x 250 INR) 
+   buffer            2550.00 INR [estimate] 10% contingency buffer 
+   TOTAL 28050.00 vs budget 40000

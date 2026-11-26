@@ -1,0 +1,31 @@
+CASE: newyork_3d_2p_usd_impossible   CONFIG: agent   STATUS: awaiting_approval
+Request: New York, 3 days, 2 traveller(s), budget 600 USD, interests: sightseeing
+
+Day 1: Downtown Exploration
+   Morning    Statue of Liberty  - Explore the iconic symbol of freedom.
+   Lunch      Lunch in Downtown  - Enjoy local food options around the area.
+   Afternoon  Wall Street  - Walk through the historic financial district.
+   Evening    Coney Island  - Visit the famous seaside neighborhood.
+Day 2: Midtown Sights
+   Morning    Times Square  - Experience the bustling commercial intersection.
+   Lunch      Lunch in Midtown  - Grab a meal near Midtown.
+   Afternoon  Empire State Building  - View the city from the landmark skyscraper.
+   Evening    SUMMIT One Vanderbilt  - Enjoy immersive views of the city.
+Day 3: Parks and Culture
+   Morning    Central Park  - Stroll through the expansive urban park.
+   Lunch      Lunch near Central Park  - Dine close to the park area.
+   Afternoon  Intrepid Museum  - Explore the maritime and air space museum.
+   Evening    Yankee Stadium  - Visit the legendary sports venue.
+
+BUDGET
+   accommodation      110.00 USD [sourced] Hostel bed per night (2 x 55 USD) https://www.kayak.com/New-York-Hotels_Hostel.Thostel.15830.hotel.ksp
+   food               180.00 USD [estimate] Budget meals per person per day (6 x 30 USD) 
+   transport           60.00 USD [estimate] Local transport per person per day (6 x 10 USD) 
+   activities          50.00 USD [estimate] Statue of Liberty ferry and entry (2 x 25 USD) 
+   activities          88.00 USD [estimate] Empire State Building admission (2 x 44 USD) 
+   activities          86.00 USD [estimate] SUMMIT One Vanderbilt admission (2 x 43 USD) 
+   activities          72.00 USD [estimate] Intrepid Museum admission (2 x 36 USD) 
+   activities          50.00 USD [estimate] Yankee Stadium tour/ticket (2 x 25 USD) 
+   buffer              69.60 USD [estimate] 10% contingency buffer 
+   TOTAL 765.60 vs budget 600
+NOTE: Could not fit the budget after 3 attempt(s). Cheapest estimate: 765.6 USD vs your budget 600 (about 165.6 over). Consider a higher budget or fewer days.

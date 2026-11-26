@@ -1,0 +1,266 @@
+{
+  "case": {
+    "id": "mumbai_5d_4p_inr",
+    "destination": "Mumbai",
+    "num_days": 5,
+    "travelers": 4,
+    "budget": 50000,
+    "currency": "INR",
+    "interests": [
+      "food",
+      "sightseeing"
+    ],
+    "pace": "moderate",
+    "expected_feasible": null,
+    "reference_total": null,
+    "note": "Group of 4, borderline budget"
+  },
+  "config": "agent",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "awaiting_approval",
+  "error": null,
+  "latency_sec": 147.6,
+  "itinerary": {
+    "days": [
+      {
+        "day": 1,
+        "title": "Colaba Heritage and Landmark Exploration",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Gateway of India",
+            "description": "Start the day exploring the iconic waterfront landmark of Mumbai.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch near Colaba",
+            "description": "Enjoy local street food specialties like Vada Pav and Pav Bhaji at popular street stalls or eateries.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Taj Mahal Palace Hotel",
+            "description": "Admire the historic and world-famous luxury hotel located right across from the waterfront.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Marine Drive",
+            "description": "Take a moderate trip along the sweeping coastal boulevard.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Museums and Architectural Wonders",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Chhatrapati Shivaji Maharaj Vastu Sangrahalaya",
+            "description": "Explore the prominent museum showcasing rich cultural heritage and artifacts.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in the museum area",
+            "description": "Try local street food specialties like Vada Pav and Pav Bhaji at nearby eateries.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Chhatrapati Shivaji Maharaj Terminus",
+            "description": "View the stunning historic railway station known for its remarkable colonial architecture.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Island Excursion",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Elephanta Caves",
+            "description": "Take a boat excursion to explore the rock-cut cave temples located on an island off the coast.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch near the harbor",
+            "description": "Dine near the ferry point area.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Gardens and Wildlife Sightseeing",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Jijamata Udyaan",
+            "description": "Visit the historic botanical garden and zoo for a leisurely morning walk.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch near Byculla",
+            "description": "Enjoy local street food specialties like Vada Pav and Pav Bhaji at popular street stalls or eateries.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "title": "Evening Monument Illumination",
+        "activities": [
+          {
+            "time": "Evening",
+            "name": "Gateway of India",
+            "description": "Visit the monument in the evening when it is lit up.",
+            "estimated_cost": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "lines": [
+      {
+        "category": "accommodation",
+        "description": "Budget hotel room per night (8 x 2000 INR)",
+        "amount": 16000.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "food",
+        "description": "Daily food per person (20 x 800 INR)",
+        "amount": 16000.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "transport",
+        "description": "Local transport per person per day (20 x 400 INR)",
+        "amount": 8000.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Taj Mahal Palace Hotel tour/entry (4 x 500 INR)",
+        "amount": 2000.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Chhatrapati Shivaji Maharaj Vastu Sangrahalaya entry fee (4 x 100 INR)",
+        "amount": 400.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Elephanta Caves entry fee (4 x 40 INR)",
+        "amount": 160.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Jijamata Udyaan entry fee (4 x 100 INR)",
+        "amount": 400.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "buffer",
+        "description": "10% contingency buffer",
+        "amount": 4296.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      }
+    ],
+    "user_budget": 50000.0,
+    "currency": "INR",
+    "warnings": []
+  },
+  "brief": {
+    "summary": "Mumbai is the largest city in western India, the capital of Maharashtra, and the commercial and entertainment heart of the country, famous for Bollywood and iconic colonial architecture.",
+    "best_season": "November to February (winter months offering pleasant weather)",
+    "attractions": [
+      "Gateway of India",
+      "Elephanta Caves",
+      "Taj Mahal Palace Hotel",
+      "Chhatrapati Shivaji Maharaj Vastu Sangrahalaya",
+      "Marine Drive",
+      "Jijamata Udyaan",
+      "Chhatrapati Shivaji Maharaj Terminus"
+    ],
+    "local_tips": [
+      "Use public transit like local trains or app-based taxis to navigate the city.",
+      "Try local street food specialties like Vada Pav and Pav Bhaji at popular street stalls or eateries.",
+      "Visit the Gateway of India in the evening when the monument is lit up."
+    ],
+    "safety_notes": [
+      "No safety information found in sources"
+    ],
+    "weather_note": "Temperatures during late November range from around 21°C to 35°C with no expected rain.",
+    "sources": [
+      {
+        "title": "Mumbai",
+        "url": "https://en.wikivoyage.org/wiki/Mumbai"
+      },
+      {
+        "title": "Open-Meteo Forecast API",
+        "url": "https://open-meteo.com"
+      },
+      {
+        "title": "Mumbai Travel Guide 2026 - Best Time, Safety & Tips",
+        "url": "https://tripdrafts.com/guides/mumbai"
+      },
+      {
+        "title": "An all-season guide to the best time to visit Mumbai",
+        "url": "https://www.getyourguide.com/explorer/mumbai-ttd201/best-time-to-visit-mumbai/"
+      },
+      {
+        "title": "List of tourist attractions in Mumbai - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_tourist_attractions_in_Mumbai"
+      },
+      {
+        "title": "THE 10 BEST Mumbai Sights & Landmarks - Tripadvisor",
+        "url": "https://www.tripadvisor.in/Attractions-g304554-Activities-c47-Mumbai_Maharashtra.html"
+      }
+    ]
+  },
+  "notes": [],
+  "metrics": {
+    "completed": true,
+    "days_correct": true,
+    "pace_ok_share": 0.4,
+    "duplicate_activities": 1,
+    "grounded_share": 1.0,
+    "total": 47256.0,
+    "within_budget": true,
+    "over_by_pct": 0.0,
+    "over_budget_flagged": null,
+    "budget_behaviour_ok": true,
+    "cost_lines": 7,
+    "sourced_share": 0.0,
+    "downgraded_lines": 0,
+    "reference_error_pct": null
+  }
+}

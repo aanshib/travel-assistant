@@ -1,0 +1,32 @@
+CASE: goa_5d_2p_inr   CONFIG: baseline   STATUS: awaiting_approval
+Request: Goa, 5 days, 2 traveller(s), budget 30000 INR, interests: beaches, food
+
+Day 1: North Goa Sunset and Coastal Flavors
+   Morning    Calangute Beach  - Start your Goan trip with a relaxed morning stroll along the golden sands of popular Calangute Beach.
+   Afternoon  Baga Beach  - Walk over to neighboring Baga Beach and enjoy a vibrant seaside lunch featuring fresh Goan fish curry.
+   Evening    Chapora Fort  - Head up to Chapora Fort to catch a panoramic sunset view overlooking the Vagator coastline.
+   Night      Vagator Cliffside Dining  - Unwind with dinner at a cliffside shack overlooking the moonlit waves near Vagator.
+Day 2: Historic Panaji and Mandovi River Vibes
+   Morning    Fontainhas Latin Quarter  - Explore the narrow, colorful streets and Portuguese-style heritage homes of Panaji's old Latin Quarter.
+   Afternoon  Panaji Waterfront  - Savor authentic Goan-Portuguese delicacies like bebinca and pork vindaloo at a local heritage café.
+   Evening    Miramar Beach  - Relax on the peaceful sands of Miramar Beach as the sun dips below the Arabian Sea.
+Day 3: North-West Coastal Exploration
+   Morning    Anjuna Beach  - Visit the iconic rocky shores of Anjuna Beach, famous for its bohemian heritage and scenic coast.
+   Afternoon  Arambol Beach  - Travel further north to Arambol Beach for a relaxed beachside lunch and a bohemian atmosphere.
+   Evening    Arambol Sweet Water Lake  - Take a short walk through the coastal jungle to reach the tranquil Sweet Water Lake and sunset point.
+Day 4: South Goa Serenity and Heritage
+   Morning    Colva Beach  - Head south to experience the peaceful, wide stretches of white sand at Colva Beach.
+   Afternoon  Benaulim Beach  - Stroll down to Benaulim Beach and enjoy a seafood lunch featuring authentic coastal spices.
+   Evening    Cavelossim Beach  - Watch the sunset where the Sal River meets the Arabian Sea at scenic Cavelossim Beach.
+Day 5: Hidden Coves and Farewell Feast
+   Morning    Palolem Beach  - Discover the picturesque crescent-shaped bay of Palolem Beach in the deep south.
+   Afternoon  Patnem Beach  - Enjoy a quiet, laid-back lunch right on the sand at the adjacent Patnem Beach.
+   Evening    Agonda Beach  - Conclude your trip with a peaceful evening walk along the pristine, untouched shores of Agonda Beach.
+
+BUDGET
+   accommodation    10000.00 INR [estimate] Standard budget hotel room per night (4 x 2500 INR) 
+   food              8000.00 INR [estimate] Daily food and local cuisine per person (10 x 800 INR) 
+   transport         4000.00 INR [estimate] Scooter rental and local travel per person (10 x 400 INR) 
+   activities         200.00 INR [estimate] Optional heritage site entry fees (2 x 100 INR) 
+   buffer            2220.00 INR [estimate] 10% contingency buffer 
+   TOTAL 24420.00 vs budget 30000

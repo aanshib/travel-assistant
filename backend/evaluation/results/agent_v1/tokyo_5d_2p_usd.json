@@ -1,0 +1,287 @@
+{
+  "case": {
+    "id": "tokyo_5d_2p_usd",
+    "destination": "Tokyo",
+    "num_days": 5,
+    "travelers": 2,
+    "budget": 2500,
+    "currency": "USD",
+    "interests": [
+      "food",
+      "culture"
+    ],
+    "pace": "moderate",
+    "expected_feasible": true,
+    "reference_total": null,
+    "note": "International, comfortable"
+  },
+  "config": "agent",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "awaiting_approval",
+  "error": null,
+  "latency_sec": 129.1,
+  "itinerary": {
+    "days": [
+      {
+        "day": 1,
+        "title": "Historic Culture and Markets",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Senso-ji Temple",
+            "description": "Explore Tokyo's oldest and most famous Buddhist temple, immersing in traditional culture.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Tsukiji Outer Market",
+            "description": "Enjoy a vibrant food experience at Tsukiji Outer Market, sampling local culinary delights.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Edo-Tokyo Museum",
+            "description": "Learn about the fascinating history and cultural heritage of Tokyo from the Edo period onward.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Modern Culture and Shopping",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Meiji Shrine",
+            "description": "Visit the serene Shinto shrine dedicated to the deified spirits of Emperor Meiji and his wife.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in Shibuya",
+            "description": "Experience local dining options in the bustling neighborhood of Shibuya.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Shibuya",
+            "description": "Immerse in Tokyo's dynamic consumer culture, ultramodern skyscrapers, and bustling crowds.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Imperial Heritage and Art",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Imperial Palace",
+            "description": "Walk around the historic primary residence of the Emperor of Japan, surrounded by beautiful grounds.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch near Imperial Palace",
+            "description": "Dine at a nearby traditional eatery or restaurant.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Tokyo National Museum",
+            "description": "Explore Japan's oldest and largest museum, featuring extensive collections of art and cultural artifacts.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Food Exploration and Local Markets",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Tsukiji Outer Market",
+            "description": "Revisit and discover more food stalls and fresh culinary offerings.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in Tsukiji",
+            "description": "Savor authentic dishes following local dining etiquette.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Senso-ji Temple",
+            "description": "Spend a peaceful afternoon taking in the architectural details and surrounding culture.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "title": "Museums and Modern Life",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Tokyo National Museum",
+            "description": "Dive deeper into historical exhibitions and cultural treasures.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch near Ueno",
+            "description": "Enjoy traditional fare at a local eatery, remembering to carry cash for smaller shops.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Edo-Tokyo Museum",
+            "description": "Conclude the trip with a comprehensive look into Tokyo's past and development.",
+            "estimated_cost": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "lines": [
+      {
+        "category": "accommodation",
+        "description": "Mid-range hotel room per night (4 x 15000 JPY)",
+        "amount": 378.2,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "food",
+        "description": "Daily food cost per person (10 x 6000 JPY)",
+        "amount": 378.2,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "transport",
+        "description": "Local transport per person per day (10 x 1500 JPY)",
+        "amount": 94.55,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Tokyo National Museum ticket (2 x 1000 JPY)",
+        "amount": 12.61,
+        "currency": "USD",
+        "kind": "sourced",
+        "source": {
+          "title": "Tokyo National Museum Tickets, Prices & Visitor Guide ...",
+          "url": "https://tokyomuseums.org/tokyo-national-museum-tickets/"
+        }
+      },
+      {
+        "category": "buffer",
+        "description": "10% contingency buffer",
+        "amount": 86.36,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      }
+    ],
+    "user_budget": 2500.0,
+    "currency": "USD",
+    "warnings": []
+  },
+  "brief": {
+    "summary": "Tokyo is the enormous and wealthy capital of Japan, overflowing with culture, commerce, and people. It features a dynamic mix of ultramodern skyscrapers, consumer culture, historic temples, and traditional arts, making it an ideal destination for food and culture enthusiasts.",
+    "best_season": "Late March through May (spring cherry blossoms) or October through November (autumn foliage and comfortable weather)",
+    "attractions": [
+      "Imperial Palace",
+      "Meiji Shrine",
+      "Shibuya",
+      "Tokyo National Museum",
+      "Edo-Tokyo Museum",
+      "Tsukiji Outer Market",
+      "Senso-ji Temple"
+    ],
+    "local_tips": [
+      "Carry some cash as many smaller ramen shops and traditional eateries still do not accept credit cards.",
+      "Be sure to follow local etiquette when dining, such as not leaving chopsticks stuck vertically in a bowl of rice.",
+      "Purchase a Suica or Pasmo IC card for easy navigation on Tokyo's extensive train and subway networks."
+    ],
+    "safety_notes": [
+      "No safety information found in sources"
+    ],
+    "weather_note": "Late November daily maximum temperatures generally range from 12°C to 18°C with intermittent rain possibilities.",
+    "sources": [
+      {
+        "title": "Tokyo",
+        "url": "https://en.wikivoyage.org/wiki/Tokyo"
+      },
+      {
+        "title": "Open-Meteo Forecast API",
+        "url": "https://open-meteo.com"
+      },
+      {
+        "title": "Best Time to Visit Tokyo: Month-by-Month Guide (2026)",
+        "url": "https://www.tokyotourism.org/best-time-to-visit-tokyo/"
+      },
+      {
+        "title": "These Are the Best and Worst Times to Visit Tokyo",
+        "url": "https://preparetravelplans.com/best-times-to-visit-tokyo-and-months-to-avoid/"
+      },
+      {
+        "title": "Essential Tokyo Packing List for Every Season (2026)",
+        "url": "https://www.tokyotourism.org/tokyo-packing-list/"
+      },
+      {
+        "title": "Best Time to Visit Tokyo (2026): The 2 Best Windows, Months ...",
+        "url": "https://hontojapan.com/best-time-to-visit-tokyo/"
+      },
+      {
+        "title": "Tokyo Travel Guide 2026 (Japan) - Best Time, Safety & Tips",
+        "url": "https://tripdrafts.com/guides/tokyo"
+      },
+      {
+        "title": "The 38 Best Restaurants in Tokyo, According to a Local Expert",
+        "url": "https://www.eater.com/maps/best-restaurants-tokyo-japan"
+      },
+      {
+        "title": "THE 10 BEST Restaurants in Tokyo (Updated November 2026)",
+        "url": "https://www.tripadvisor.com/Restaurants-g298184-Tokyo_Tokyo_Prefecture_Kanto.html"
+      },
+      {
+        "title": "42 Best Restaurants in Tokyo (2026) | Condé Nast TravelerTokyo Food Guide 2026: What to Eat & Where to Find ItEating in Tokyo: Best Food Areas, Restaurants & Must-Try Dishes25 Tokyo Restaurants You’ll Want to Fly For | Will Fly for Food15 Best Restaurants In Tokyo 2026: The Ultimate Foodie Guide",
+        "url": "https://www.cntraveler.com/gallery/best-restaurants-in-tokyo"
+      },
+      {
+        "title": "Tokyo Food Guide 2026: What to Eat & Where to Find It",
+        "url": "https://www.tokyotourism.org/tokyo-food-guide/"
+      },
+      {
+        "title": "The 20 best museums to visit in Tokyo - Time Out",
+        "url": "https://www.timeout.com/tokyo/museums/the-20-best-museums-in-tokyo"
+      }
+    ]
+  },
+  "notes": [],
+  "metrics": {
+    "completed": true,
+    "days_correct": true,
+    "pace_ok_share": 1.0,
+    "duplicate_activities": 4,
+    "grounded_share": 1.0,
+    "total": 949.92,
+    "within_budget": true,
+    "over_by_pct": 0.0,
+    "over_budget_flagged": null,
+    "budget_behaviour_ok": true,
+    "cost_lines": 4,
+    "sourced_share": 0.25,
+    "downgraded_lines": 0,
+    "reference_error_pct": null
+  }
+}

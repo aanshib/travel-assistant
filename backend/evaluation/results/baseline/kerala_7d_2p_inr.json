@@ -1,0 +1,263 @@
+{
+  "case": {
+    "id": "kerala_7d_2p_inr",
+    "destination": "Kerala",
+    "num_days": 7,
+    "travelers": 2,
+    "budget": 100000,
+    "currency": "INR",
+    "interests": [
+      "backwaters",
+      "food"
+    ],
+    "pace": "relaxed",
+    "expected_feasible": true,
+    "reference_total": null,
+    "note": "Long trip, region not a city"
+  },
+  "config": "baseline",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "awaiting_approval",
+  "error": null,
+  "latency_sec": 17.0,
+  "itinerary": {
+    "days": [
+      {
+        "day": 1,
+        "title": "Arrival in Kochi & Fort Kochi Heritage",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Fort Kochi Chinese Fishing Nets",
+            "description": "Witness the iconic cantilevered fishing nets operating along the shoreline and watch local fishermen at work.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Mattancherry Palace (Dutch Palace)",
+            "description": "Explore the historic palace known for its exquisite Hindu murals and portraits of Cochin Rajas.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Jew Town Spice Market Walk",
+            "description": "Stroll through the fragrant streets of Jew Town, browsing antique shops and sampling local street snacks.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Kochi Culinary Journey & Coastal Flavors",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Kerala Cooking Masterclass",
+            "description": "Join a hands-on culinary workshop in Fort Kochi to learn the secrets of authentic Kerala spice blending and seafood curry.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Paradesi Synagogue Exterior & Heritage Walk",
+            "description": "Admire the architecture of the oldest active synagogue in the Commonwealth and explore surrounding cafes.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Marine Drive Sunset Promenade",
+            "description": "Enjoy a relaxing evening stroll along the waterfront promenade, sampling fresh banana chips and local tea.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Journey to Alleppey Backwaters",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Scenic Drive to Alleppey",
+            "description": "Travel from Kochi to Alleppey, passing through lush green paddy fields and rustic coastal villages.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Traditional Toddy Shop Lunch",
+            "description": "Experience authentic backwater cuisine at a local rustic toddy shop, savoring spicy fish curry and tapioca.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Vembanad Lake Sunset Viewpoint",
+            "description": "Relax by the edge of the sprawling backwaters as the sun sets over the network of canals.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Alleppey Houseboat Cruise",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Private Houseboat Embarkation",
+            "description": "Board a traditional thatched-roof houseboat and begin a leisurely cruise through narrow palm-fringed canals.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Backwater Village Canal Exploration",
+            "description": "Watch daily rural life unfold along the banks from the deck of your boat while enjoying freshly cooked Kerala meals.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Starlit Backwater Anchorage",
+            "description": "Anchor in a quiet lagoon and enjoy a peaceful dinner under the stars surrounded by nature.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "title": "Transition to Kumarakom Backwaters",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Transfer to Kumarakom",
+            "description": "Disembark from the houseboat and take a short scenic transfer across the lake to a tranquil resort in Kumarakom.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Kumarakom Bird Sanctuary Stroll",
+            "description": "Take a relaxed walk through the lush sanctuary, spotting migratory birds and exotic local flora.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Riverside Traditional Sadya Dinner",
+            "description": "Indulge in a vegetarian Sadya feast served on a banana leaf, featuring dozens of distinct local delicacies.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 6,
+        "title": "Kumarakom Village & Wellness",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Local Village Canoe Tour",
+            "description": "Glide through narrow village canals in a small wooden country canoe to observe coir-making and local farming.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Ayurvedic Herbal Spa Experience",
+            "description": "Unwind with a traditional Ayurvedic oil massage tailored to soothe and rejuvenate the body.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Sunset Lake Cruise",
+            "description": "Take a quiet motorboat ride on Vembanad Lake to witness fishermen casting traditional Chinese nets at dusk.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 7,
+        "title": "Return to Kochi & Departure",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Scenic Drive Back to Kochi",
+            "description": "Enjoy a relaxed morning at the resort followed by a comfortable drive back to Kochi.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Spice & Souvenir Shopping",
+            "description": "Pick up authentic Kerala spices, cardamom tea, and handmade crafts in Ernakulam market.",
+            "estimated_cost": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "lines": [
+      {
+        "category": "accommodation",
+        "description": "Comfortable boutique hotel and houseboat stay per night (6 x 7500 INR)",
+        "amount": 45000.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "food",
+        "description": "Daily authentic Kerala meals, seafood specialties, and snacks per person (14 x 1500 INR)",
+        "amount": 21000.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "transport",
+        "description": "Private cab transfers between cities and local sightseeing per person (14 x 1200 INR)",
+        "amount": 16800.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Cooking class experience per person (2 x 2500 INR)",
+        "amount": 5000.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Village canoe tour and bird sanctuary entry per person (2 x 1000 INR)",
+        "amount": 2000.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "buffer",
+        "description": "10% contingency buffer",
+        "amount": 8980.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      }
+    ],
+    "user_budget": 100000.0,
+    "currency": "INR",
+    "warnings": []
+  },
+  "brief": null,
+  "notes": [],
+  "metrics": {
+    "completed": true,
+    "days_correct": true,
+    "pace_ok_share": 1.0,
+    "duplicate_activities": 0,
+    "grounded_share": null,
+    "total": 98780.0,
+    "within_budget": true,
+    "over_by_pct": 0.0,
+    "over_budget_flagged": null,
+    "budget_behaviour_ok": true,
+    "cost_lines": 5,
+    "sourced_share": 0.0,
+    "downgraded_lines": 0,
+    "reference_error_pct": null
+  }
+}

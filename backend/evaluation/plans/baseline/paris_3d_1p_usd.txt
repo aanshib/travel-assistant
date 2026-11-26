@@ -1,0 +1,28 @@
+CASE: paris_3d_1p_usd   CONFIG: baseline   STATUS: awaiting_approval
+Request: Paris, 3 days, 1 traveller(s), budget 1000 USD, interests: food, museums
+
+Day 1: Classic Louvre and Palais Royal
+   Morning    Musée du Louvre  - Explore world-famous masterpieces like the Mona Lisa and Venus de Milo in the former royal palace.
+   Midday     Café Marly  - Enjoy upscale French lunch with a direct view of the Louvre pyramid.
+   Afternoon  Palais Royal Gardens  - Stroll through the tranquil inner courtyards and historic arcades nearby.
+   Evening    Bistrot Vivienne  - Dine on traditional French bistro fare in the historic Passage des Panoramas district.
+Day 2: Orsay Masterpieces and Saint-Germain-des-Prés
+   Morning    Musée d'Orsay  - Admire the world's largest collection of Impressionist and Post-Impressionist masterpieces housed in a stunning Beaux-Arts railway station.
+   Midday     Les Deux Magots  - Have lunch at the legendary literary café in the heart of Saint-Germain-des-Prés.
+   Afternoon  Luxembourg Gardens  - Relax and walk through Paris's most beloved manicured formal gardens.
+   Evening    Le Comptoir du Relais  - Savor classic bistro dishes crafted by renowned chef Yves Camdeborde.
+Day 3: Modern Art and Marais Gastronomy
+   Morning    Centre Pompidou  - Discover cutting-edge modern and contemporary art inside the iconic high-tech architecture building.
+   Midday     L'As du Fallafel  - Grab a famous falafel pita in the historic Jewish quarter of Le Marais.
+   Afternoon  Place des Vosges  - Stroll through the oldest planned square in Paris and the surrounding chic Marais boutiques.
+   Evening    Breizh Café  - Indulge in gourmet buckwheat galettes and artisanal cider for dinner.
+
+BUDGET
+   accommodation      329.70 USD [estimate] Hotel room per night (2 x 150 EUR) 
+   food               296.73 USD [estimate] Food and dining per person per day (3 x 90 EUR) 
+   transport           49.45 USD [estimate] Public transit per person per day (3 x 15 EUR) 
+   activities          24.18 USD [estimate] Musée du Louvre admission ticket (1 x 22 EUR) 
+   activities          17.58 USD [estimate] Musée d'Orsay admission ticket (1 x 16 EUR) 
+   activities          16.48 USD [estimate] Centre Pompidou admission ticket (1 x 15 EUR) 
+   buffer              73.41 USD [estimate] 10% contingency buffer 
+   TOTAL 807.53 vs budget 1000

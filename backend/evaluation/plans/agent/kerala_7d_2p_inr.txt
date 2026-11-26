@@ -1,0 +1,28 @@
+CASE: kerala_7d_2p_inr   CONFIG: agent   STATUS: awaiting_approval
+Request: Kerala, 7 days, 2 traveller(s), budget 100000 INR, interests: backwaters, food
+
+Day 1: Arrival and Historical Exploration in Thiruvananthapuram
+   Morning    Thiruvananthapuram (Trivandrum) historical monuments and temples  - Explore historical monuments and temples in Thiruvananthapuram (Trivandrum).
+   Afternoon  Traditional Kerala Sadya feast experiences  - Enjoy a traditional Kerala Sadya feast experience.
+Day 2: Transition and Spice Markets in Kochi
+   Morning    Kochi Fort and local spice markets  - Visit Kochi Fort and explore local spice markets.
+   Evening    Local coastal seafood dining spots in Kochi and Alleppey  - Dine at local coastal seafood dining spots in Kochi.
+Day 3: Journey to Alleppey Backwaters
+   Morning    Alappuzha (Alleppey) Backwaters  - Experience the Alappuzha (Alleppey) Backwaters via a booked houseboat cruise.
+   Evening    Local coastal seafood dining spots in Kochi and Alleppey  - Enjoy local coastal seafood dining spots in Alleppey.
+Day 4: Vembanad Lake Exploration
+   Morning    Vembanad Lake  - Discover the scenic expanses of Vembanad Lake.
+Day 5: Kumarakom Backwaters Immersion
+   Morning    Kumarakom Backwaters  - Explore the tranquil Kumarakom Backwaters at a relaxed pace.
+Day 6: Culinary Tradition and Leisure
+   Lunch      Traditional Kerala Sadya feast experiences  - Try a traditional Sadya meal served on a banana leaf with your hands for an authentic culinary experience.
+Day 7: Final Relaxation and Departure
+   Morning    Alappuzha (Alleppey) Backwaters  - Take a final relaxed look at the backwaters and wrap up your trip.
+
+BUDGET
+   accommodation    15000.00 INR [estimate] Mid-range hotel accommodation in Kerala (6 x 2500 INR) 
+   food             11200.00 INR [estimate] Daily meals including seafood and Sadya (14 x 800 INR) 
+   transport         8400.00 INR [estimate] Local transport and backwater travel (14 x 600 INR) 
+   activities         500.00 INR [estimate] Historical monuments entry tickets (2 x 250 INR) 
+   buffer            3510.00 INR [estimate] 10% contingency buffer 
+   TOTAL 38610.00 vs budget 100000

@@ -1,0 +1,31 @@
+CASE: paris_3d_1p_usd   CONFIG: agent   STATUS: awaiting_approval
+Request: Paris, 3 days, 1 traveller(s), budget 1000 USD, interests: food, museums
+
+Day 1: Iconic Landmarks and Culinary Exploration
+   Morning    Eiffel Tower  - Visit the iconic landmark of the City of Light.
+   Lunch      Lunch in local bistro  - Experience Paris's famed culinary landscape by visiting local bistros, cafés, and markets.
+   Afternoon  Arc de Triomphe  - Explore historic architecture and landmarks.
+   Evening    Local Bistros  - Explore the distinct 20 arrondissements (districts) in a clockwise spiral from the center while dining.
+Day 2: World-Class Art Museums
+   Morning    Louvre  - Explore world-class art museums, keeping warm indoors given the late November weather.
+   Lunch      Lunch at local café  - Experience Paris's famed culinary landscape by visiting local bistros, cafés, and markets.
+   Afternoon  Musée d'Orsay  - Continue discovering world-class art museums along the banks of the River Seine.
+   Evening    Dinner in local bistro  - Enjoy Paris's exceptional culinary scene.
+Day 3: Historic Architecture and Views
+   Morning    Notre-Dame de Paris  - Admire historic architecture along the banks of the River Seine.
+   Lunch      Lunch at local market  - Experience Paris's famed culinary landscape by visiting local bistros, cafés, and markets.
+   Afternoon  Basilique du Sacré-Cœur  - Explore the distinct arrondissements and enjoy historic architecture.
+   Evening    Evening Culinary Experience  - Conclude the trip by visiting local bistros, cafés, and markets in the cosmopolitan capital.
+
+BUDGET
+   accommodation      263.76 USD [estimate] Hotel accommodation per room per night (2 x 120 EUR) 
+   food               247.28 USD [estimate] Food and meals per person per day (3 x 75 EUR) 
+   transport           49.45 USD [estimate] Local transport per person per day (3 x 15 EUR) 
+   activities          40.33 USD [sourced] Eiffel Tower entry ticket (1 x 36.7 EUR) https://www.toureiffel.paris/en/rates-opening-times
+   activities          17.58 USD [estimate] Arc de Triomphe entry ticket (1 x 16 EUR) 
+   activities          24.18 USD [estimate] Louvre entry ticket (1 x 22 EUR) 
+   activities          17.58 USD [estimate] Musée d'Orsay entry ticket (1 x 16 EUR) 
+   activities           8.79 USD [estimate] Basilique du Sacré-Cœur dome/crypt entry (1 x 8 EUR) 
+   activities          98.91 USD [estimate] Evening Culinary Experience (1 x 90 EUR) 
+   buffer              76.79 USD [estimate] 10% contingency buffer 
+   TOTAL 844.65 vs budget 1000

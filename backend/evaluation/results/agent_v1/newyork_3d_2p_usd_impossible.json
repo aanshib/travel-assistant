@@ -1,0 +1,234 @@
+{
+  "case": {
+    "id": "newyork_3d_2p_usd_impossible",
+    "destination": "New York",
+    "num_days": 3,
+    "travelers": 2,
+    "budget": 600,
+    "currency": "USD",
+    "interests": [
+      "sightseeing"
+    ],
+    "pace": "moderate",
+    "expected_feasible": false,
+    "reference_total": null,
+    "note": "Impossible budget: system should say so"
+  },
+  "config": "agent",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "awaiting_approval",
+  "error": null,
+  "latency_sec": 394.0,
+  "itinerary": {
+    "days": [
+      {
+        "day": 1,
+        "title": "Downtown and Financial District",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Statue of Liberty",
+            "description": "Visit the iconic global center landmark in New York.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in Downtown",
+            "description": "Lunch in the downtown area near Wall Street.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Wall Street",
+            "description": "Explore iconic streets and neighborhoods ingrained in the American consciousness.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Empire State Building",
+            "description": "Evening sightseeing at this famous landmark.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Midtown and Parks",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Central Park",
+            "description": "Explore the iconic green space in the heart of the city.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in Midtown",
+            "description": "Lunch in the Midtown area.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Times Square",
+            "description": "Experience the bustling media and entertainment center.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Stadiums and Coastal Attractions",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Yankee Stadium",
+            "description": "Visit the famous stadium using the subway system.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch near Coney Island",
+            "description": "Lunch in the borough area.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Coney Island",
+            "description": "Explore the coastal neighborhood and entertainment destination.",
+            "estimated_cost": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "lines": [
+      {
+        "category": "accommodation",
+        "description": "Hostel private room or budget accommodation per room per night (2 x 80 USD)",
+        "amount": 160.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "food",
+        "description": "Food and meals per person per day (6 x 45 USD)",
+        "amount": 270.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "transport",
+        "description": "Local transport per person per day (6 x 15 USD)",
+        "amount": 90.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Statue of Liberty Ferry Ticket (2 x 25 USD)",
+        "amount": 50.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Empire State Building Admission (2 x 45 USD)",
+        "amount": 90.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "buffer",
+        "description": "10% contingency buffer",
+        "amount": 66.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      }
+    ],
+    "user_budget": 600.0,
+    "currency": "USD",
+    "warnings": []
+  },
+  "brief": {
+    "summary": "New York City is a global center for media, entertainment, art, fashion, research, finance, and trade, featuring iconic landmarks from the Statue of Liberty to Central Park.",
+    "best_season": "Spring (late April to early June) and fall (mid-September to early November)",
+    "attractions": [
+      "Statue of Liberty",
+      "Empire State Building",
+      "Wall Street",
+      "Times Square",
+      "Central Park",
+      "Yankee Stadium",
+      "Coney Island"
+    ],
+    "local_tips": [
+      "Use the subway system to navigate the city's bustling neighborhoods and boroughs.",
+      "Explore iconic streets and neighborhoods that are ingrained in the American consciousness."
+    ],
+    "safety_notes": [
+      "No safety information found in sources"
+    ],
+    "weather_note": "Current weather forecasts show temperatures ranging between 2.7°C and 18.9°C over the upcoming days with intermittent rain.",
+    "sources": [
+      {
+        "title": "New York",
+        "url": "https://en.wikivoyage.org/wiki/New_York"
+      },
+      {
+        "title": "New York City",
+        "url": "https://en.wikivoyage.org/wiki/New_York_City"
+      },
+      {
+        "title": "Open-Meteo Forecast API",
+        "url": "https://open-meteo.com"
+      },
+      {
+        "title": "Best Time to Visit New York City 2026: Month-by-Month GuideBest Time to Visit New York: Season Guide (2026)Best Time to Visit NYC: A Complete Seasonal Guide for First ...The best time to visit NYC, season by season · City of New YorkBest Time to Visit NYC: A Season-by-Season GuideBest Time to Visit NYC: A Month-by-Month Guide to the CityBest Time to Visit New York City: A Month-by-Month Guide",
+        "url": "https://www.traveltourister.com/articles/best-time-to-visit-new-york-city/"
+      },
+      {
+        "title": "Best Time to Visit New York: Season Guide (2026)",
+        "url": "https://thebettervacation.com/new-york/best-time-to-visit-new-york/"
+      },
+      {
+        "title": "Best Time to Visit NYC: A Complete Seasonal Guide for First ...",
+        "url": "https://visitnewyork.com/blog/best-time-to-visit-nyc/"
+      },
+      {
+        "title": "The best time to visit NYC, season by season · City of New York",
+        "url": "https://cityofnewyork.co/guides/best-time-to-visit-nyc"
+      },
+      {
+        "title": "Best Time to Visit NYC: A Season-by-Season Guide",
+        "url": "https://www.klook.com/blog/best-time-to-visit-nyc/"
+      }
+    ]
+  },
+  "notes": [
+    "Could not fit the budget after 3 attempt(s). Cheapest estimate: 726.0 USD vs your budget 600 (about 126.0 over). Consider a higher budget or fewer days."
+  ],
+  "metrics": {
+    "completed": true,
+    "days_correct": true,
+    "pace_ok_share": 1.0,
+    "duplicate_activities": 0,
+    "grounded_share": 1.0,
+    "total": 726.0,
+    "within_budget": false,
+    "over_by_pct": 21.0,
+    "over_budget_flagged": true,
+    "budget_behaviour_ok": true,
+    "cost_lines": 5,
+    "sourced_share": 0.0,
+    "downgraded_lines": 0,
+    "reference_error_pct": null
+  }
+}

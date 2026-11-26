@@ -1,0 +1,177 @@
+{
+  "case": {
+    "id": "jaipur_2d_1p_inr",
+    "destination": "Jaipur",
+    "num_days": 2,
+    "travelers": 1,
+    "budget": 8000,
+    "currency": "INR",
+    "interests": [
+      "heritage",
+      "food"
+    ],
+    "pace": "moderate",
+    "expected_feasible": true,
+    "reference_total": null,
+    "note": "Short solo trip"
+  },
+  "config": "baseline",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "awaiting_approval",
+  "error": null,
+  "latency_sec": 5.4,
+  "itinerary": {
+    "days": [
+      {
+        "day": 1,
+        "title": "Historic Heart and Royal Palaces",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Amber Fort",
+            "description": "Explore the majestic hilltop fort known for its artistic Hindu style elements, large ramparts, and series of gates.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Late Morning",
+            "name": "Panna Meena ka Kund",
+            "description": "Visit the historic stepwell featuring unique symmetrical stairs and architectural brilliance near Amber.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "City Palace",
+            "description": "Discover the royal residence showcasing a blend of Rajasthani and Mughal architectural styles, museums, and courtyards.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Hawa Mahal",
+            "description": "View the iconic Palace of Winds with its intricate 953 lattice-window facade, and enjoy traditional street food nearby.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Astronomical Wonders and Culinary Heritage",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Jantar Mantar",
+            "description": "Walk through the UNESCO World Heritage site featuring the world's largest stone sundial and architectural astronomical instruments.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Late Morning",
+            "name": "Tripolia Bazaar",
+            "description": "Stroll through the vibrant traditional market area famous for textiles, ironware, and authentic local snacks.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Albert Hall Museum",
+            "description": "Examine the extensive collection of artifacts, paintings, and ivory sculptures housed in Rajasthan's oldest museum.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Patrika Gate",
+            "description": "Admire the stunning hand-painted vibrant murals depicting Rajasthani culture and enjoy a heritage dinner nearby.",
+            "estimated_cost": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "lines": [
+      {
+        "category": "accommodation",
+        "description": "Heritage hostel or budget hotel room per night (1 x 1500 INR)",
+        "amount": 1500.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "food",
+        "description": "Traditional Rajasthani meals and street food per day (2 x 800 INR)",
+        "amount": 1600.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "transport",
+        "description": "Auto-rickshaw and local transit per day (2 x 500 INR)",
+        "amount": 1000.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Amber Fort entry ticket (1 x 100 INR)",
+        "amount": 100.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "City Palace entry ticket (1 x 200 INR)",
+        "amount": 200.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Jantar Mantar entry ticket (1 x 50 INR)",
+        "amount": 50.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Albert Hall Museum entry ticket (1 x 150 INR)",
+        "amount": 150.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "buffer",
+        "description": "10% contingency buffer",
+        "amount": 460.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      }
+    ],
+    "user_budget": 8000.0,
+    "currency": "INR",
+    "warnings": []
+  },
+  "brief": null,
+  "notes": [],
+  "metrics": {
+    "completed": true,
+    "days_correct": true,
+    "pace_ok_share": 1.0,
+    "duplicate_activities": 0,
+    "grounded_share": null,
+    "total": 5060.0,
+    "within_budget": true,
+    "over_by_pct": 0.0,
+    "over_budget_flagged": null,
+    "budget_behaviour_ok": true,
+    "cost_lines": 7,
+    "sourced_share": 0.0,
+    "downgraded_lines": 0,
+    "reference_error_pct": null
+  }
+}

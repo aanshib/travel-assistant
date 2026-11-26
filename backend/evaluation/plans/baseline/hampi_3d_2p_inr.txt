@@ -1,0 +1,27 @@
+CASE: hampi_3d_2p_inr   CONFIG: baseline   STATUS: awaiting_approval
+Request: Hampi, 3 days, 2 traveller(s), budget 15000 INR, interests: heritage
+
+Day 1: Royal Center & Core Temples
+   Morning    Virupaksha Temple  - Explore the oldest functioning temple in Hampi, dedicated to Lord Shiva, featuring towering gopurams and intricate stone carvings.
+   Late Morning Hemakuta Hill Temple Complex  - Walk up the scenic hill dotted with numerous early medieval shrines, offering panoramic views of the surrounding ruins and boulder-strewn landscape.
+   Afternoon  Krishna Temple Complex  - Visit the majestic temple built by King Krishnadevaraya, notable for its grand courtyard and detailed carvings depicting military campaigns.
+   Late Afternoon Lotus Mahal and Elephant Stables  - Tour the Indo-Islamic architectural marvels within the Royal Enclosure, showcasing arched pavilions and domed housing for the royal elephants.
+Day 2: Iconic Monuments & River Crossing
+   Morning    Vittala Temple Complex  - Witness Hampi's architectural pinnacle featuring the iconic stone chariot and legendary musical pillars that produce melodic tones.
+   Late Morning King's Balance and Vittala Bazaar  - Stroll down the ancient marketplace ruins and see the ornate stone balance used for weighing kings against precious commodities.
+   Afternoon  Hampi Coracle Ride Across Tungabhadra River  - Experience a traditional circular basket-boat ride across the scenic Tungabhadra river to reach the northern heritage zones.
+   Late Afternoon Achyutaraya Temple  - Explore the magnificent yet less-crowded temple nestled in a valley between Matanga and Sanga hills, dedicated to Lord Tiruvengalanatha.
+Day 3: Hills, Boulders & Ancient Bazaars
+   Morning    Matanga Hill Sunrise Viewpoint  - Climb to Hampi's highest point for a breathtaking panoramic view of the entire UNESCO heritage site, ancient ruins, and river bends.
+   Late Morning Underground Temple  - Descend into one of Hampi's oldest subterranean shrines, partially submerged and surrounded by quiet lawns and massive pillars.
+   Afternoon  Hazara Rama Temple  - Examine the exquisite bas-relief murals carved on the inner and outer walls depicting epic scenes from the Ramayana.
+   Late Afternoon Queen's Bath  - Inspect the ornate royal bathing pavilion featuring a sunken central pool, decorated balconies, and remnants of intricate aqueduct systems.
+
+BUDGET
+   accommodation     3600.00 INR [estimate] Standard heritage guesthouse room per night (2 x 1800 INR) 
+   food              3600.00 INR [estimate] Local South Indian meals and refreshments per person per day (6 x 600 INR) 
+   transport         2400.00 INR [estimate] Bicycle rental and local auto-rickshaw hire per person per day (6 x 400 INR) 
+   activities          80.00 INR [estimate] Main monument complex entry ticket (ASI heritage site pass) (2 x 40 INR) 
+   activities         600.00 INR [estimate] Traditional Tungabhadra river coracle boat crossing fee (2 x 300 INR) 
+   buffer            1028.00 INR [estimate] 10% contingency buffer 
+   TOTAL 11308.00 vs budget 15000

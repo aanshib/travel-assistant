@@ -1,0 +1,41 @@
+CASE: ladakh_6d_3p_inr   CONFIG: agent   STATUS: awaiting_approval
+Request: Ladakh, 6 days, 3 traveller(s), budget 60000 INR, interests: monasteries, trekking
+
+Day 1: Arrival and Acclimatization
+   Morning    Arrival in Ladakh  - Take adequate time to acclimatize to the high altitude upon arrival to avoid altitude sickness.
+   Lunch      Lunch in Leh  - Enjoy a light lunch while resting and adjusting to the cold weather conditions.
+   Afternoon  Spituk Monastery  - Visit Spituk Monastery, respecting local customs and dressing modestly.
+   Evening    Rest and Acclimatization  - Rest early to prepare for the upcoming trek and sightseeing.
+Day 2: Monastery Exploration
+   Morning    Thiksey Monastery  - Explore the magnificent Tibetan-style Buddhist monastery and its stunning architecture.
+   Lunch      Lunch near Thiksey  - Have lunch in the local area.
+   Afternoon  Hemis Monastery  - Visit Hemis Monastery, keeping in mind that photography and shoes are restricted inside prayer halls.
+   Evening    Return to Leh  - Return to base for relaxation and dinner.
+Day 3: Sham Valley Trek Day 1
+   Morning    Sham Valley Trek Start  - Begin the scenic high-altitude trekking trail suited for adventure seekers.
+   Lunch      Trail Lunch  - Enjoy packed lunch along the trekking route.
+   Afternoon  Sham Valley Trek Continuation  - Continue trekking through Himalayan landscapes.
+   Evening    Campsite Stay  - Set up camp and rest under the Himalayan skies.
+Day 4: Sham Valley Trek Day 2 & Alchi
+   Morning    Sham Valley Trek Completion  - Complete the final stretch of the Sham Valley Trek.
+   Lunch      Lunch near Alchi  - Lunch near the Alchi area.
+   Afternoon  Alchi Monastery  - Visit the ancient Alchi Monastery, admiring its unique cultural heritage.
+   Evening    Return and Relax  - Relax and prepare for the next leg of the adventure.
+Day 5: Nubra Valley and Diskit
+   Morning    Journey to Diskit  - Travel through Himalayan landscapes towards the northern region.
+   Lunch      Lunch in Diskit  - Enjoy lunch locally in Diskit.
+   Afternoon  Diskit Monastery  - Explore Diskit Monastery while respecting local customs and dress codes.
+   Evening    Evening in Diskit  - Enjoy the serene mountain surroundings.
+Day 6: Trekking Expedition and Departure
+   Morning    Markha Valley Trek  - Experience a segment of the exceptional high-altitude Markha Valley Trek.
+   Lunch      Trail Lunch  - Lunch amidst the stunning Himalayan mountain views.
+   Afternoon  Zanskar Trek  - Explore the legendary trail of the Zanskar Trek region.
+   Evening    Departure  - Wrap up the Ladakh trip and prepare for departure.
+
+BUDGET
+   accommodation    15000.00 INR [estimate] Budget accommodation / hostel private room (10 x 1500 INR) 
+   food             10800.00 INR [estimate] Daily food expenses per person (18 x 600 INR) 
+   transport        14400.00 INR [estimate] Local transport / shared cabs per person per day (18 x 800 INR) 
+   activities          90.00 INR [estimate] Spituk Monastery entry fee (3 x 30 INR) 
+   buffer            4029.00 INR [estimate] 10% contingency buffer 
+   TOTAL 44319.00 vs budget 60000

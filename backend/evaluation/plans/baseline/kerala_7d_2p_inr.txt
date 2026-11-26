@@ -1,0 +1,39 @@
+CASE: kerala_7d_2p_inr   CONFIG: baseline   STATUS: awaiting_approval
+Request: Kerala, 7 days, 2 traveller(s), budget 100000 INR, interests: backwaters, food
+
+Day 1: Arrival in Kochi & Fort Kochi Heritage
+   Morning    Fort Kochi Chinese Fishing Nets  - Witness the iconic cantilevered fishing nets operating along the shoreline and watch local fishermen at work.
+   Afternoon  Mattancherry Palace (Dutch Palace)  - Explore the historic palace known for its exquisite Hindu murals and portraits of Cochin Rajas.
+   Evening    Jew Town Spice Market Walk  - Stroll through the fragrant streets of Jew Town, browsing antique shops and sampling local street snacks.
+Day 2: Kochi Culinary Journey & Coastal Flavors
+   Morning    Kerala Cooking Masterclass  - Join a hands-on culinary workshop in Fort Kochi to learn the secrets of authentic Kerala spice blending and seafood curry.
+   Afternoon  Paradesi Synagogue Exterior & Heritage Walk  - Admire the architecture of the oldest active synagogue in the Commonwealth and explore surrounding cafes.
+   Evening    Marine Drive Sunset Promenade  - Enjoy a relaxing evening stroll along the waterfront promenade, sampling fresh banana chips and local tea.
+Day 3: Journey to Alleppey Backwaters
+   Morning    Scenic Drive to Alleppey  - Travel from Kochi to Alleppey, passing through lush green paddy fields and rustic coastal villages.
+   Afternoon  Traditional Toddy Shop Lunch  - Experience authentic backwater cuisine at a local rustic toddy shop, savoring spicy fish curry and tapioca.
+   Evening    Vembanad Lake Sunset Viewpoint  - Relax by the edge of the sprawling backwaters as the sun sets over the network of canals.
+Day 4: Alleppey Houseboat Cruise
+   Morning    Private Houseboat Embarkation  - Board a traditional thatched-roof houseboat and begin a leisurely cruise through narrow palm-fringed canals.
+   Afternoon  Backwater Village Canal Exploration  - Watch daily rural life unfold along the banks from the deck of your boat while enjoying freshly cooked Kerala meals.
+   Evening    Starlit Backwater Anchorage  - Anchor in a quiet lagoon and enjoy a peaceful dinner under the stars surrounded by nature.
+Day 5: Transition to Kumarakom Backwaters
+   Morning    Transfer to Kumarakom  - Disembark from the houseboat and take a short scenic transfer across the lake to a tranquil resort in Kumarakom.
+   Afternoon  Kumarakom Bird Sanctuary Stroll  - Take a relaxed walk through the lush sanctuary, spotting migratory birds and exotic local flora.
+   Evening    Riverside Traditional Sadya Dinner  - Indulge in a vegetarian Sadya feast served on a banana leaf, featuring dozens of distinct local delicacies.
+Day 6: Kumarakom Village & Wellness
+   Morning    Local Village Canoe Tour  - Glide through narrow village canals in a small wooden country canoe to observe coir-making and local farming.
+   Afternoon  Ayurvedic Herbal Spa Experience  - Unwind with a traditional Ayurvedic oil massage tailored to soothe and rejuvenate the body.
+   Evening    Sunset Lake Cruise  - Take a quiet motorboat ride on Vembanad Lake to witness fishermen casting traditional Chinese nets at dusk.
+Day 7: Return to Kochi & Departure
+   Morning    Scenic Drive Back to Kochi  - Enjoy a relaxed morning at the resort followed by a comfortable drive back to Kochi.
+   Afternoon  Spice & Souvenir Shopping  - Pick up authentic Kerala spices, cardamom tea, and handmade crafts in Ernakulam market.
+
+BUDGET
+   accommodation    45000.00 INR [estimate] Comfortable boutique hotel and houseboat stay per night (6 x 7500 INR) 
+   food             21000.00 INR [estimate] Daily authentic Kerala meals, seafood specialties, and snacks per person (14 x 1500 INR) 
+   transport        16800.00 INR [estimate] Private cab transfers between cities and local sightseeing per person (14 x 1200 INR) 
+   activities        5000.00 INR [estimate] Cooking class experience per person (2 x 2500 INR) 
+   activities        2000.00 INR [estimate] Village canoe tour and bird sanctuary entry per person (2 x 1000 INR) 
+   buffer            8980.00 INR [estimate] 10% contingency buffer 
+   TOTAL 98780.00 vs budget 100000

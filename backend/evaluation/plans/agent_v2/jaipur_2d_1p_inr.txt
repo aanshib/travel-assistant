@@ -1,0 +1,24 @@
+CASE: jaipur_2d_1p_inr   CONFIG: agent   STATUS: awaiting_approval
+Request: Jaipur, 2 days, 1 traveller(s), budget 8000 INR, interests: heritage, food
+
+Day 1: Royal Heritage and Astronomy
+   Morning    City Palace  - Explore the magnificent City Palace showcasing the royal heritage of Jaipur.
+   Lunch      Lunch in City Palace area  - Try traditional Rajasthani dishes and old-city street food such as chaat and local sweets.
+   Afternoon  Jantar Mantar  - Visit the historic astronomical observation site featuring architectural and scientific instruments.
+   Evening    Govind Dev ji Temple  - Experience the spiritual heritage at the revered Govind Dev ji Temple.
+Day 2: Forts, Palaces, and Architectural Wonders
+   Morning    Amer Fort  - Explore the iconic Amer Fort, hiring a registered guide or using audio guides to fully appreciate the history.
+   Lunch      Lunch near Amer  - Enjoy traditional Rajasthani dishes and local street food.
+   Afternoon  Jal Mahal  - View the picturesque water palace situated in the middle of Man Sagar Lake.
+   Evening    Nahargarh Fort  - Witness panoramic views of the Pink City from Nahargarh Fort as the evening sets in.
+
+BUDGET
+   accommodation     2500.00 INR [estimate] budget hotel room per night (1 x 2500 INR) 
+   food              1600.00 INR [estimate] food per person per day (2 x 800 INR) 
+   transport         1000.00 INR [estimate] local transport per person per day (2 x 500 INR) 
+   activities         400.00 INR [sourced] City Palace (1 x 400 INR) https://ticketpricepro.com/city-palace-jaipur-ticket-price/
+   activities         100.00 INR [sourced] Jantar Mantar (1 x 100 INR) https://www.rajasthantourtrip.com/blog/jaipur-monuments-timing-entry-fee.html
+   activities         200.00 INR [sourced] Amer Fort (1 x 200 INR) https://ticketpricepro.com/amer-fort-ticket-price-2026/
+   activities         100.00 INR [sourced] Nahargarh Fort (1 x 100 INR) https://www.rajasthantourtrip.com/blog/jaipur-monuments-timing-entry-fee.html
+   buffer             590.00 INR [estimate] 10% contingency buffer 
+   TOTAL 6490.00 vs budget 8000

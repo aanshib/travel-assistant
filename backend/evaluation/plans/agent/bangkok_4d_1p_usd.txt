@@ -1,0 +1,26 @@
+CASE: bangkok_4d_1p_usd   CONFIG: agent   STATUS: awaiting_approval
+Request: Bangkok, 4 days, 1 traveller(s), budget 300 USD, interests: food, temples
+
+Day 1: Royal Temples
+   Morning    Grand Palace  - Explore the magnificent palace complex, remembering to dress respectfully by covering your shoulders and knees.
+   Lunch      Lunch in Rattanakosin  - Enjoy local food near the historic district.
+   Afternoon  Wat Phra Kaew  - Visit the Temple of the Emerald Buddha.
+Day 2: Riverside Temples
+   Morning    Wat Pho  - Discover the temple of the Reclining Buddha.
+   Lunch      Lunch near Wat Pho  - Try local dishes near the riverside.
+   Afternoon  Wat Arun  - Cross the river to see the Temple of Dawn.
+Day 3: Culinary Exploration
+   Morning    Jay Fai  - Experience world-renowned street food.
+   Afternoon  River boats  - Use river boats to navigate the city and avoid heavy traffic congestion.
+Day 4: Chinatown and Night Market
+   Evening    Yaowarat (Chinatown)  - Visit curated food halls or night markets for authentic regional dishes.
+
+BUDGET
+   accommodation       90.00 USD [estimate] Budget hotel room per night for 3 nights (3 x 30 USD) 
+   food                80.00 USD [estimate] Food per person per day for 4 days (4 x 20 USD) 
+   transport           40.00 USD [estimate] Local transport per person per day for 4 days (4 x 10 USD) 
+   activities          14.75 USD [estimate] Grand Palace entry fee (1 x 500 THB) 
+   activities           8.85 USD [estimate] Wat Pho entry fee (1 x 300 THB) 
+   activities           5.90 USD [estimate] Wat Arun entry fee (1 x 200 THB) 
+   buffer              23.95 USD [estimate] 10% contingency buffer 
+   TOTAL 263.45 vs budget 300

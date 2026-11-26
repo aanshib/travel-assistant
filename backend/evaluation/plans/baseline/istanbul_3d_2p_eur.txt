@@ -1,0 +1,27 @@
+CASE: istanbul_3d_2p_eur   CONFIG: baseline   STATUS: awaiting_approval
+Request: Istanbul, 3 days, 2 traveller(s), budget 700 EUR, interests: history, food
+
+Day 1: Historic Heart of Sultanahmet
+   Morning    Hagia Sophia  - Marvel at the stunning Byzantine architecture and massive dome of this former cathedral and mosque.
+   Late Morning Blue Mosque  - Admire the iconic blue iznik tiles and majestic cascading domes of the Sultan Ahmed Mosque.
+   Afternoon  Basilica Cistern  - Descend into the cavernous ancient underground water reservoir supported by hundreds of marble columns.
+   Evening    Tarihi Sultanahmet Köftecisi  - Enjoy traditional grilled Turkish meatballs at one of the oldest and most famous eateries in the historic district.
+Day 2: Ottoman Splendor & Bazaars
+   Morning    Topkapi Palace  - Explore the lavish courtyards, imperial treasury, and opulent rooms of the Ottoman Sultans.
+   Afternoon  Grand Bazaar  - Wander through one of the largest and oldest covered markets in the world, filled with spices, carpets, and crafts.
+   Late Afternoon Suleymaniye Mosque  - Visit the masterpiece of Ottoman architect Mimar Sinan, offering peaceful courtyards and panoramic views.
+   Evening    Pandeli Restaurant  - Savor historic Ottoman cuisine located above the Spice Bazaar entrance, frequented by famous travelers for decades.
+Day 3: Galata, Beyoglu & Bosphorus Views
+   Morning    Spice Bazaar  - Immerse your senses in the vibrant aromas of Turkish delight, teas, dried fruits, and exotic spices.
+   Late Morning Galata Bridge  - Stroll across the bustling bridge lined with fishermen, watching ferries cross the Golden Horn.
+   Afternoon  Galata Tower  - Take in 360-degree views of Istanbul's historic skyline from the medieval stone Genoese tower.
+   Evening    Karaköy Güllüoğlu  - Indulge in authentic, world-renowned flaky pistachio baklava paired with traditional Turkish tea.
+
+BUDGET
+   accommodation      300.00 EUR [estimate] Central boutique hotel in Sultanahmet per room per night (2 x 150 EUR) 
+   food               180.00 EUR [estimate] Daily meals including traditional Turkish restaurants and street food per person (6 x 30 EUR) 
+   transport           30.00 EUR [estimate] Public transit Istanbulkart and occasional tram/ferry rides per person per day (6 x 5 EUR) 
+   activities          70.00 EUR [estimate] Topkapi Palace museum admission ticket per traveler (2 x 35 EUR) 
+   activities          40.00 EUR [estimate] Basilica Cistern entry ticket per traveler (2 x 20 EUR) 
+   buffer              62.00 EUR [estimate] 10% contingency buffer 
+   TOTAL 682.00 vs budget 700

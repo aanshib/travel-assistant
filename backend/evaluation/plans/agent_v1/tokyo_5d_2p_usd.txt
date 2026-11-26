@@ -1,0 +1,31 @@
+CASE: tokyo_5d_2p_usd   CONFIG: agent   STATUS: awaiting_approval
+Request: Tokyo, 5 days, 2 traveller(s), budget 2500 USD, interests: food, culture
+
+Day 1: Historic Culture and Markets
+   Morning    Senso-ji Temple  - Explore Tokyo's oldest and most famous Buddhist temple, immersing in traditional culture.
+   Lunch      Tsukiji Outer Market  - Enjoy a vibrant food experience at Tsukiji Outer Market, sampling local culinary delights.
+   Afternoon  Edo-Tokyo Museum  - Learn about the fascinating history and cultural heritage of Tokyo from the Edo period onward.
+Day 2: Modern Culture and Shopping
+   Morning    Meiji Shrine  - Visit the serene Shinto shrine dedicated to the deified spirits of Emperor Meiji and his wife.
+   Lunch      Lunch in Shibuya  - Experience local dining options in the bustling neighborhood of Shibuya.
+   Afternoon  Shibuya  - Immerse in Tokyo's dynamic consumer culture, ultramodern skyscrapers, and bustling crowds.
+Day 3: Imperial Heritage and Art
+   Morning    Imperial Palace  - Walk around the historic primary residence of the Emperor of Japan, surrounded by beautiful grounds.
+   Lunch      Lunch near Imperial Palace  - Dine at a nearby traditional eatery or restaurant.
+   Afternoon  Tokyo National Museum  - Explore Japan's oldest and largest museum, featuring extensive collections of art and cultural artifacts.
+Day 4: Food Exploration and Local Markets
+   Morning    Tsukiji Outer Market  - Revisit and discover more food stalls and fresh culinary offerings.
+   Lunch      Lunch in Tsukiji  - Savor authentic dishes following local dining etiquette.
+   Afternoon  Senso-ji Temple  - Spend a peaceful afternoon taking in the architectural details and surrounding culture.
+Day 5: Museums and Modern Life
+   Morning    Tokyo National Museum  - Dive deeper into historical exhibitions and cultural treasures.
+   Lunch      Lunch near Ueno  - Enjoy traditional fare at a local eatery, remembering to carry cash for smaller shops.
+   Afternoon  Edo-Tokyo Museum  - Conclude the trip with a comprehensive look into Tokyo's past and development.
+
+BUDGET
+   accommodation      378.20 USD [estimate] Mid-range hotel room per night (4 x 15000 JPY) 
+   food               378.20 USD [estimate] Daily food cost per person (10 x 6000 JPY) 
+   transport           94.55 USD [estimate] Local transport per person per day (10 x 1500 JPY) 
+   activities          12.61 USD [sourced] Tokyo National Museum ticket (2 x 1000 JPY) https://tokyomuseums.org/tokyo-national-museum-tickets/
+   buffer              86.36 USD [estimate] 10% contingency buffer 
+   TOTAL 949.92 vs budget 2500

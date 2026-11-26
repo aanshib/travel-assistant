@@ -1,0 +1,23 @@
+CASE: jaipur_2d_1p_inr   CONFIG: agent   STATUS: awaiting_approval
+Request: Jaipur, 2 days, 1 traveller(s), budget 8000 INR, interests: heritage, food
+
+Day 1: Heritage and Heart of the Pink City
+   Morning    Amber Palace  - Explore the majestic Amber Palace, a prominent heritage site showcasing stunning architecture.
+   Lunch      Traditional Rajasthani Cuisine  - Try traditional Rajasthani cuisine at local eateries.
+   Afternoon  City Palace  - Visit the magnificent City Palace in the heart of the Walled City.
+   Evening    Hawa Mahal  - View the iconic Hawa Mahal and explore the vibrant markets with pink architecture.
+Day 2: Temples and Landmarks of Jaipur
+   Morning    Govind Dev ji Temple  - Experience the spiritual heritage at the Govind Dev ji Temple.
+   Lunch      Local Eateries  - Enjoy traditional Rajasthani cuisine at local eateries.
+   Afternoon  Vidhan Sabha  - Visit the prominent landmark of Vidhan Sabha.
+   Evening    Birla Temple  - Conclude the trip with a visit to the serene Birla Temple.
+
+BUDGET
+   accommodation     1500.00 INR [estimate] Budget hotel room for 1 night (1 x 1500 INR) 
+   food              1200.00 INR [estimate] Daily meals and traditional Rajasthani cuisine per person (2 x 600 INR) 
+   transport          600.00 INR [estimate] Local transport per person per day (2 x 300 INR) 
+   activities         200.00 INR [sourced] Amber Palace entry fee (1 x 200 INR) https://traveltriangle.com/rajasthan-tourism/jaipur/places-to-visit/amber-fort/entry-fees
+   activities         300.00 INR [estimate] City Palace entry fee (1 x 300 INR) 
+   activities          50.00 INR [estimate] Hawa Mahal entry fee (1 x 50 INR) 
+   buffer             385.00 INR [estimate] 10% contingency buffer 
+   TOTAL 4235.00 vs budget 8000

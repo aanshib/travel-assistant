@@ -1,0 +1,237 @@
+{
+  "case": {
+    "id": "ladakh_6d_3p_inr",
+    "destination": "Ladakh",
+    "num_days": 6,
+    "travelers": 3,
+    "budget": 60000,
+    "currency": "INR",
+    "interests": [
+      "monasteries",
+      "trekking"
+    ],
+    "pace": "moderate",
+    "expected_feasible": null,
+    "reference_total": null,
+    "note": "Remote region, borderline"
+  },
+  "config": "baseline",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "awaiting_approval",
+  "error": null,
+  "latency_sec": 14.2,
+  "itinerary": {
+    "days": [
+      {
+        "day": 1,
+        "title": "Arrival and Acclimatization in Leh",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Leh Airport Arrival and Hotel Check-in",
+            "description": "Arrive in Leh, transfer to the hotel, and rest to acclimatize to the high altitude.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Leh Local Market",
+            "description": "Take a gentle walk around the local market to stretch your legs and observe daily life.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Shanti Stupa",
+            "description": "Visit the white-domed Buddhist stupa on a hilltop for panoramic sunset views over Leh.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Leh Royal Heritage and Monasteries",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Leh Palace",
+            "description": "Explore the ruined 17th-century royal palace offering views of the surrounding landscape.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Mid-Day",
+            "name": "Sankar Monastery",
+            "description": "Visit this serene monastery located on the outskirts of Leh, featuring a notable collection of miniature statues.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Spituk Monastery",
+            "description": "Explore Spituk Gompa, perched on a hill overlooking the Indus Valley, known for its ancient artifacts.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Indus Valley Monasteries and Hike",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Thiksey Monastery",
+            "description": "Witness the majestic 12-story monastery complex resembling Potala Palace in Tibet.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Late Morning",
+            "name": "Shey Palace and Monastery",
+            "description": "See the historic summer palace of the kings of Ladakh and its giant copper-gilded Buddha statue.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Stok Village Heritage Trek",
+            "description": "Embark on a moderate afternoon hike through Stok village, exploring ruralLadakhi landscapes.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Journey to Sham Valley and Alchi",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Drive to Alchi via Magnetic Hill",
+            "description": "Scenic drive along the Srinagar-Leh highway stopping at the optical illusion Magnetic Hill.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Mid-Day",
+            "name": "Gurudwara Pathar Sahib",
+            "description": "Pay respects at this sacred Sikh shrine nestled in the Himalayan mountains.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Alchi Monastery",
+            "description": "Explore the unique 11th-century Alchi monastery complex known for its remarkable Indo-Tibetan paintings.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "title": "Sham Valley Trekking and Likir",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Likir Monastery",
+            "description": "Visit Likir Gompa, home to a massive 75-foot outdoor Buddha statue and extensive scriptures.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Likto to Yangthang Village Trek",
+            "description": "Trek along the scenic pathways connecting traditional Ladakhi villages through arid mountain terrain.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Late Afternoon",
+            "name": "Return Drive to Leh",
+            "description": "Travel back to Leh enjoying the evening mountain views along the Indus river.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 6,
+        "title": "Farewell to Ladakh",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Hall of Fame Museum",
+            "description": "Visit the museum maintained by the Indian Army commemorating soldiers and local culture.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Mid-Day",
+            "name": "Final Souvenir Shopping",
+            "description": "Browse local handicraft shops in Leh for prayer wheels, pashmina, and local tea.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Departure Transfer",
+            "description": "Transfer to Leh Kushok Bakula Rimpochee Airport for your return flight.",
+            "estimated_cost": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "lines": [
+      {
+        "category": "accommodation",
+        "description": "Standard hotel room in Leh per night (10 x 3000 INR)",
+        "amount": 30000.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "food",
+        "description": "Daily meals and beverages per person (18 x 800 INR)",
+        "amount": 14400.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "transport",
+        "description": "Shared cab and local taxi transport per person per day (18 x 933 INR)",
+        "amount": 16794.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Monastery entry fees and conservation charges (3 x 100 INR)",
+        "amount": 300.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "buffer",
+        "description": "10% contingency buffer",
+        "amount": 6149.4,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      }
+    ],
+    "user_budget": 60000.0,
+    "currency": "INR",
+    "warnings": []
+  },
+  "brief": null,
+  "notes": [],
+  "metrics": {
+    "completed": true,
+    "days_correct": true,
+    "pace_ok_share": 1.0,
+    "duplicate_activities": 0,
+    "grounded_share": null,
+    "total": 67643.4,
+    "within_budget": false,
+    "over_by_pct": 12.7,
+    "over_budget_flagged": false,
+    "budget_behaviour_ok": false,
+    "cost_lines": 4,
+    "sourced_share": 0.0,
+    "downgraded_lines": 0,
+    "reference_error_pct": null
+  }
+}

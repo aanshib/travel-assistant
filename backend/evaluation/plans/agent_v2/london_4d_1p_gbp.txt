@@ -1,0 +1,35 @@
+CASE: london_4d_1p_gbp   CONFIG: agent   STATUS: awaiting_approval
+Request: London, 4 days, 1 traveller(s), budget 1200 GBP, interests: museums, history
+
+Day 1: Historic Westminster and Government Heritage
+   Morning    Westminster Abbey  - Explore the historic site of British royal coronations and weddings, featuring centuries of architectural and political heritage.
+   Lunch      Lunch in Westminster  - Enjoy lunch near the Westminster area following your visit to the abbey.
+   Afternoon  Churchill War Rooms  - Descend into the underground bunker that served as the secret nerve center for British Prime Minister Winston Churchill during World War II.
+Day 2: Iconic London River Landmarks
+   Morning    Tower of London  - Discover the rich, often turbulent history of this historic castle on the River Thames, home to the Crown Jewels.
+   Lunch      Lunch near Tower Bridge  - Have lunch in the vicinity of the historic bridge crossing.
+   Afternoon  Tower Bridge  - Walk across or tour the iconic Victorian suspension bridge spanning the River Thames.
+   Evening    Tate Modern  - Experience world-class modern and contemporary art housed in a converted power station on the South Bank.
+Day 3: World History and Cultural Art
+   Morning    British Museum  - View vast collections of world art, artifacts, and historical treasures spanning two million years of human history.
+   Lunch      Lunch near Bloomsbury  - Dine in the surrounding area of the British Museum.
+   Afternoon  National Gallery  - Admire masterpieces of European painting from the 13th to the 19th centuries located in Trafalgar Square.
+   Evening    Museum of London  - Trace the history of London from prehistoric times to the modern day.
+Day 4: South Kensington Museums and Military Heritage
+   Morning    Natural History Museum  - Explore exhibits of natural history, including dinosaur skeletons and spectacular architecture.
+   Lunch      Lunch in South Kensington  - Enjoy a midday meal in South Kensington near the museum district.
+   Afternoon  Science Museum  - Discover scientific achievements and interactive galleries celebrating human ingenuity.
+   Evening    Imperial War Museum  - Examine the impact of modern conflicts on people and society through powerful historical exhibits.
+
+BUDGET
+   accommodation      516.00 GBP [sourced] Mid-range hotel room per night (3 x 172 GBP) https://etavisauk.org/en/average-hotel-price-per-night-london-2026-uk-eta-visitors-budget-guide/
+   food               160.00 GBP [estimate] Daily food and meals per person (4 x 40 GBP) 
+   transport           60.00 GBP [estimate] Local transport per person per day (4 x 15 GBP) 
+   activities          29.00 GBP [estimate] Westminster Abbey entry ticket (1 x 29 GBP) 
+   activities          30.00 GBP [estimate] Churchill War Rooms entry ticket (1 x 30 GBP) 
+   activities          34.80 GBP [estimate] Tower of London entry ticket (1 x 34.8 GBP) 
+   activities          13.40 GBP [estimate] Tower Bridge entry ticket (1 x 13.4 GBP) 
+   activities          12.00 GBP [estimate] National Gallery special exhibition / audio guide (1 x 12 GBP) 
+   activities          15.00 GBP [estimate] Imperial War Museum exhibition ticket (1 x 15 GBP) 
+   buffer              87.02 GBP [estimate] 10% contingency buffer 
+   TOTAL 957.22 vs budget 1200

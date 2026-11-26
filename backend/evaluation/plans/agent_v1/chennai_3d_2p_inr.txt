@@ -1,0 +1,27 @@
+CASE: chennai_3d_2p_inr   CONFIG: agent   STATUS: awaiting_approval
+Request: Chennai, 3 days, 2 traveller(s), budget 40000 INR, interests: food, temples
+
+Day 1: Coastal Heritage and Temples
+   Morning    Mamallapuram  - Explore ancient coastal temples and rock-cut architecture in Mamallapuram along the Coromandel Coast.
+   Lunch      Lunch in Mamallapuram  - Enjoy local food options available around Mamallapuram.
+   Afternoon  Vedanthangal  - Visit the surrounding region to explore local nature and wildlife.
+   Evening    Evening Culinary Exploration  - Experience the vibrant culinary scene in the coastal area.
+Day 2: Temple Heritage of Kanchipuram
+   Morning    Kanchipuram  - Discover the renowned ancient temples known for their rich history and architecture.
+   Lunch      Lunch in Kanchipuram  - Savor traditional regional dishes near the temple town.
+   Afternoon  Sriperumbudur  - Explore historic sites and cultural landmarks in Sriperumbudur.
+   Evening    Evening Dining  - Sample local culinary specialties.
+Day 3: Spiritual Journey to Tirupati
+   Morning    Tirupati  - Take a day excursion to the famous sacred temple town of Tirupati.
+   Lunch      Lunch in Tirupati  - Enjoy local food and regional delicacies.
+   Afternoon  Return Journey Exploration  - Spend the afternoon enjoying the scenic and cultural journey back.
+   Evening    Farewell Dinner  - Conclude the trip with a final taste of the vibrant culinary scene.
+
+BUDGET
+   accommodation     2194.00 INR [sourced] Budget hotel room per night in Chennai (2 x 1097 INR) https://www.makemytrip.com/hotels/p-budget-resorts-in-chennai.html
+   food              8238.00 INR [estimate] Daily food and meals per person (6 x 1373 INR) 
+   transport         2400.00 INR [estimate] Local transport price per person per day (6 x 400 INR) 
+   activities          70.00 INR [sourced] Group of Monuments, Mamallapuram entry ticket (2 x 35 INR) https://www.tocxi.com/experiences/chennai/group-of-monuments-mamallapuram-tickets
+   buffer            1290.20 INR [estimate] 10% contingency buffer 
+   TOTAL 14192.20 vs budget 40000
+NOTE: 'Daily food and meals per person' was labelled sourced but the number 1373 appears in the cited page but in a different currency than INR, so it is shown as an estimate.

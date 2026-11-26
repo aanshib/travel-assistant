@@ -1,5 +1,5 @@
 """Full workflow with human approval in the terminal.
-   python run_flow.py Paris 3 1000
+   python run_flow.py 
 """
 import sys
 from app.schemas.trip import TripRequest

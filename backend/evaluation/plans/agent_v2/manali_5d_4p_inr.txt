@@ -1,0 +1,34 @@
+CASE: manali_5d_4p_inr   CONFIG: agent   STATUS: awaiting_approval
+Request: Manali, 5 days, 4 traveller(s), budget 50000 INR, interests: mountains, adventure
+
+Day 1: Town Exploration and Heritage
+   Morning    Hadimba Temple  - Visit the historic wooden pagoda temple nestled in the dense Dhungri Van Vihar forest.
+   Lunch      Mall Road Manali  - Enjoy lunch in the bustling central hub of Manali.
+   Afternoon  Old Manali  - Explore the charming village lanes, traditional houses, and rustic vibe of Old Manali.
+Day 2: Valleys and Waterfalls
+   Morning    Solang Valley  - Engage in thrilling adventure activities amidst majestic mountain landscapes.
+   Lunch      Solang Valley area  - Lunch near the scenic adventure valley.
+   Afternoon  Jogini Waterfall  - Take a refreshing nature walk and hike to the picturesque waterfall.
+   Evening    Jogini Temple  - Visit the sacred temple near the waterfall area.
+Day 3: High Passes and Engineering Marvels
+   Morning    Rohtang Pass  - Venture to the high-altitude mountain pass for breathtaking snow-covered landscapes and mountain vistas.
+   Lunch      Gulaba  - Stop for lunch amidst the stunning snow landscapes and scenic beauty of Gulaba.
+   Afternoon  Atal Tunnel  - Experience the remarkable high-altitude engineering tunnel through the mountains.
+   Evening    Vashisht Hot Water Springs  - Relax and unwind in the natural therapeutic hot water springs.
+Day 4: Alpine Lakes and Wilderness Adventure
+   Morning    Bhrigu Lake  - Embark on an exhilarating high-altitude trek to the breathtaking alpine lake.
+   Lunch      Bhrigu Lake trail  - Enjoy a packed lunch along the trekking trail.
+   Afternoon  Beas Kund  - Continue the high-altitude mountain adventure to the source of the Beas River.
+Day 5: Expeditions and Mountain Passes
+   Morning    Hampta Pass  - Explore the dramatic valley-crossing route known for its stunning mountain scenery.
+   Lunch      Hampta Pass area  - Lunch amidst the high-altitude wilderness.
+   Afternoon  Chandrakhani Pass  - Take in panoramic views of the Kullu Valley and surrounding peaks.
+   Evening    Mount Friendship Peak  - Admire the majestic views and grandeur of this legendary mountaineering peak.
+
+BUDGET
+   accommodation     9600.00 INR [estimate] Budget hotel room per night (8 x 1200 INR) 
+   food             12000.00 INR [estimate] Meals and daily food expenses per person per day (20 x 600 INR) 
+   transport        10000.00 INR [estimate] Local transport per person per day (20 x 500 INR) 
+   activities        2000.00 INR [estimate] Solang Valley activity permit or entry fee (4 x 500 INR) 
+   buffer            3360.00 INR [estimate] 10% contingency buffer 
+   TOTAL 36960.00 vs budget 50000

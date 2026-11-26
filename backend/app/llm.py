@@ -1,7 +1,11 @@
+import time
+
 from crewai import LLM
 from app import config
 
 _cached = None  # (llm, provider_name)
+_backup_since = None   # when we switched to Groq because Gemini failed mid-run
+BACKUP_MINUTES = 10    # after this long we try Gemini again
 
 
 def _gemini() -> LLM:
@@ -32,7 +36,10 @@ def _works(llm: LLM) -> bool:
 
 def get_llm_with_name():
     """Return (llm, provider_name). Tries Gemini first, then Groq."""
-    global _cached
+    global _cached, _backup_since
+    if _backup_since is not None and time.time() - _backup_since > BACKUP_MINUTES * 60:
+        _cached, _backup_since = None, None     # try Gemini again
+        print("[llm] backup period over, trying Gemini again")
     if _cached:
         return _cached
 
@@ -67,3 +74,19 @@ def get_llm_with_name():
 
 def get_llm() -> LLM:
     return get_llm_with_name()[0]
+
+
+def switch_to_backup() -> bool:
+    """Gemini failed in the middle of a run: take over with Groq (if it is set up
+    and reachable). Returns True if we switched. Used for BACKUP_MINUTES minutes."""
+    global _cached, _backup_since
+    if _cached and _cached[1] == "groq":
+        return False                            # already on the backup
+    if not config.GROQ_API_KEY or config.LLM_PROVIDER == "gemini":
+        return False
+    q = _groq()
+    if not _works(q):
+        return False
+    _cached, _backup_since = (q, "groq"), time.time()
+    print("[llm] Gemini keeps failing -> switched to Groq")
+    return True

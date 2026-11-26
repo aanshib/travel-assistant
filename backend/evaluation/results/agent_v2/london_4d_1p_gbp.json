@@ -1,0 +1,338 @@
+{
+  "case": {
+    "id": "london_4d_1p_gbp",
+    "destination": "London",
+    "num_days": 4,
+    "travelers": 1,
+    "budget": 1200,
+    "currency": "GBP",
+    "interests": [
+      "museums",
+      "history"
+    ],
+    "pace": "moderate",
+    "expected_feasible": true,
+    "reference_total": null,
+    "note": "GBP currency"
+  },
+  "config": "agent",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "awaiting_approval",
+  "error": null,
+  "latency_sec": 95.9,
+  "itinerary": {
+    "days": [
+      {
+        "day": 1,
+        "title": "Historic Westminster and Government Heritage",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Westminster Abbey",
+            "description": "Explore the historic site of British royal coronations and weddings, featuring centuries of architectural and political heritage.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in Westminster",
+            "description": "Enjoy lunch near the Westminster area following your visit to the abbey.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Churchill War Rooms",
+            "description": "Descend into the underground bunker that served as the secret nerve center for British Prime Minister Winston Churchill during World War II.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Iconic London River Landmarks",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Tower of London",
+            "description": "Discover the rich, often turbulent history of this historic castle on the River Thames, home to the Crown Jewels.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch near Tower Bridge",
+            "description": "Have lunch in the vicinity of the historic bridge crossing.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Tower Bridge",
+            "description": "Walk across or tour the iconic Victorian suspension bridge spanning the River Thames.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Tate Modern",
+            "description": "Experience world-class modern and contemporary art housed in a converted power station on the South Bank.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "World History and Cultural Art",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "British Museum",
+            "description": "View vast collections of world art, artifacts, and historical treasures spanning two million years of human history.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch near Bloomsbury",
+            "description": "Dine in the surrounding area of the British Museum.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "National Gallery",
+            "description": "Admire masterpieces of European painting from the 13th to the 19th centuries located in Trafalgar Square.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Museum of London",
+            "description": "Trace the history of London from prehistoric times to the modern day.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "title": "South Kensington Museums and Military Heritage",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Natural History Museum",
+            "description": "Explore exhibits of natural history, including dinosaur skeletons and spectacular architecture.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in South Kensington",
+            "description": "Enjoy a midday meal in South Kensington near the museum district.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Science Museum",
+            "description": "Discover scientific achievements and interactive galleries celebrating human ingenuity.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Imperial War Museum",
+            "description": "Examine the impact of modern conflicts on people and society through powerful historical exhibits.",
+            "estimated_cost": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "lines": [
+      {
+        "category": "accommodation",
+        "description": "Mid-range hotel room per night (3 x 172 GBP)",
+        "amount": 516.0,
+        "currency": "GBP",
+        "kind": "sourced",
+        "source": {
+          "title": "Average Hotel Price per Night London 2026 – Budget Guide",
+          "url": "https://etavisauk.org/en/average-hotel-price-per-night-london-2026-uk-eta-visitors-budget-guide/"
+        }
+      },
+      {
+        "category": "food",
+        "description": "Daily food and meals per person (4 x 40 GBP)",
+        "amount": 160.0,
+        "currency": "GBP",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "transport",
+        "description": "Local transport per person per day (4 x 15 GBP)",
+        "amount": 60.0,
+        "currency": "GBP",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Westminster Abbey entry ticket (1 x 29 GBP)",
+        "amount": 29.0,
+        "currency": "GBP",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Churchill War Rooms entry ticket (1 x 30 GBP)",
+        "amount": 30.0,
+        "currency": "GBP",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Tower of London entry ticket (1 x 34.8 GBP)",
+        "amount": 34.8,
+        "currency": "GBP",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Tower Bridge entry ticket (1 x 13.4 GBP)",
+        "amount": 13.4,
+        "currency": "GBP",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "National Gallery special exhibition / audio guide (1 x 12 GBP)",
+        "amount": 12.0,
+        "currency": "GBP",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Imperial War Museum exhibition ticket (1 x 15 GBP)",
+        "amount": 15.0,
+        "currency": "GBP",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "buffer",
+        "description": "10% contingency buffer",
+        "amount": 87.02,
+        "currency": "GBP",
+        "kind": "estimate",
+        "source": null
+      }
+    ],
+    "user_budget": 1200.0,
+    "currency": "GBP",
+    "warnings": []
+  },
+  "brief": {
+    "summary": "A 4-day trip to London tailored for a history and museum enthusiast, featuring world-class cultural institutions, historic landmarks, and rich heritage sites.",
+    "best_season": "Late spring (May to early June) and early fall (September to early October)",
+    "attractions": [
+      "British Museum",
+      "Churchill War Rooms",
+      "Natural History Museum",
+      "Tower of London",
+      "Westminster Abbey",
+      "Museum of London",
+      "Victoria and Albert Museum",
+      "Science Museum",
+      "National Gallery",
+      "Tate Modern",
+      "Imperial War Museum",
+      "Tower Bridge"
+    ],
+    "local_tips": [
+      "Book free timed-entry tickets in advance for popular museums to avoid long wait times.",
+      "Use contactless payment or an Oyster card for efficient travel on public transit.",
+      "Wear comfortable walking shoes as exploring historic sites often involves extensive walking."
+    ],
+    "safety_notes": [
+      "No safety information found in sources"
+    ],
+    "weather_note": "Temperatures over the forecast period range from lows around 2°C to highs around 13°C with occasional light rain.",
+    "sources": [
+      {
+        "title": "Open-Meteo Forecast API",
+        "url": "https://open-meteo.com"
+      },
+      {
+        "title": "The 20 best museums in London 2026 - visitlondon.com",
+        "url": "https://www.visitlondon.com/things-to-do/sightseeing/london-attraction/museum/best-museums-in-london"
+      },
+      {
+        "title": "THE 15 BEST London History Museums - Tripadvisor",
+        "url": "https://www.tripadvisor.com/Attractions-g186338-Activities-c49-t30-London_England.html"
+      },
+      {
+        "title": "9 Top History Museums in London To Bring The Past Alive",
+        "url": "https://allaroundlondon.com/history-museums-in-london/"
+      },
+      {
+        "title": "THE 10 BEST Museums You'll Want to Visit in London (Updated 2026)",
+        "url": "https://www.tripadvisor.com/Attractions-g186338-Activities-c49-London_England.html"
+      },
+      {
+        "title": "Museums in London: The Complete List - Museum Hack",
+        "url": "https://museumhack.com/museums-in-london/"
+      },
+      {
+        "title": "Best time to visit London",
+        "url": "https://www.visitlondon.com/things-to-do/visiting-london-for-the-first-time/best-time-to-visit"
+      },
+      {
+        "title": "The best time to visit london for seasonal events, great ...",
+        "url": "https://www.tripadvisor.com/Articles-l9ddgsqCis9g-Best_time_to_visit_london.html"
+      },
+      {
+        "title": "Best Time to Visit London | Month-by-Month Weather Guide",
+        "url": "https://www.weathermonth.com/en/best-time-to-visit/london"
+      },
+      {
+        "title": "Best time to visit London (from a local!): a complete month ...",
+        "url": "https://thattravel.co.uk/best-time-to-visit-london/"
+      },
+      {
+        "title": "Best Time to Visit London | London Guide | Explore London",
+        "url": "https://www.explorelondon.co.uk/guides/best-time-to-visit.php"
+      },
+      {
+        "title": "Historical places to visit in London and historical things to do",
+        "url": "https://www.visitlondon.com/things-to-do/sightseeing/london-attraction/historic"
+      },
+      {
+        "title": "26 best historic houses and old buildings to visit in London",
+        "url": "https://www.visitlondon.com/things-to-do/sightseeing/london-attraction/historic/historic-houses-and-palaces"
+      },
+      {
+        "title": "Best London Attractions for History Lovers 2026 | Historic ...",
+        "url": "https://www.explorelondon.co.uk/guides/best-london-attractions-for-history-lovers.php"
+      },
+      {
+        "title": "Historic Sites and Places to Visit in London - Historic UK",
+        "url": "https://www.historic-uk.com/HistoryMagazine/DestinationsUK/HistoricSitesinLondon/"
+      }
+    ]
+  },
+  "notes": [],
+  "metrics": {
+    "completed": true,
+    "days_correct": true,
+    "pace_ok_share": 1.0,
+    "duplicate_activities": 0,
+    "grounded_share": 1.0,
+    "total": 957.22,
+    "within_budget": true,
+    "over_by_pct": 0.0,
+    "over_budget_flagged": null,
+    "budget_behaviour_ok": true,
+    "cost_lines": 9,
+    "sourced_share": 0.111,
+    "downgraded_lines": 0,
+    "reference_error_pct": null
+  }
+}

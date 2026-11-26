@@ -1,0 +1,24 @@
+CASE: jaipur_2d_1p_inr   CONFIG: baseline   STATUS: awaiting_approval
+Request: Jaipur, 2 days, 1 traveller(s), budget 8000 INR, interests: heritage, food
+
+Day 1: Historic Heart and Royal Palaces
+   Morning    Amber Fort  - Explore the majestic hilltop fort known for its artistic Hindu style elements, large ramparts, and series of gates.
+   Late Morning Panna Meena ka Kund  - Visit the historic stepwell featuring unique symmetrical stairs and architectural brilliance near Amber.
+   Afternoon  City Palace  - Discover the royal residence showcasing a blend of Rajasthani and Mughal architectural styles, museums, and courtyards.
+   Evening    Hawa Mahal  - View the iconic Palace of Winds with its intricate 953 lattice-window facade, and enjoy traditional street food nearby.
+Day 2: Astronomical Wonders and Culinary Heritage
+   Morning    Jantar Mantar  - Walk through the UNESCO World Heritage site featuring the world's largest stone sundial and architectural astronomical instruments.
+   Late Morning Tripolia Bazaar  - Stroll through the vibrant traditional market area famous for textiles, ironware, and authentic local snacks.
+   Afternoon  Albert Hall Museum  - Examine the extensive collection of artifacts, paintings, and ivory sculptures housed in Rajasthan's oldest museum.
+   Evening    Patrika Gate  - Admire the stunning hand-painted vibrant murals depicting Rajasthani culture and enjoy a heritage dinner nearby.
+
+BUDGET
+   accommodation     1500.00 INR [estimate] Heritage hostel or budget hotel room per night (1 x 1500 INR) 
+   food              1600.00 INR [estimate] Traditional Rajasthani meals and street food per day (2 x 800 INR) 
+   transport         1000.00 INR [estimate] Auto-rickshaw and local transit per day (2 x 500 INR) 
+   activities         100.00 INR [estimate] Amber Fort entry ticket (1 x 100 INR) 
+   activities         200.00 INR [estimate] City Palace entry ticket (1 x 200 INR) 
+   activities          50.00 INR [estimate] Jantar Mantar entry ticket (1 x 50 INR) 
+   activities         150.00 INR [estimate] Albert Hall Museum entry ticket (1 x 150 INR) 
+   buffer             460.00 INR [estimate] 10% contingency buffer 
+   TOTAL 5060.00 vs budget 8000

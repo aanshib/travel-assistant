@@ -1,0 +1,259 @@
+{
+  "case": {
+    "id": "istanbul_3d_2p_eur",
+    "destination": "Istanbul",
+    "num_days": 3,
+    "travelers": 2,
+    "budget": 700,
+    "currency": "EUR",
+    "interests": [
+      "history",
+      "food"
+    ],
+    "pace": "moderate",
+    "expected_feasible": true,
+    "reference_total": null,
+    "note": "EUR budget for non-euro country"
+  },
+  "config": "agent",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "awaiting_approval",
+  "error": null,
+  "latency_sec": 140.0,
+  "itinerary": {
+    "days": [
+      {
+        "day": 1,
+        "title": "Historical Heart of Istanbul",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Hagia Sophia",
+            "description": "Explore the magnificent architecture and deep history of Hagia Sophia.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in Sultanahmet",
+            "description": "Enjoy local food in the historic Sultanahmet area.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Topkapı Palace",
+            "description": "Discover the opulent residence of the Ottoman Sultans.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "İstanbul Archaeology Museums",
+            "description": "View extensive collections of artifacts from various civilizations.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Modern Art and Culture in Beyoğlu",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Pera Museum",
+            "description": "Explore rich cultural exhibitions and historic art collections.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in Beyoğlu",
+            "description": "Dine at a restaurant in the bustling Beyoğlu district.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "İstanbul Modern",
+            "description": "Experience contemporary Turkish and international art.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Leisurely Exploration",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Lunch in Istanbul",
+            "description": "Relax and enjoy a final meal featuring local cuisine.",
+            "estimated_cost": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "lines": [
+      {
+        "category": "accommodation",
+        "description": "budget hotel room per night (2 x 50 EUR)",
+        "amount": 100.0,
+        "currency": "EUR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "food",
+        "description": "meals per person per day (6 x 30 EUR)",
+        "amount": 180.0,
+        "currency": "EUR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "transport",
+        "description": "local transport per person per day (6 x 5 EUR)",
+        "amount": 30.0,
+        "currency": "EUR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Hagia Sophia (2 x 25 EUR)",
+        "amount": 50.0,
+        "currency": "EUR",
+        "kind": "sourced",
+        "source": {
+          "title": "Hagia Sophia Tickets: Prices, Rules and Where to Enter",
+          "url": "https://www.utravelturkey.com/turkey-travel-guide/hagia-sophia-tickets-and-visiting-rules/"
+        }
+      },
+      {
+        "category": "activities",
+        "description": "Topkapı Palace (2 x 40 EUR)",
+        "amount": 80.0,
+        "currency": "EUR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "İstanbul Archaeology Museums (2 x 15 EUR)",
+        "amount": 30.0,
+        "currency": "EUR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Pera Museum (2 x 10 EUR)",
+        "amount": 20.0,
+        "currency": "EUR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "İstanbul Modern (2 x 20 EUR)",
+        "amount": 40.0,
+        "currency": "EUR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "buffer",
+        "description": "10% contingency buffer",
+        "amount": 53.0,
+        "currency": "EUR",
+        "kind": "estimate",
+        "source": null
+      }
+    ],
+    "user_budget": 700.0,
+    "currency": "EUR",
+    "warnings": []
+  },
+  "brief": {
+    "summary": "Istanbul is a very large city of fantastic history, culture and beauty. Called Byzantium in ancient times, the city's name was changed to Constantinople in 324 CE when it was rebuilt by the first Christian Roman Emperor, Constantine. Today, it is the most populous city in Europe, forming the financial and cultural center of Turkey, straddling the borders between Asia and Europe.",
+    "best_season": "",
+    "attractions": [
+      "Topkapı Palace",
+      "İstanbul Archaeology Museums",
+      "İstanbul Modern",
+      "Pera Museum",
+      "Hagia Sophia"
+    ],
+    "local_tips": [],
+    "safety_notes": [
+      "No safety information found in sources"
+    ],
+    "weather_note": "Current 7-day forecast ranges from min 3.3°C to max 19.6°C with intermittent rain.",
+    "sources": [
+      {
+        "title": "Istanbul",
+        "url": "https://en.wikivoyage.org/wiki/Istanbul"
+      },
+      {
+        "title": "Open-Meteo Forecast API",
+        "url": "https://open-meteo.com"
+      },
+      {
+        "title": "10 of the Best Museums in İstanbul - Lonely Planet",
+        "url": "https://www.lonelyplanet.com/articles/best-museums-in-istanbul"
+      },
+      {
+        "title": "THE 10 BEST Museums You'll Want to Visit in Istanbul (Updated ...",
+        "url": "https://www.tripadvisor.com/Attractions-g293974-Activities-c49-Istanbul.html"
+      },
+      {
+        "title": "THE 15 BEST Istanbul History Museums (2026) - Tripadvisor",
+        "url": "https://www.tripadvisor.com/Attractions-g293974-Activities-c49-t30-Istanbul.html"
+      },
+      {
+        "title": "History museums in Istanbul: All 27 museums to visit ...",
+        "url": "https://whichmuseum.com/place/istanbul-10446/history"
+      },
+      {
+        "title": "30 Best Museums in Istanbul (2026 Update)",
+        "url": "https://istanbulclues.com/istanbul-best-museums/"
+      },
+      {
+        "title": "THE 10 BEST Restaurants in Istanbul (Updated November 2026)",
+        "url": "https://www.tripadvisor.com/Restaurants-g293974-Istanbul.html"
+      },
+      {
+        "title": "THE 10 BEST Restaurants in Istanbul (Updated November 2026)",
+        "url": "https://www.tripadvisor.com/Restaurants-g293974-oa180-Istanbul.html"
+      },
+      {
+        "title": "THE 10 BEST Restaurants in Istanbul (Updated November 2026)",
+        "url": "https://www.tripadvisor.in/Restaurants-g293974-Istanbul.html"
+      },
+      {
+        "title": "17 Best Restaurants in Istanbul",
+        "url": "https://www.cntraveler.com/story/best-restaurants-in-istanbul"
+      },
+      {
+        "title": "Best Restaurants In Istanbul 2026: Street Food To Fine Dining",
+        "url": "https://exploremoreturkey.com/food-cuisine/the-best-restaurants-in-istanbul-from-street-food-to-fine-dining/"
+      }
+    ]
+  },
+  "notes": [],
+  "metrics": {
+    "completed": true,
+    "days_correct": true,
+    "pace_ok_share": 0.667,
+    "duplicate_activities": 0,
+    "grounded_share": 1.0,
+    "total": 583.0,
+    "within_budget": true,
+    "over_by_pct": 0.0,
+    "over_budget_flagged": null,
+    "budget_behaviour_ok": true,
+    "cost_lines": 8,
+    "sourced_share": 0.125,
+    "downgraded_lines": 0,
+    "reference_error_pct": null
+  }
+}

@@ -1,0 +1,43 @@
+CASE: ladakh_6d_3p_inr   CONFIG: agent   STATUS: awaiting_approval
+Request: Ladakh, 6 days, 3 traveller(s), budget 60000 INR, interests: monasteries, trekking
+
+Day 1: Arrival and Acclimatization in Leh
+   Morning    Arrival in Leh  - Arrive in the mountainous region of Ladakh. Allow at least 2 days for proper acclimatization to the high altitude upon arrival.
+   Afternoon  Spituk Monastery  - Light local exploration near Leh visiting Spituk Monastery, respecting local Buddhist customs by walking clockwise around stupas and mani stones.
+   Evening    Acclimatization Rest  - Rest indoors and wear adequate warm layers as temperatures can drop drastically.
+Day 2: Continued Acclimatization and Local Monasteries
+   Morning    Shey Monastery  - Continue acclimatization with a visit to Shey Monastery, observing local Buddhist traditions.
+   Lunch      Lunch in Shey area  - Lunch in Shey area.
+   Afternoon  Thiksey Monastery  - Explore Thiksey Monastery, renowned for its architectural resemblance to Tibet's Potala Palace.
+   Evening    Stakna Monastery  - Visit Stakna Monastery overlooking the Indus River.
+Day 3: Monasteries South of Leh
+   Morning    Hemis Monastery  - Head out to discover Hemis Monastery, one of the most prominent Buddhist gompas in the region.
+   Lunch      Lunch in Hemis area  - Lunch in Hemis area.
+   Afternoon  Matho Monastery  - Visit Matho Monastery, known for its unique monastic traditions.
+   Evening    Return to Leh  - Return to Leh for dinner and rest with warm layers.
+Day 4: Sham Valley Exploration
+   Morning    Sham Valley Trek  - Embark on a segment of the Sham Valley Trek through picturesque mountain landscapes.
+   Lunch      Lunch on the trail  - Lunch on the trail.
+   Afternoon  Alchi Monastery  - Visit the historic Alchi Monastery, famous for its unique wall paintings.
+   Evening    Likir Monastery  - Explore Likir Monastery and its massive outdoor Buddha statue.
+Day 5: Nubra Valley and Northern Gompas
+   Morning    Diskit Monastery  - Travel north to visit Diskit Monastery, featuring a towering Maitreya Buddha statue facing Shyok River.
+   Lunch      Lunch in Diskit  - Lunch in Diskit.
+   Afternoon  Lamayuru Monastery  - Head towards Lamayuru to explore one of the oldest and most spectacular monasteries in Ladakh.
+   Evening    Evening Warm Rest  - Relax and prepare warm layers for chilly high-altitude evening temperatures.
+Day 6: High Altitude Trekking Experience
+   Morning    Markha Valley Trek  - Experience a day hike along a section of the premier Markha Valley Trek route.
+   Lunch      Lunch in the valley  - Lunch in the valley.
+   Afternoon  Phugtal Monastery  - Visit the dramatic cliff-side Phugtal Monastery if accessible, or reflect on your Himalayan journey.
+   Evening    Departure Preparations  - Pack bags and review Buddhist customs and memories from your Ladakh journey.
+
+BUDGET
+   accommodation    25000.00 INR [estimate] Budget hotel or guesthouse room in Leh per night (10 x 2500 INR) 
+   food              7200.00 INR [sourced] Daily food expenses per person in Ladakh (18 x 400 INR) https://www.ladakhtripplanner.com/guides/leh-ladakh-trip-budget.html
+   transport        14400.00 INR [estimate] Local transport and shared travel per person per day (18 x 800 INR) 
+   activities         120.00 INR [sourced] Thiksey Monastery entry ticket fee (3 x 40 INR) https://discoverwithdheeraj.com/thiksey-monastery-travel-guide-leh-ladakh/
+   activities         150.00 INR [sourced] Hemis Monastery entry ticket fee (3 x 50 INR) https://discoverwithdheeraj.com/hemis-monastery-ladakh-travel-guide/
+   activities          75.00 INR [sourced] Alchi Monastery entry ticket fee (3 x 25 INR) https://chalbanjare.com/leh-ladakh/tourist-attraction/alchi-monastery
+   buffer            4694.50 INR [estimate] 10% contingency buffer 
+   TOTAL 51639.50 vs budget 60000
+NOTE: 'Budget hotel or guesthouse room in Leh per night' was labelled sourced but the price 2500 was not found in the cited page's text, so it is shown as an estimate.

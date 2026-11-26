@@ -1,0 +1,33 @@
+CASE: singapore_4d_5p_sgd   CONFIG: agent   STATUS: awaiting_approval
+Request: Singapore, 4 days, 5 traveller(s), budget 2500 SGD, interests: family, sightseeing
+
+Day 1: Iconic Bay Exploration
+   Morning    Marina Bay Sands  - Start the trip exploring the iconic Marina Bay Sands area.
+   Lunch      Lau Pa Sat  - Try affordable and diverse local dishes at the bustling Lau Pa Sat hawker centre.
+   Afternoon  Singapore Flyer  - Enjoy scenic views of the city from the Singapore Flyer.
+Day 2: Gardens and Nature
+   Morning    Gardens by the Bay  - Explore the magnificent Gardens by the Bay utilizing the clean MRT system.
+   Lunch      Lunch in Marina Bay  - Enjoy lunch near the gardens and indoor domes.
+   Afternoon  Cloud Forest  - Visit the indoor Cloud Forest dome to stay cool during tropical rain showers.
+   Evening    Flower Dome  - Walk through the stunning Flower Dome as evening approaches.
+Day 3: Culture and Botanical Greenery
+   Morning    Chinatown Heritage Centre  - Immerse the family in local heritage and history.
+   Lunch      Maxwell Food Centre  - Sample fantastic local hawker fare at Maxwell Food Centre.
+   Afternoon  Singapore Botanic Gardens  - Stroll through the lush green spaces of the Singapore Botanic Gardens.
+Day 4: Island Fun and Wildlife
+   Morning    Sentosa Island  - Head over to Sentosa Island for family sightseeing.
+   Lunch      Lunch on Sentosa Island  - Grab lunch at one of the family-friendly spots on the island.
+   Afternoon  S.Q. Aquarium  - Discover marine life at the S.Q. Aquarium.
+
+BUDGET
+   accommodation      450.00 SGD [estimate] Hostel accommodation for 3 rooms over 3 nights (9 x 50 SGD) 
+   food               600.00 SGD [estimate] Cheap local meals at hawker centers per person per day (20 x 30 SGD) 
+   transport          300.00 SGD [estimate] Public transport per person per day (20 x 15 SGD) 
+   activities         200.00 SGD [estimate] Singapore Flyer entry ticket (5 x 40 SGD) 
+   activities         265.00 SGD [estimate] Cloud Forest entry ticket (5 x 53 SGD) 
+   activities         265.00 SGD [estimate] Flower Dome entry ticket (5 x 53 SGD) 
+   activities         100.00 SGD [estimate] Chinatown Heritage Centre entry ticket (5 x 20 SGD) 
+   activities         250.00 SGD [estimate] S.E.A. Aquarium entry ticket (5 x 50 SGD) 
+   buffer             243.00 SGD [estimate] 10% contingency buffer 
+   TOTAL 2673.00 vs budget 2500
+NOTE: Could not fit the budget after 3 attempt(s). Cheapest estimate: 2673.0 SGD vs your budget 2500 (about 173.0 over). Consider a higher budget or fewer days.

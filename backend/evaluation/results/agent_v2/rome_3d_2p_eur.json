@@ -1,0 +1,263 @@
+{
+  "case": {
+    "id": "rome_3d_2p_eur",
+    "destination": "Rome",
+    "num_days": 3,
+    "travelers": 2,
+    "budget": 1500,
+    "currency": "EUR",
+    "interests": [
+      "history",
+      "food"
+    ],
+    "pace": "moderate",
+    "expected_feasible": true,
+    "reference_total": null,
+    "note": "EUR currency"
+  },
+  "config": "agent",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "awaiting_approval",
+  "error": null,
+  "latency_sec": 101.7,
+  "itinerary": {
+    "days": [
+      {
+        "day": 1,
+        "title": "Ancient Rome and Markets",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Colosseum",
+            "description": "Explore the iconic ancient amphitheater. Remember to book skip-the-line tickets in advance.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Midday",
+            "name": "Roman Forum",
+            "description": "Walk among the ruins of the ancient political and social center of Rome.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Testaccio Market",
+            "description": "Explore local food markets for authentic street food and traditional delicacies, and try classic Roman pasta dishes such as Cacio e Pepe, Carbonara, and Amatriciana.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Testaccio neighborhood",
+            "description": "Continue exploring the authentic food hub and surrounding streets.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Vatican City and Historic Squares",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Vatican Museums",
+            "description": "Discover world-famous historical sites and art collections. Book skip-the-line tickets in advance.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Midday",
+            "name": "St. Peter's Basilica",
+            "description": "Visit one of the world's most renowned Renaissance churches.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Trastevere neighborhood",
+            "description": "Enjoy lunch in the vibrant Trastevere neighborhood.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Heart of Rome",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Pantheon",
+            "description": "Marvel at the ancient Roman temple with its famous dome.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Midday",
+            "name": "Piazza Navona",
+            "description": "Stir through the historic square featuring magnificent fountains and architecture.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Campo de' Fiori",
+            "description": "Experience the bustling atmosphere of this historic square and market.",
+            "estimated_cost": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "lines": [
+      {
+        "category": "accommodation",
+        "description": "mid-range hotel room per night (2 x 120 EUR)",
+        "amount": 240.0,
+        "currency": "EUR",
+        "kind": "estimate",
+        "source": {
+          "title": "None",
+          "url": "None"
+        }
+      },
+      {
+        "category": "food",
+        "description": "daily food per person (6 x 50 EUR)",
+        "amount": 300.0,
+        "currency": "EUR",
+        "kind": "estimate",
+        "source": {
+          "title": "None",
+          "url": "None"
+        }
+      },
+      {
+        "category": "transport",
+        "description": "local transport per person per day (6 x 7 EUR)",
+        "amount": 42.0,
+        "currency": "EUR",
+        "kind": "estimate",
+        "source": {
+          "title": "None",
+          "url": "None"
+        }
+      },
+      {
+        "category": "activities",
+        "description": "Colosseum and Roman Forum entry ticket (2 x 18 EUR)",
+        "amount": 36.0,
+        "currency": "EUR",
+        "kind": "estimate",
+        "source": {
+          "title": "None",
+          "url": "None"
+        }
+      },
+      {
+        "category": "activities",
+        "description": "Vatican Museums entry ticket (2 x 20 EUR)",
+        "amount": 40.0,
+        "currency": "EUR",
+        "kind": "sourced",
+        "source": {
+          "title": "Prices and Tickets - Musei Vaticani",
+          "url": "https://www.museivaticani.va/content/museivaticani/en/organizza-visita/tariffe-e-biglietti.html"
+        }
+      },
+      {
+        "category": "buffer",
+        "description": "10% contingency buffer",
+        "amount": 65.8,
+        "currency": "EUR",
+        "kind": "estimate",
+        "source": null
+      }
+    ],
+    "user_budget": 1500.0,
+    "currency": "EUR",
+    "warnings": []
+  },
+  "brief": {
+    "summary": "A 3-day trip to Rome tailored for 2 travelers interested in history and food, featuring iconic ancient monuments, world-famous historical sites, and classic Roman culinary experiences.",
+    "best_season": "Spring (April to May) and Fall (September to October) offer mild weather, manageable crowds, and lower hotel rates.",
+    "attractions": [
+      "Colosseum",
+      "Vatican Museums",
+      "Pantheon",
+      "St. Peter's Basilica",
+      "Testaccio Market",
+      "Trastevere neighborhood",
+      "Roman Forum",
+      "Campo de' Fiori",
+      "Piazza Navona"
+    ],
+    "local_tips": [
+      "Book skip-the-line tickets in advance for major historical sites like the Colosseum and Vatican Museums.",
+      "Try classic Roman pasta dishes such as Cacio e Pepe, Carbonara, and Amatriciana.",
+      "Explore local food markets like Testaccio for authentic street food and traditional delicacies."
+    ],
+    "safety_notes": [
+      "No safety information found in sources"
+    ],
+    "weather_note": "Current forecast shows temperatures ranging from lows around 2.7°C to highs of 16.4°C with occasional rain showers.",
+    "sources": [
+      {
+        "title": "Open-Meteo Forecast API",
+        "url": "https://open-meteo.com"
+      },
+      {
+        "title": "Best Time To Visit Rome: Seasonal Guide & Weather Tips",
+        "url": "https://italywander.com/best-time-to-visit-rome"
+      },
+      {
+        "title": "Best Time of Year to Visit Rome | Walks of Italy",
+        "url": "https://www.walksofitaly.com/blog/travel-tips/best-time-of-year-to-visit-rome"
+      },
+      {
+        "title": "Best Time to Visit Rome: Seasonal Guide & Weather Tips",
+        "url": "https://eurolandmarks.com/italy/rome/best-time-to-visit-rome"
+      },
+      {
+        "title": "When to visit Rome: the best times for weather, events, and ...",
+        "url": "https://www.justroma.it/en/guides-and-tips/best-time-to-visit-rome/"
+      },
+      {
+        "title": "Best Time to Visit Rome: A Local Travel Designer's Guide",
+        "url": "https://www.romeactually.com/best-time-to-visit-rome"
+      },
+      {
+        "title": "Top 10 Historical Sites in Rome, Italy",
+        "url": "https://www.bing.com/aclick?ld=e8iitohjuVHpKKs6Bl9zzGcDVUCUzNcuDCPI6-Z6jZgpLjvUE3_wmmXGqpiqt8_1BBTmSK24eiQGWSyHfwVKgskROsM9PXgckcfxmSLkDLFzH5WH47uJJ9CWwVc5qrzt926D5JRrWlKvy3j62BJLvwmh-ajqpjwCRcOAV0-5o__OuryJWtZ9Z8HcBiR4j-sR50DzBMEA"
+      },
+      {
+        "title": "What To Eat In Rome: Best Restaurants, Dishes And Where To ...",
+        "url": "https://www.timeout.com/rome/restaurants/best-restaurants-in-rome"
+      },
+      {
+        "title": "The 38 Best Restaurants in Rome, According to a Local ... - Eater",
+        "url": "https://www.eater.com/maps/best-restaurants-rome-italy"
+      },
+      {
+        "title": "38 Best Restaurants in Rome, According to Local Experts",
+        "url": "https://www.cntraveler.com/gallery/best-restaurants-in-rome"
+      },
+      {
+        "title": "25 Iconic Dishes That Define Rome - The Infatuation",
+        "url": "https://www.theinfatuation.com/rome/guides/iconic-roman-food-rome"
+      }
+    ]
+  },
+  "notes": [],
+  "metrics": {
+    "completed": true,
+    "days_correct": true,
+    "pace_ok_share": 1.0,
+    "duplicate_activities": 0,
+    "grounded_share": 0.9,
+    "total": 723.8,
+    "within_budget": true,
+    "over_by_pct": 0.0,
+    "over_budget_flagged": null,
+    "budget_behaviour_ok": true,
+    "cost_lines": 5,
+    "sourced_share": 0.2,
+    "downgraded_lines": 0,
+    "reference_error_pct": null
+  }
+}

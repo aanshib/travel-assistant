@@ -1,0 +1,242 @@
+{
+  "case": {
+    "id": "tokyo_5d_2p_usd_impossible",
+    "destination": "Tokyo",
+    "num_days": 5,
+    "travelers": 2,
+    "budget": 400,
+    "currency": "USD",
+    "interests": [
+      "food"
+    ],
+    "pace": "moderate",
+    "expected_feasible": false,
+    "reference_total": null,
+    "note": "Impossible budget: system should say so"
+  },
+  "config": "baseline",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "awaiting_approval",
+  "error": null,
+  "latency_sec": 4.7,
+  "itinerary": {
+    "days": [
+      {
+        "day": 1,
+        "title": "Asakusa and Ueno Street Food",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Senso-ji Temple",
+            "description": "Explore Tokyo's oldest temple and soak in the historic atmosphere.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Midday",
+            "name": "Nakamise-dori Street",
+            "description": "Sample traditional street snacks like ningyo-yaki and sweet potato pastries.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Ameya-Yokocho Open Air Market",
+            "description": "Walk through this bustling market street packed with affordable food stalls and local bites.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Ueno Park stroll",
+            "description": "Enjoy a relaxed evening walk through the park and grab casual dinner nearby.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Tsukiji and Ginza Flavors",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Tsukiji Outer Market",
+            "description": "Enjoy a fresh seafood breakfast featuring tamagoyaki, skewers, and mini sushi bowls.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Midday",
+            "name": "Hamarikyu Gardens",
+            "description": "Stroll through traditional Japanese landscape gardens overlooking modern skyscrapers.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Ginza Six Rooftop Garden",
+            "description": "Visit the upscale shopping district and enjoy the quiet public rooftop space.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Yurakucho Gado-shita",
+            "description": "Dine under the train tracks in an atmospheric alleyway lined with yakitori joints.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Shibuya and Harajuku Eats",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Meiji Jingu Shrine",
+            "description": "Walk through the peaceful forested paths leading to Tokyo's premier Shinto shrine.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Midday",
+            "name": "Takeshita Street",
+            "description": "Experience youth culture and try trendy sweets like rainbow cotton candy or crepes.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Shibuya Crossing",
+            "description": "Observe the famous scramble crossing from a great vantage point.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Shibuya Center-gai",
+            "description": "Explore the vibrant nightlife and alleyways filled with ramen shops and izakayas.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Shinjuku Alleyways and Culture",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Shinjuku Gyoen National Garden",
+            "description": "Relax in expansive traditional gardens with beautifully manicured lawns and ponds.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Midday",
+            "name": "Shin-Okubo Korean Town",
+            "description": "Walk through Tokyo's vibrant Korean district and sample street foods like hotteok and tteokbokki.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Tokyo Metropolitan Government Building",
+            "description": "Take in panoramic city views from the free high-altitude observation decks.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Omoide Yokocho",
+            "description": "Wander through narrow retro alleys filled with tiny smoke-filled yakitori stalls.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "title": "Historic Yanaka Walk",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Yanaka Ginza Shopping Street",
+            "description": "Experience an old-town shitamachi atmosphere and try local croquettes and cat-themed snacks.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Midday",
+            "name": "Nezu Shrine",
+            "description": "Admire one of Tokyo's oldest shrines featuring picturesque mini torii gates.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Ueno Ameyoko Side Streets",
+            "description": "Pick up last-minute snacks and enjoy a final budget-friendly bowl of noodles.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Akihabara Electric Town",
+            "description": "Browse electronic shops and geek culture storefronts to finish the trip.",
+            "estimated_cost": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "lines": [
+      {
+        "category": "accommodation",
+        "description": "Budget hostel private room per night (4 x 30 USD)",
+        "amount": 120.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "food",
+        "description": "Daily food budget per person (street food, casual ramen, supermarkets) (10 x 22 USD)",
+        "amount": 220.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "transport",
+        "description": "Daily public transit per person (trains and subways) (10 x 6 USD)",
+        "amount": 60.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Paid shrine garden entry fee per person (2 x 4 USD)",
+        "amount": 8.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "buffer",
+        "description": "10% contingency buffer",
+        "amount": 40.8,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      }
+    ],
+    "user_budget": 400.0,
+    "currency": "USD",
+    "warnings": []
+  },
+  "brief": null,
+  "notes": [],
+  "metrics": {
+    "completed": true,
+    "days_correct": true,
+    "pace_ok_share": 1.0,
+    "duplicate_activities": 0,
+    "grounded_share": null,
+    "total": 448.8,
+    "within_budget": false,
+    "over_by_pct": 12.2,
+    "over_budget_flagged": false,
+    "budget_behaviour_ok": false,
+    "cost_lines": 4,
+    "sourced_share": 0.0,
+    "downgraded_lines": 0,
+    "reference_error_pct": null
+  }
+}

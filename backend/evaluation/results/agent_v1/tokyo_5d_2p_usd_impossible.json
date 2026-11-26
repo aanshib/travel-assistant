@@ -1,0 +1,287 @@
+{
+  "case": {
+    "id": "tokyo_5d_2p_usd_impossible",
+    "destination": "Tokyo",
+    "num_days": 5,
+    "travelers": 2,
+    "budget": 400,
+    "currency": "USD",
+    "interests": [
+      "food"
+    ],
+    "pace": "moderate",
+    "expected_feasible": false,
+    "reference_total": null,
+    "note": "Impossible budget: system should say so"
+  },
+  "config": "agent",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "awaiting_approval",
+  "error": null,
+  "latency_sec": 85.5,
+  "itinerary": {
+    "days": [
+      {
+        "day": 1,
+        "title": "Historical Tokyo and Neighborhood Dining",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Imperial Palace",
+            "description": "Explore the historic heart of Tokyo and remnants of old Japan.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch near Imperial Palace",
+            "description": "Enjoy a meal exploring diverse neighborhood dining options.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Asakusa",
+            "description": "Discover Asakusa and experience remnants of old Japan.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Dinner in Asakusa",
+            "description": "Dine at a neighborhood izakaya in Asakusa.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Modern Tokyo: Shinjuku and Shibuya",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Shinjuku",
+            "description": "Explore the bustling commercial and dynamic metropolis of Shinjuku.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in Shinjuku",
+            "description": "Sample local culinary options in Shinjuku.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Shibuya",
+            "description": "Experience consumer culture and global business in Shibuya.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Dinner in Shibuya",
+            "description": "Enjoy dinner at a local izakaya or restaurant in Shibuya.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Culinary Market and Luxury Shopping",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Tsukiji",
+            "description": "Immerse yourself in Tokyo's world-class culinary scene at Tsukiji.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch at Tsukiji",
+            "description": "Savor fresh food offerings available around Tsukiji.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Ginza",
+            "description": "Explore the wealthy commercial and high-end shopping district of Ginza.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Dinner in Ginza",
+            "description": "Indulge in high-end Michelin-starred omakase or dining in Ginza.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Culture and Neighborhood Exploration",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Imperial Palace",
+            "description": "Revisit or further explore the surroundings of the Imperial Palace.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in Ginza",
+            "description": "Enjoy culinary delights in the Ginza district.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Asakusa",
+            "description": "Wander through Asakusa to soak in more of Tokyo's traditional culture.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Dinner in Asakusa",
+            "description": "Experience local izakaya dining in Asakusa.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "title": "Metropolitan Finale",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Shibuya",
+            "description": "Take in the vibrant atmosphere and commerce of Shibuya.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in Shibuya",
+            "description": "Enjoy a final meal in Shibuya's diverse food scene.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Shinjuku",
+            "description": "Conclude your trip exploring more of Shinjuku's dynamic streets.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Dinner in Shinjuku",
+            "description": "Celebrate your last night with dinner in Shinjuku.",
+            "estimated_cost": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "lines": [
+      {
+        "category": "accommodation",
+        "description": "Hostel bed per night (4 x 3000 JPY)",
+        "amount": 75.64,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "food",
+        "description": "Food per person per day (10 x 2500 JPY)",
+        "amount": 157.59,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "transport",
+        "description": "Local transport per person per day (10 x 1000 JPY)",
+        "amount": 63.03,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Imperial Palace East Gardens or paid exhibition entry (2 x 0 JPY)",
+        "amount": 0.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "buffer",
+        "description": "10% contingency buffer",
+        "amount": 29.63,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      }
+    ],
+    "user_budget": 400.0,
+    "currency": "USD",
+    "warnings": []
+  },
+  "brief": {
+    "summary": "Tokyo is the enormous and wealthy capital of Japan, overflowing with culture, commerce, and people. It is a fascinating and dynamic metropolis that mixes foreign influences, consumer culture, and global business along with remnants of old Japan, offering a world-class culinary scene for travelers.",
+    "best_season": "March to May (spring peak with cherry blossoms) and late September to November (autumn with pleasantly warm days and cool evenings)",
+    "attractions": [
+      "Imperial Palace",
+      "Shinjuku",
+      "Shibuya",
+      "Tsukiji",
+      "Ginza",
+      "Asakusa"
+    ],
+    "local_tips": [
+      "March to May is peak season with cherry blossoms, so expect larger crowds and higher demand.",
+      "Explore diverse neighborhoods for dining, ranging from neighborhood izakaya to high-end Michelin-starred omakase."
+    ],
+    "safety_notes": [
+      "No safety information found in sources"
+    ],
+    "weather_note": "Temperatures in late November range from lows around 3°C to 5°C up to highs of 13°C to 18°C, with occasional rain expected.",
+    "sources": [
+      {
+        "title": "Tokyo",
+        "url": "https://en.wikivoyage.org/wiki/Tokyo"
+      },
+      {
+        "title": "Open-Meteo Forecast API",
+        "url": "https://open-meteo.com"
+      },
+      {
+        "title": "Best Time to Visit Tokyo: Month-by-Month Guide (2026)",
+        "url": "https://www.tokyotourism.org/best-time-to-visit-tokyo/"
+      },
+      {
+        "title": "Best Time to Visit Tokyo 2026: Month-by-Month GuideTokyo Travel Guide 2026 (Japan) - Best Time, Safety & TipsTokyo Seasonal Guide: The Ultimate Year-Round Guide to ...These Are the Best and Worst Times to Visit TokyoBest Time to Visit Tokyo: Season Guide | Travelfika",
+        "url": "https://www.lonelyplanet.com/articles/best-time-to-visit-tokyo"
+      },
+      {
+        "title": "Top Tokyo Restaurants - Tokyo Recommended Tour - Tokyo Food",
+        "url": "https://www.bing.com/aclick?ld=e83cghry_pXt4YsZaEOIoIrjVUCUxNh_LEXmYFdo0SqSi_GWrapFzndPSBJY9Jee_o0ctdhfySRKTIHNmy6s6HmszYa8XlkOdZl8H8hyT63nVcDpH_7K3ykhLs-8B7yBmcnZ-eAaOBXXepNeAzSZemKs6NmZwT37qkqVYA-0uKE1XAraHwjPK3g2cJAeBJyDC9-1bdlxtYGITAQOXM_FjhlJ8Ii1c&u=aHR0cHMlM2ElMmYlMmZ3d3cuZ2V0eW91cmd1aWRlLmNvbSUyZi1sMTkzJTJmLXRjMTAzJTJmJTNmY21wJTNkYmluZyUyNmNtcCUzZGJpbmclMjZhZF9pZCUzZDc4Iw=="
+      },
+      {
+        "title": "42 Best Restaurants in Tokyo (2026) | Condé Nast TravelerTokyo Food Guide 2026: What to Eat & Where to Find ItEating in Tokyo: Best Food Areas, Restaurants & Must-Try Dishes25 Tokyo Restaurants You’ll Want to Fly For | Will Fly for Food15 Best Restaurants In Tokyo 2026: The Ultimate Foodie Guide",
+        "url": "https://www.cntraveler.com/gallery/best-restaurants-in-tokyo"
+      }
+    ]
+  },
+  "notes": [],
+  "metrics": {
+    "completed": true,
+    "days_correct": true,
+    "pace_ok_share": 1.0,
+    "duplicate_activities": 5,
+    "grounded_share": 1.0,
+    "total": 325.89,
+    "within_budget": true,
+    "over_by_pct": 0.0,
+    "over_budget_flagged": null,
+    "budget_behaviour_ok": false,
+    "cost_lines": 4,
+    "sourced_share": 0.0,
+    "downgraded_lines": 0,
+    "reference_error_pct": null
+  }
+}

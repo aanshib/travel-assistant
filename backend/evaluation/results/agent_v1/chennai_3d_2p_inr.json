@@ -1,0 +1,224 @@
+{
+  "case": {
+    "id": "chennai_3d_2p_inr",
+    "destination": "Chennai",
+    "num_days": 3,
+    "travelers": 2,
+    "budget": 40000,
+    "currency": "INR",
+    "interests": [
+      "food",
+      "temples"
+    ],
+    "pace": "moderate",
+    "expected_feasible": true,
+    "reference_total": null,
+    "note": "Domestic, generous budget; day-trip temptation"
+  },
+  "config": "agent",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "awaiting_approval",
+  "error": null,
+  "latency_sec": 127.3,
+  "itinerary": {
+    "days": [
+      {
+        "day": 1,
+        "title": "Coastal Heritage and Temples",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Mamallapuram",
+            "description": "Explore ancient coastal temples and rock-cut architecture in Mamallapuram along the Coromandel Coast.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in Mamallapuram",
+            "description": "Enjoy local food options available around Mamallapuram.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Vedanthangal",
+            "description": "Visit the surrounding region to explore local nature and wildlife.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Evening Culinary Exploration",
+            "description": "Experience the vibrant culinary scene in the coastal area.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Temple Heritage of Kanchipuram",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Kanchipuram",
+            "description": "Discover the renowned ancient temples known for their rich history and architecture.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in Kanchipuram",
+            "description": "Savor traditional regional dishes near the temple town.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Sriperumbudur",
+            "description": "Explore historic sites and cultural landmarks in Sriperumbudur.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Evening Dining",
+            "description": "Sample local culinary specialties.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Spiritual Journey to Tirupati",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Tirupati",
+            "description": "Take a day excursion to the famous sacred temple town of Tirupati.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in Tirupati",
+            "description": "Enjoy local food and regional delicacies.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Return Journey Exploration",
+            "description": "Spend the afternoon enjoying the scenic and cultural journey back.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Farewell Dinner",
+            "description": "Conclude the trip with a final taste of the vibrant culinary scene.",
+            "estimated_cost": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "lines": [
+      {
+        "category": "accommodation",
+        "description": "Budget hotel room per night in Chennai (2 x 1097 INR)",
+        "amount": 2194.0,
+        "currency": "INR",
+        "kind": "sourced",
+        "source": {
+          "title": "Budget Resorts in Chennai Book 𝘄𝗶𝘁𝗵 ₹𝟬 𝗣𝗔𝗬𝗠𝗘𝗡𝗧Budget Hotels in Chennai 𝘂𝗽𝘁𝗼 𝟱𝟬% 𝗢𝗙𝗙Chennai Average Hostel Prices | Budget Your TripTHE 10 BEST Budget Hotels in Chennai (Madras) 2026 (with Prices)Budget Hotels in Chennai start @ Rs. 446 - MakeMyTripBudget Hotels in Chennai from ₹1097/ night - EaseMyTrip.com",
+          "url": "https://www.makemytrip.com/hotels/p-budget-resorts-in-chennai.html"
+        }
+      },
+      {
+        "category": "food",
+        "description": "Daily food and meals per person (6 x 1373 INR)",
+        "amount": 8238.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "transport",
+        "description": "Local transport price per person per day (6 x 400 INR)",
+        "amount": 2400.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Group of Monuments, Mamallapuram entry ticket (2 x 35 INR)",
+        "amount": 70.0,
+        "currency": "INR",
+        "kind": "sourced",
+        "source": {
+          "title": "Group Of Monuments, Mamallapuram in Chennai. ASI entry tickets from ₹35, QR pass on your phone. Timings, prices, ID rules and how to get there by metro and…",
+          "url": "https://www.tocxi.com/experiences/chennai/group-of-monuments-mamallapuram-tickets"
+        }
+      },
+      {
+        "category": "buffer",
+        "description": "10% contingency buffer",
+        "amount": 1290.2,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      }
+    ],
+    "user_budget": 40000.0,
+    "currency": "INR",
+    "warnings": [
+      "'Daily food and meals per person' was labelled sourced but the number 1373 appears in the cited page but in a different currency than INR, so it is shown as an estimate."
+    ]
+  },
+  "brief": {
+    "summary": "Chennai, formerly known as Madras, is the largest coastal city in southern India and the capital of the state of Tamil Nadu. Located along the Coromandel Coast of the Bay of Bengal, it is known for its rich history, distinct culture, ancient temples, and vibrant culinary scene.",
+    "best_season": "Mid-December through February, once the northeast monsoon has drained away and the sticky heat has eased into warm, dry days in the high twenties Celsius.",
+    "attractions": [
+      "Mamallapuram",
+      "Kanchipuram",
+      "Sriperumbudur",
+      "Tirupati",
+      "Vedanthangal"
+    ],
+    "local_tips": [
+      "The worst of the heat can be avoided by visiting from November to February."
+    ],
+    "safety_notes": [
+      "No safety information found in sources"
+    ],
+    "weather_note": "Current forecast shows temperatures ranging from a high of around 31.7°C to lows of about 23.8°C, with varying chances of rain.",
+    "sources": [
+      {
+        "title": "Chennai",
+        "url": "https://en.wikivoyage.org/wiki/Chennai"
+      },
+      {
+        "title": "Best Time to Visit Chennai - Tour Guide",
+        "url": "https://tour-guide.com/guides/best-time-visit-chennai/"
+      },
+      {
+        "title": "Open-Meteo Forecast API",
+        "url": "https://open-meteo.com"
+      }
+    ]
+  },
+  "notes": [
+    "'Daily food and meals per person' was labelled sourced but the number 1373 appears in the cited page but in a different currency than INR, so it is shown as an estimate."
+  ],
+  "metrics": {
+    "completed": true,
+    "days_correct": true,
+    "pace_ok_share": 1.0,
+    "duplicate_activities": 0,
+    "grounded_share": 0.556,
+    "total": 14192.2,
+    "within_budget": true,
+    "over_by_pct": 0.0,
+    "over_budget_flagged": null,
+    "budget_behaviour_ok": true,
+    "cost_lines": 4,
+    "sourced_share": 0.5,
+    "downgraded_lines": 1,
+    "reference_error_pct": null
+  }
+}

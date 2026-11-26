@@ -1,0 +1,182 @@
+{
+  "case": {
+    "id": "delhi_1d_1p_inr",
+    "destination": "Delhi",
+    "num_days": 1,
+    "travelers": 1,
+    "budget": 3000,
+    "currency": "INR",
+    "interests": [
+      "heritage",
+      "food"
+    ],
+    "pace": "packed",
+    "expected_feasible": null,
+    "reference_total": null,
+    "note": "1-day edge case"
+  },
+  "config": "agent",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "awaiting_approval",
+  "error": null,
+  "latency_sec": 221.2,
+  "itinerary": {
+    "days": [
+      {
+        "day": 1,
+        "title": "Historic Delhi Heritage and Food Tour",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Red Fort",
+            "description": "Begin your packed day exploring the magnificent historic Red Fort, a striking example of Delhi's imperial heritage.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Late Morning",
+            "name": "Jama Masjid",
+            "description": "Visit the majestic Jama Masjid nearby, experiencing the rich history and architecture of the area.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Chandni Chowk",
+            "description": "Explore the narrow alleys of Chandni Chowk for traditional food and heritage sights.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Early Afternoon",
+            "name": "Feroz Shah Kotla",
+            "description": "Continue your heritage tour with a visit to the historic site of Feroz Shah Kotla.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Late Afternoon",
+            "name": "Raj Ghat",
+            "description": "Pay your respects at the peaceful memorial site of Raj Ghat along the Yamuna River.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "National Museum",
+            "description": "Conclude your day with an indoor museum experience exploring a wide array of historic sites and cultural artifacts.",
+            "estimated_cost": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "lines": [
+      {
+        "category": "accommodation",
+        "description": "Budget hotel room for 1 night (1 x 792 INR)",
+        "amount": 792.0,
+        "currency": "INR",
+        "kind": "sourced",
+        "source": {
+          "title": "𝐁𝐮𝐝𝐠𝐞𝐭 𝐇𝐨𝐭𝐞𝐥𝐬 in Delhi start @ Rs. 319 - Budget Hotel...",
+          "url": "https://www.makemytrip.com/hotels/budget-hotels-in-delhi.html"
+        }
+      },
+      {
+        "category": "food",
+        "description": "Food per person per day (1 x 800 INR)",
+        "amount": 800.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "transport",
+        "description": "Local transport per person per day (1 x 300 INR)",
+        "amount": 300.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "National Museum entry fee (1 x 20 INR)",
+        "amount": 20.0,
+        "currency": "INR",
+        "kind": "sourced",
+        "source": {
+          "title": "National Museum, New Delhi",
+          "url": "https://nationalmuseumindia.gov.in/en/plan-your-visit"
+        }
+      },
+      {
+        "category": "buffer",
+        "description": "10% contingency buffer",
+        "amount": 191.2,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      }
+    ],
+    "user_budget": 3000.0,
+    "currency": "INR",
+    "warnings": []
+  },
+  "brief": {
+    "summary": "Delhi, the largest city in northern India, is a thriving melting pot containing New Delhi, the modern capital, and historic imperial capitals. Straddling the holy Yamuna River, Delhi is the center of education, politics, and transport, featuring a striking array of historic sites, shopping, museums, and a rich culinary scene.",
+    "best_season": "October to March, when the weather is cool, dry, and ideal for sightseeing.",
+    "attractions": [
+      "Red Fort",
+      "Jama Masjid",
+      "Chandni Chowk",
+      "Feroz Shah Kotla",
+      "Raj Ghat",
+      "National Museum"
+    ],
+    "local_tips": [
+      "Prepare for chaotic crowds in historic areas like Old Delhi.",
+      "Explore the narrow alleys of Chandni Chowk for traditional food and heritage sights."
+    ],
+    "safety_notes": [
+      "No safety information found in sources"
+    ],
+    "weather_note": "Current forecast indicates temperatures ranging from a low of around 12.2°C to a high of 24.6°C with no rain.",
+    "sources": [
+      {
+        "title": "Delhi",
+        "url": "https://en.wikivoyage.org/wiki/Delhi"
+      },
+      {
+        "title": "Open-Meteo Forecast API",
+        "url": "https://open-meteo.com"
+      },
+      {
+        "title": "Best Time to Visit Delhi: Weather, Festivals, and Travel Guide",
+        "url": "https://www.thedelhitours.com/blog/best-time-to-visit-delhi/"
+      },
+      {
+        "title": "Delhi – Travel guide at Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/Delhi"
+      },
+      {
+        "title": "New Delhi – Travel guide at Wikivoyage",
+        "url": "https://en.wikivoyage.org/wiki/New_Delhi"
+      }
+    ]
+  },
+  "notes": [],
+  "metrics": {
+    "completed": true,
+    "days_correct": true,
+    "pace_ok_share": 1.0,
+    "duplicate_activities": 0,
+    "grounded_share": 1.0,
+    "total": 2103.2,
+    "within_budget": true,
+    "over_by_pct": 0.0,
+    "over_budget_flagged": null,
+    "budget_behaviour_ok": true,
+    "cost_lines": 4,
+    "sourced_share": 0.5,
+    "downgraded_lines": 0,
+    "reference_error_pct": null
+  }
+}

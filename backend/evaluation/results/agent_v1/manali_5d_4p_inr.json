@@ -1,0 +1,303 @@
+{
+  "case": {
+    "id": "manali_5d_4p_inr",
+    "destination": "Manali",
+    "num_days": 5,
+    "travelers": 4,
+    "budget": 50000,
+    "currency": "INR",
+    "interests": [
+      "mountains",
+      "adventure"
+    ],
+    "pace": "moderate",
+    "expected_feasible": null,
+    "reference_total": null,
+    "note": "Hill station, group of 4, borderline"
+  },
+  "config": "agent",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "awaiting_approval",
+  "error": null,
+  "latency_sec": 154.8,
+  "itinerary": {
+    "days": [
+      {
+        "day": 1,
+        "title": "Arrival and Beas River Exploration",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Manali",
+            "description": "Arrive in Manali, check local weather and settle in.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in Manali",
+            "description": "Enjoy lunch around the local area.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Beas River",
+            "description": "Explore the banks of the Beas River, enjoying the Himalayan scenery.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Manali",
+            "description": "Rest and prepare for upcoming adventures.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Trekking towards Beas Kund",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Beas Kund",
+            "description": "Embark on a mountain trek towards the scenic Beas Kund.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch near Beas Kund",
+            "description": "Packed lunch during the mountain trek.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Beas Kund",
+            "description": "Continue exploring the high-altitude glacial lake area.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Manali",
+            "description": "Return to Manali for dinner and rest.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Chandrakhani Pass Adventure",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Chandrakhani Pass",
+            "description": "Start the trek to Chandrakhani Pass for panoramic mountain views.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch on the Trail",
+            "description": "Enjoy a meal amidst the Himalayan landscape.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Chandrakhani Pass",
+            "description": "Take in the stunning views of the surrounding peaks and valleys.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Manali",
+            "description": "Descend back to Manali for an overnight stay.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Rohtang Pass Exploration",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Rohtang Pass",
+            "description": "Check live status of Rohtang Pass and head out for high-altitude mountain views and adventure.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch near Rohtang Pass",
+            "description": "Lunch in the high mountain pass area.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Rohtang Pass",
+            "description": "Experience the snow and rugged terrain of the Himalayas.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Manali",
+            "description": "Return to the city for a relaxing evening.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "title": "Atal Tunnel and Departure",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Atal Tunnel",
+            "description": "Check live status and visit the engineering marvel of Atal Tunnel.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in Manali",
+            "description": "Return to Manali for a final local meal.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Beas River",
+            "description": "One last look at the Beas River before departure.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Manali",
+            "description": "Depart from Manali.",
+            "estimated_cost": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "lines": [
+      {
+        "category": "accommodation",
+        "description": "Budget hotel or hostel private room per room per night (8 x 1000 INR)",
+        "amount": 8000.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "food",
+        "description": "Food per person per day (20 x 500 INR)",
+        "amount": 10000.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "transport",
+        "description": "Local transport per person per day (20 x 400 INR)",
+        "amount": 8000.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Beas River entry/activity (1 x 0 INR)",
+        "amount": 0.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Beas Kund entry/activity (1 x 0 INR)",
+        "amount": 0.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Chandrakhani Pass entry/activity (1 x 0 INR)",
+        "amount": 0.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Rohtang Pass entry/permit fee (1 x 550 INR)",
+        "amount": 550.0,
+        "currency": "INR",
+        "kind": "sourced",
+        "source": {
+          "title": "Manali Taxi Service & Rates 2026 | Rohtang, Solang, Sissu Fares",
+          "url": "https://www.travelhimalayas.in/transportation/taxi-rental/285-manali-local-taxi-rates-season.html"
+        }
+      },
+      {
+        "category": "buffer",
+        "description": "10% contingency buffer",
+        "amount": 2655.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      }
+    ],
+    "user_budget": 50000.0,
+    "currency": "INR",
+    "warnings": [
+      "'Budget hotel or hostel private room per room per night' was labelled sourced but the price 1000 was not found in the cited page's text, so it is shown as an estimate.",
+      "'Food per person per day' was labelled sourced but the price 500 was not found in the cited page's text, so it is shown as an estimate."
+    ]
+  },
+  "brief": {
+    "summary": "Manali is a city of about 11,000 people in Central Himachal Pradesh, located in the Himalayas at a height of 2,050 m (6,398 ft) on the Beas River. It serves as a popular hill station and a major staging point for mountain treks and adventure sports.",
+    "best_season": "Popular with tourists in summer and as a snow-covered destination in winter.",
+    "attractions": [
+      "Beas Kund",
+      "Chandrakhani Pass",
+      "Rohtang Pass",
+      "Atal Tunnel",
+      "Beas River"
+    ],
+    "local_tips": [
+      "Check live status of Rohtang Pass and Atal Tunnel on manali.today."
+    ],
+    "safety_notes": [
+      "No safety information found in sources"
+    ],
+    "weather_note": "The minimum temperature ranges between -15 and -5 °C from October till March, with December, January, and February being the coldest months. For the rest of the year, minimum temperatures range between 15 and 20 °C. Climate is predominantly cold during winters and moderately cool during summers, with yearly temperatures ranging from 4 °C (39 °F) to 26 °C (68 °F).",
+    "sources": [
+      {
+        "title": "Manali",
+        "url": "https://en.wikivoyage.org/wiki/Manali"
+      },
+      {
+        "title": "Open-Meteo Forecast API",
+        "url": "https://open-meteo.com"
+      }
+    ]
+  },
+  "notes": [
+    "'Budget hotel or hostel private room per room per night' was labelled sourced but the price 1000 was not found in the cited page's text, so it is shown as an estimate.",
+    "'Food per person per day' was labelled sourced but the price 500 was not found in the cited page's text, so it is shown as an estimate."
+  ],
+  "metrics": {
+    "completed": true,
+    "days_correct": true,
+    "pace_ok_share": 1.0,
+    "duplicate_activities": 10,
+    "grounded_share": 1.0,
+    "total": 29205.0,
+    "within_budget": true,
+    "over_by_pct": 0.0,
+    "over_budget_flagged": null,
+    "budget_behaviour_ok": true,
+    "cost_lines": 7,
+    "sourced_share": 0.143,
+    "downgraded_lines": 2,
+    "reference_error_pct": null
+  }
+}

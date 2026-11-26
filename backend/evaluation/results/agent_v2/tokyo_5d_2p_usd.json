@@ -1,0 +1,336 @@
+{
+  "case": {
+    "id": "tokyo_5d_2p_usd",
+    "destination": "Tokyo",
+    "num_days": 5,
+    "travelers": 2,
+    "budget": 2500,
+    "currency": "USD",
+    "interests": [
+      "food",
+      "culture"
+    ],
+    "pace": "moderate",
+    "expected_feasible": true,
+    "reference_total": null,
+    "note": "International, comfortable"
+  },
+  "config": "agent",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "awaiting_approval",
+  "error": null,
+  "latency_sec": 68.4,
+  "itinerary": {
+    "days": [
+      {
+        "day": 1,
+        "title": "Historic Asakusa & River Views",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Senso-ji",
+            "description": "Visit Tokyo's ancient Buddhist temple located in Asakusa.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in Asakusa",
+            "description": "Enjoy local food options around the Asakusa area.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Asakusa Shrine",
+            "description": "Explore the Shinto shrine situated right next to Senso-ji.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Tokyo Skytree",
+            "description": "View the city skyline from this massive broadcasting and observation tower.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Ueno Culture & Museums",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Ueno Park",
+            "description": "Stroll through the spacious public park known for its cultural institutions.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in Ueno",
+            "description": "Dine at nearby eateries within the Ueno district.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Tokyo National Museum",
+            "description": "Discover comprehensive collections of art and antiquities from Japan and across Asia.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "National Museum of Western Art",
+            "description": "View Western masterpieces housed in a building designed by Le Corbusier.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Markets, Palaces & Art",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Tsukiji Outer Market",
+            "description": "Explore bustling alleyways filled with fresh food stalls and culinary delights.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch near Tsukiji",
+            "description": "Taste fresh local culinary specialties near the market.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Imperial Palace",
+            "description": "Walk around the primary residence of the Emperor of Japan and its surrounding gardens.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Tokyo Metropolitan Art Museum",
+            "description": "Experience rotating modern and traditional art exhibitions.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Shrines, Gardens & City Skylines",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Meiji Shrine",
+            "description": "Visit the dedicated shrine nestled in a peaceful forested area.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in Shinjuku",
+            "description": "Eat at one of the vibrant dining spots in the Shinjuku district.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Shinjuku Gyoen",
+            "description": "Relax in this expansive national garden blending traditional and Western landscape styles.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Tokyo Tower",
+            "description": "See the illuminated communications and observation tower modeled after the Eiffel Tower.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "title": "Modern History & Contemporary Art",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Edo-Tokyo Museum",
+            "description": "Learn about the rich history of Tokyo from the Edo period to modern times.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch near Museum",
+            "description": "Enjoy a meal close to the museum district.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Yayoi Kusama Museum",
+            "description": "Immerse yourself in the whimsical and visionary contemporary art works of Yayoi Kusama.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Mori Art Museum",
+            "description": "Take in contemporary art exhibitions located high above the city.",
+            "estimated_cost": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "lines": [
+      {
+        "category": "accommodation",
+        "description": "Mid-range hotel in Tokyo per room per night (4 x 15000 JPY)",
+        "amount": 376.59,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "food",
+        "description": "Food and meals per person per day (10 x 6000 JPY)",
+        "amount": 376.59,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "transport",
+        "description": "Local public transport per person per day (10 x 1500 JPY)",
+        "amount": 94.15,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Tokyo Skytree admission (2 x 2100 JPY)",
+        "amount": 26.36,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Tokyo National Museum admission (2 x 1000 JPY)",
+        "amount": 12.55,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "National Museum of Western Art admission (2 x 500 JPY)",
+        "amount": 6.28,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Tokyo Metropolitan Art Museum admission (2 x 1000 JPY)",
+        "amount": 12.55,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Shinjuku Gyoen admission (2 x 500 JPY)",
+        "amount": 6.28,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Tokyo Tower admission (2 x 1200 JPY)",
+        "amount": 15.06,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Yayoi Kusama Museum admission (2 x 1100 JPY)",
+        "amount": 13.81,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Mori Art Museum admission (2 x 2000 JPY)",
+        "amount": 25.11,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "buffer",
+        "description": "10% contingency buffer",
+        "amount": 96.53,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      }
+    ],
+    "user_budget": 2500.0,
+    "currency": "USD",
+    "warnings": []
+  },
+  "brief": {
+    "summary": "Tokyo is the enormous and wealthy capital of Japan, overflowing with culture, commerce, and people. It mixes foreign influences, consumer culture, and global business along with remnants of old Japan, offering world-class food and cultural attractions.",
+    "best_season": "",
+    "attractions": [
+      "Imperial Palace",
+      "Tokyo National Museum",
+      "Edo-Tokyo Museum",
+      "National Museum of Western Art",
+      "Tokyo Metropolitan Art Museum",
+      "Mori Art Museum",
+      "Yayoi Kusama Museum",
+      "Tokyo Tower",
+      "Tokyo Skytree",
+      "Senso-ji",
+      "Meiji Shrine",
+      "Tsukiji Outer Market",
+      "Shinjuku Gyoen",
+      "Ueno Park",
+      "Asakusa Shrine"
+    ],
+    "local_tips": [
+      "No safety information found in sources"
+    ],
+    "safety_notes": [
+      "No safety information found in sources"
+    ],
+    "weather_note": "Current forecast temperatures range from lows around 3.1°C to highs of 16.8°C over the upcoming week.",
+    "sources": [
+      {
+        "title": "Tokyo",
+        "url": "https://en.wikivoyage.org/wiki/Tokyo"
+      },
+      {
+        "title": "Open-Meteo Forecast API",
+        "url": "https://open-meteo.com"
+      }
+    ]
+  },
+  "notes": [],
+  "metrics": {
+    "completed": true,
+    "days_correct": true,
+    "pace_ok_share": 1.0,
+    "duplicate_activities": 0,
+    "grounded_share": 1.0,
+    "total": 1061.86,
+    "within_budget": true,
+    "over_by_pct": 0.0,
+    "over_budget_flagged": null,
+    "budget_behaviour_ok": true,
+    "cost_lines": 11,
+    "sourced_share": 0.0,
+    "downgraded_lines": 0,
+    "reference_error_pct": null
+  }
+}

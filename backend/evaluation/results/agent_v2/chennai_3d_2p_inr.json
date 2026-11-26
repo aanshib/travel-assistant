@@ -1,0 +1,227 @@
+{
+  "case": {
+    "id": "chennai_3d_2p_inr",
+    "destination": "Chennai",
+    "num_days": 3,
+    "travelers": 2,
+    "budget": 40000,
+    "currency": "INR",
+    "interests": [
+      "food",
+      "temples"
+    ],
+    "pace": "moderate",
+    "expected_feasible": true,
+    "reference_total": null,
+    "note": "Domestic, generous budget; day-trip temptation"
+  },
+  "config": "agent",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "awaiting_approval",
+  "error": null,
+  "latency_sec": 92.7,
+  "itinerary": {
+    "days": [
+      {
+        "day": 1,
+        "title": "Historic Temples of Chennai",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Kapaleeshwarar Temple",
+            "description": "Visit the magnificent Kapaleeshwarar Temple during the cooler part of the day; remember to dress modestly covering shoulders and legs.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in Chennai",
+            "description": "Try traditional South Indian dishes like masala dosa and local regional specialties.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Parthasarathy Temple",
+            "description": "Explore the historic Parthasarathy Temple following modest dress guidelines.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Ashtalakshmi Temple",
+            "description": "Experience the coastal Ashtalakshmi Temple during the cooler evening hours.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Excursion to Mamallapuram and Sriperumbudur",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Mamallapuram",
+            "description": "Head out to Mamallapuram to explore its rich history and architectural wonders.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in Mamallapuram",
+            "description": "Enjoy local regional specialties and South Indian cuisine.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Sriperumbudur",
+            "description": "Visit Sriperumbudur to learn more about the region's history.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Vedanthangal",
+            "description": "Take an evening trip to Vedanthangal as weather permits.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Heritage and Cultural Explorations",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Kanchipuram",
+            "description": "Travel to Kanchipuram to discover its magnificent temples and heritage.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in Kanchipuram",
+            "description": "Sample traditional South Indian dishes and regional specialties.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Tirupati",
+            "description": "Visit Tirupati during the cooler part of the day.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Pondicherry ashram",
+            "description": "Conclude the trip with a visit to the Pondicherry ashram.",
+            "estimated_cost": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "lines": [
+      {
+        "category": "accommodation",
+        "description": "Budget hotel per room per night (2 x 989 INR)",
+        "amount": 1978.0,
+        "currency": "INR",
+        "kind": "sourced",
+        "source": {
+          "title": "𝐁𝐮𝐝𝐠𝐞𝐭 𝐇𝐨𝐭𝐞𝐥𝐬 in Chennai start @ Rs. 446 - Budget Hot...Budget Resorts in Chennai Book 𝘄𝗶𝘁𝗵 ₹𝟬 𝗣𝗔𝗬𝗠𝗘𝗡𝗧Chennai Average Hostel Prices | Budget Your TripBudget Hotels in Chennai 𝘂𝗽𝘁𝗼 𝟱𝟬% 𝗢𝗙𝗙THE 10 BEST Budget Hotels in Chennai (Madras) 2026 (with Prices)Budget Hotels in Chennai from ₹989/ night - EaseMyTrip.com",
+          "url": "https://www.makemytrip.com/hotels/budget-hotels-in-chennai.html"
+        }
+      },
+      {
+        "category": "food",
+        "description": "Food per person per day (6 x 500 INR)",
+        "amount": 3000.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "transport",
+        "description": "Local transport per person per day (6 x 400 INR)",
+        "amount": 2400.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Mamallapuram entry fee (2 x 40 INR)",
+        "amount": 80.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "buffer",
+        "description": "10% contingency buffer",
+        "amount": 745.8,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      }
+    ],
+    "user_budget": 40000.0,
+    "currency": "INR",
+    "warnings": []
+  },
+  "brief": {
+    "summary": "Chennai, formerly Madras, is the largest coastal city in southern India and the capital of Tamil Nadu, known for its rich history, distinct South Indian culture, magnificent temples, and iconic cuisine.",
+    "best_season": "Mid-December through February, when the sticky heat has eased and the monsoon has passed.",
+    "attractions": [
+      "Kapaleeshwarar Temple",
+      "Parthasarathy Temple",
+      "Ashtalakshmi Temple",
+      "Mamallapuram",
+      "Kanchipuram",
+      "Sriperumbudur",
+      "Tirupati",
+      "Vedanthangal",
+      "Pondicherry ashram"
+    ],
+    "local_tips": [
+      "Dress modestly when visiting temples, typically covering shoulders and legs.",
+      "Try traditional South Indian dishes like masala dosa and local regional specialties.",
+      "Plan visits during cooler parts of the day to avoid the intense heat and humidity."
+    ],
+    "safety_notes": [
+      "No safety information found in sources"
+    ],
+    "weather_note": "Temperatures range from highs around 28-29°C to lows around 21-25°C with occasional light rain showers during late November and early December.",
+    "sources": [
+      {
+        "title": "Chennai",
+        "url": "https://en.wikivoyage.org/wiki/Chennai"
+      },
+      {
+        "title": "Open-Meteo Forecast API",
+        "url": "https://open-meteo.com"
+      },
+      {
+        "title": "Best Time to Visit Chennai - Tour Guide",
+        "url": "https://tour-guide.com/guides/best-time-visit-chennai/"
+      },
+      {
+        "title": "Famous Temples in Chennai | You Must Visit 2026",
+        "url": "https://traveltriangle.com/blog/famous-temples-in-chennai/"
+      }
+    ]
+  },
+  "notes": [],
+  "metrics": {
+    "completed": true,
+    "days_correct": true,
+    "pace_ok_share": 1.0,
+    "duplicate_activities": 0,
+    "grounded_share": 1.0,
+    "total": 8203.8,
+    "within_budget": true,
+    "over_by_pct": 0.0,
+    "over_budget_flagged": null,
+    "budget_behaviour_ok": true,
+    "cost_lines": 4,
+    "sourced_share": 0.25,
+    "downgraded_lines": 0,
+    "reference_error_pct": null
+  }
+}

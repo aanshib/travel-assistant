@@ -1,0 +1,35 @@
+CASE: ladakh_6d_3p_inr   CONFIG: baseline   STATUS: awaiting_approval
+Request: Ladakh, 6 days, 3 traveller(s), budget 60000 INR, interests: monasteries, trekking
+
+Day 1: Arrival and Acclimatization in Leh
+   Morning    Leh Airport Arrival and Hotel Check-in  - Arrive in Leh, transfer to the hotel, and rest to acclimatize to the high altitude.
+   Afternoon  Leh Local Market  - Take a gentle walk around the local market to stretch your legs and observe daily life.
+   Evening    Shanti Stupa  - Visit the white-domed Buddhist stupa on a hilltop for panoramic sunset views over Leh.
+Day 2: Leh Royal Heritage and Monasteries
+   Morning    Leh Palace  - Explore the ruined 17th-century royal palace offering views of the surrounding landscape.
+   Mid-Day    Sankar Monastery  - Visit this serene monastery located on the outskirts of Leh, featuring a notable collection of miniature statues.
+   Afternoon  Spituk Monastery  - Explore Spituk Gompa, perched on a hill overlooking the Indus Valley, known for its ancient artifacts.
+Day 3: Indus Valley Monasteries and Hike
+   Morning    Thiksey Monastery  - Witness the majestic 12-story monastery complex resembling Potala Palace in Tibet.
+   Late Morning Shey Palace and Monastery  - See the historic summer palace of the kings of Ladakh and its giant copper-gilded Buddha statue.
+   Afternoon  Stok Village Heritage Trek  - Embark on a moderate afternoon hike through Stok village, exploring ruralLadakhi landscapes.
+Day 4: Journey to Sham Valley and Alchi
+   Morning    Drive to Alchi via Magnetic Hill  - Scenic drive along the Srinagar-Leh highway stopping at the optical illusion Magnetic Hill.
+   Mid-Day    Gurudwara Pathar Sahib  - Pay respects at this sacred Sikh shrine nestled in the Himalayan mountains.
+   Afternoon  Alchi Monastery  - Explore the unique 11th-century Alchi monastery complex known for its remarkable Indo-Tibetan paintings.
+Day 5: Sham Valley Trekking and Likir
+   Morning    Likir Monastery  - Visit Likir Gompa, home to a massive 75-foot outdoor Buddha statue and extensive scriptures.
+   Afternoon  Likto to Yangthang Village Trek  - Trek along the scenic pathways connecting traditional Ladakhi villages through arid mountain terrain.
+   Late Afternoon Return Drive to Leh  - Travel back to Leh enjoying the evening mountain views along the Indus river.
+Day 6: Farewell to Ladakh
+   Morning    Hall of Fame Museum  - Visit the museum maintained by the Indian Army commemorating soldiers and local culture.
+   Mid-Day    Final Souvenir Shopping  - Browse local handicraft shops in Leh for prayer wheels, pashmina, and local tea.
+   Afternoon  Departure Transfer  - Transfer to Leh Kushok Bakula Rimpochee Airport for your return flight.
+
+BUDGET
+   accommodation    30000.00 INR [estimate] Standard hotel room in Leh per night (10 x 3000 INR) 
+   food             14400.00 INR [estimate] Daily meals and beverages per person (18 x 800 INR) 
+   transport        16794.00 INR [estimate] Shared cab and local taxi transport per person per day (18 x 933 INR) 
+   activities         300.00 INR [estimate] Monastery entry fees and conservation charges (3 x 100 INR) 
+   buffer            6149.40 INR [estimate] 10% contingency buffer 
+   TOTAL 67643.40 vs budget 60000

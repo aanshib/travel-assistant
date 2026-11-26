@@ -1,0 +1,33 @@
+CASE: bali_7d_2p_usd   CONFIG: agent   STATUS: awaiting_approval
+Request: Bali, 7 days, 2 traveller(s), budget 1500 USD, interests: beaches, culture
+
+Day 1: Seminyak Coastline Relaxation
+   Morning    Seminyak Beach  - Start your relaxed Bali trip with a calm morning walk along the beautiful sandy shores of Seminyak Beach.
+   Lunch      Lunch in Seminyak  - Enjoy a relaxing meal at a local spot near the beach.
+Day 2: Nusa Dua Coastal Day
+   Morning    Nusa Dua Beach  - Spend a peaceful morning relaxing by the pristine waters of Nusa Dua Beach.
+   Lunch      Lunch in Nusa Dua  - Dine near the coast, remembering to negotiate prices respectfully at local markets and shops if you pick up any souvenirs.
+Day 3: Echo Beach Vibes
+   Morning    Echo Beach  - Take in the scenic coastal views and relaxed atmosphere at Echo Beach.
+   Lunch      Lunch near Echo Beach  - Enjoy a leisurely lunch nearby.
+Day 4: Sanur Beach Morning
+   Morning    Sanur Beach  - Stroll along the calm and historic shores of Sanur Beach under mild tropical temperatures.
+   Lunch      Lunch in Sanur  - Relax and enjoy local cuisine in the Sanur area.
+Day 5: Bingin Beach Escape
+   Morning    Bingin Beach  - Discover the unique cliffside charm and relaxing sands of Bingin Beach.
+   Lunch      Lunch near Bingin Beach  - Have a restful meal overlooking the ocean views.
+Day 6: Spiritual Culture at Uluwatu Temple
+   Morning    Uluwatu Temple  - Experience Bali's vibrant spiritual culture by visiting the iconic Uluwatu Temple. Dress modestly and wear a sarong and sash when visiting sacred temples.
+   Lunch      Lunch near Uluwatu  - Dine close to the temple area while respecting local customs and religious ceremonies observed throughout the island.
+Day 7: Tanah Lot Heritage
+   Morning    Tanah Lot  - Conclude your trip with a visit to the historic offshore temple of Tanah Lot, taking in the unique Hindu traditions and scenic landscapes.
+   Lunch      Lunch near Tanah Lot  - Enjoy a final relaxed meal near the cultural landmark.
+
+BUDGET
+   accommodation      300.00 USD [estimate] Mid-range hotel or villa room in Bali per room per night (6 x 50 USD) 
+   food               350.00 USD [estimate] Daily food cost per person in Bali (14 x 25 USD) 
+   transport          210.00 USD [estimate] Local transport per person per day in Bali (14 x 15 USD) 
+   activities          10.00 USD [estimate] Uluwatu Temple entry fee (2 x 5 USD) 
+   activities          10.00 USD [estimate] Tanah Lot entry fee (2 x 5 USD) 
+   buffer              88.00 USD [estimate] 10% contingency buffer 
+   TOTAL 968.00 vs budget 1500

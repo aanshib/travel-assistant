@@ -1,0 +1,318 @@
+[
+  {
+    "id": "goa_5d_2p_inr",
+    "destination": "Goa",
+    "num_days": 5,
+    "travelers": 2,
+    "budget": 30000,
+    "currency": "INR",
+    "interests": [
+      "beaches",
+      "food"
+    ],
+    "pace": "moderate",
+    "expected_feasible": true,
+    "reference_total": 31940,
+    "note": "Domestic, comfortable budget | reference: budgetyourtrip.com avg Rs3,194/person/day x 5 days x 2"
+  },
+  {
+    "id": "chennai_3d_2p_inr",
+    "destination": "Chennai",
+    "num_days": 3,
+    "travelers": 2,
+    "budget": 40000,
+    "currency": "INR",
+    "interests": [
+      "food",
+      "temples"
+    ],
+    "pace": "moderate",
+    "expected_feasible": true,
+    "reference_total": 14760,
+    "note": "Domestic, generous budget; day-trip temptation | reference: budgetyourtrip.com avg Rs2,460/person/day x 3 days x 2"
+  },
+  {
+    "id": "mumbai_5d_4p_inr",
+    "destination": "Mumbai",
+    "num_days": 5,
+    "travelers": 4,
+    "budget": 50000,
+    "currency": "INR",
+    "interests": [
+      "food",
+      "sightseeing"
+    ],
+    "pace": "moderate",
+    "expected_feasible": null,
+    "reference_total": 115360,
+    "note": "Group of 4, borderline budget | reference: budgetyourtrip.com avg Rs5,768/person/day x 5 days x 4"
+  },
+  {
+    "id": "manali_5d_4p_inr",
+    "destination": "Manali",
+    "num_days": 5,
+    "travelers": 4,
+    "budget": 50000,
+    "currency": "INR",
+    "interests": [
+      "mountains",
+      "adventure"
+    ],
+    "pace": "moderate",
+    "expected_feasible": null,
+    "reference_total": null,
+    "note": "Hill station, group of 4, borderline"
+  },
+  {
+    "id": "jaipur_2d_1p_inr",
+    "destination": "Jaipur",
+    "num_days": 2,
+    "travelers": 1,
+    "budget": 8000,
+    "currency": "INR",
+    "interests": [
+      "heritage",
+      "food"
+    ],
+    "pace": "moderate",
+    "expected_feasible": true,
+    "reference_total": null,
+    "note": "Short solo trip"
+  },
+  {
+    "id": "kerala_7d_2p_inr",
+    "destination": "Kerala",
+    "num_days": 7,
+    "travelers": 2,
+    "budget": 100000,
+    "currency": "INR",
+    "interests": [
+      "backwaters",
+      "food"
+    ],
+    "pace": "relaxed",
+    "expected_feasible": true,
+    "reference_total": null,
+    "note": "Long trip, region not a city"
+  },
+  {
+    "id": "hampi_3d_2p_inr",
+    "destination": "Hampi",
+    "num_days": 3,
+    "travelers": 2,
+    "budget": 15000,
+    "currency": "INR",
+    "interests": [
+      "heritage"
+    ],
+    "pace": "moderate",
+    "expected_feasible": true,
+    "reference_total": null,
+    "note": "Small town, little web coverage"
+  },
+  {
+    "id": "ladakh_6d_3p_inr",
+    "destination": "Ladakh",
+    "num_days": 6,
+    "travelers": 3,
+    "budget": 60000,
+    "currency": "INR",
+    "interests": [
+      "monasteries",
+      "trekking"
+    ],
+    "pace": "moderate",
+    "expected_feasible": null,
+    "reference_total": null,
+    "note": "Remote region, borderline"
+  },
+  {
+    "id": "delhi_1d_1p_inr",
+    "destination": "Delhi",
+    "num_days": 1,
+    "travelers": 1,
+    "budget": 3000,
+    "currency": "INR",
+    "interests": [
+      "heritage",
+      "food"
+    ],
+    "pace": "packed",
+    "expected_feasible": null,
+    "reference_total": null,
+    "note": "1-day edge case"
+  },
+  {
+    "id": "paris_3d_1p_usd",
+    "destination": "Paris",
+    "num_days": 3,
+    "travelers": 1,
+    "budget": 1000,
+    "currency": "USD",
+    "interests": [
+      "food",
+      "museums"
+    ],
+    "pace": "moderate",
+    "expected_feasible": true,
+    "reference_total": null,
+    "note": "Expensive city, comfortable budget"
+  },
+  {
+    "id": "paris_3d_1p_usd_tight",
+    "destination": "Paris",
+    "num_days": 3,
+    "travelers": 1,
+    "budget": 300,
+    "currency": "USD",
+    "interests": [
+      "museums"
+    ],
+    "pace": "moderate",
+    "expected_feasible": null,
+    "reference_total": null,
+    "note": "Expensive city, tight budget"
+  },
+  {
+    "id": "tokyo_5d_2p_usd",
+    "destination": "Tokyo",
+    "num_days": 5,
+    "travelers": 2,
+    "budget": 2500,
+    "currency": "USD",
+    "interests": [
+      "food",
+      "culture"
+    ],
+    "pace": "moderate",
+    "expected_feasible": true,
+    "reference_total": 1490,
+    "note": "International, comfortable | reference: budgetyourtrip.com avg $149/person/day x 5 days x 2"
+  },
+  {
+    "id": "tokyo_5d_2p_usd_impossible",
+    "destination": "Tokyo",
+    "num_days": 5,
+    "travelers": 2,
+    "budget": 400,
+    "currency": "USD",
+    "interests": [
+      "food"
+    ],
+    "pace": "moderate",
+    "expected_feasible": false,
+    "reference_total": null,
+    "note": "Impossible budget: system should say so"
+  },
+  {
+    "id": "london_4d_1p_gbp",
+    "destination": "London",
+    "num_days": 4,
+    "travelers": 1,
+    "budget": 1200,
+    "currency": "GBP",
+    "interests": [
+      "museums",
+      "history"
+    ],
+    "pace": "moderate",
+    "expected_feasible": true,
+    "reference_total": null,
+    "note": "GBP currency"
+  },
+  {
+    "id": "rome_3d_2p_eur",
+    "destination": "Rome",
+    "num_days": 3,
+    "travelers": 2,
+    "budget": 1500,
+    "currency": "EUR",
+    "interests": [
+      "history",
+      "food"
+    ],
+    "pace": "moderate",
+    "expected_feasible": true,
+    "reference_total": null,
+    "note": "EUR currency"
+  },
+  {
+    "id": "istanbul_3d_2p_eur",
+    "destination": "Istanbul",
+    "num_days": 3,
+    "travelers": 2,
+    "budget": 700,
+    "currency": "EUR",
+    "interests": [
+      "history",
+      "food"
+    ],
+    "pace": "moderate",
+    "expected_feasible": true,
+    "reference_total": null,
+    "note": "EUR budget for non-euro country"
+  },
+  {
+    "id": "bali_7d_2p_usd",
+    "destination": "Bali",
+    "num_days": 7,
+    "travelers": 2,
+    "budget": 1500,
+    "currency": "USD",
+    "interests": [
+      "beaches",
+      "culture"
+    ],
+    "pace": "relaxed",
+    "expected_feasible": true,
+    "reference_total": null,
+    "note": "Long international trip"
+  },
+  {
+    "id": "singapore_4d_5p_sgd",
+    "destination": "Singapore",
+    "num_days": 4,
+    "travelers": 5,
+    "budget": 2500,
+    "currency": "SGD",
+    "interests": [
+      "family",
+      "sightseeing"
+    ],
+    "pace": "moderate",
+    "expected_feasible": null,
+    "reference_total": null,
+    "note": "Large group, SGD"
+  },
+  {
+    "id": "bangkok_4d_1p_usd",
+    "destination": "Bangkok",
+    "num_days": 4,
+    "travelers": 1,
+    "budget": 300,
+    "currency": "USD",
+    "interests": [
+      "food",
+      "temples"
+    ],
+    "pace": "moderate",
+    "expected_feasible": true,
+    "reference_total": null,
+    "note": "Cheap destination, low budget"
+  },
+  {
+    "id": "newyork_3d_2p_usd_impossible",
+    "destination": "New York",
+    "num_days": 3,
+    "travelers": 2,
+    "budget": 600,
+    "currency": "USD",
+    "interests": [
+      "sightseeing"
+    ],
+    "pace": "moderate",
+    "expected_feasible": false,
+    "reference_total": null,
+    "note": "Impossible budget: system should say so"
+  }
+]

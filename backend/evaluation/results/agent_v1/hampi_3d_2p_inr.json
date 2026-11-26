@@ -1,0 +1,261 @@
+{
+  "case": {
+    "id": "hampi_3d_2p_inr",
+    "destination": "Hampi",
+    "num_days": 3,
+    "travelers": 2,
+    "budget": 15000,
+    "currency": "INR",
+    "interests": [
+      "heritage"
+    ],
+    "pace": "moderate",
+    "expected_feasible": true,
+    "reference_total": null,
+    "note": "Small town, little web coverage"
+  },
+  "config": "agent",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "awaiting_approval",
+  "error": null,
+  "latency_sec": 139.0,
+  "itinerary": {
+    "days": [
+      {
+        "day": 1,
+        "title": "Heart of Hampi Heritage",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Virupaksha Temple",
+            "description": "Begin exploring the magnificent UNESCO World Heritage site and experience the historic atmosphere.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in Virupaksha Temple area",
+            "description": "Enjoy a local meal near the temple complex.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Hampi Bazaar",
+            "description": "Walk through the historic market area situated near the temple.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Pan Supaari Street",
+            "description": "Visit the exact location of Pan Supaari Street in Hampi, which has been marked with a board by Archaeological Survey of India (ASI).",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Architectural Wonders of the Empire",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Vittala Temple",
+            "description": "Explore one of the most famous structures known for its exceptional craftsmanship.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch near Vittala Temple area",
+            "description": "Pause for a meal close to the monument grounds.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Stone Chariot",
+            "description": "Admire the iconic stone chariot located within the temple complex.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Royal Enclosures and Monuments",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Lotus Mahal",
+            "description": "Visit the stunning architectural marvel showcasing Indo-Islamic style within the royal center.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in the Royal Enclosure area",
+            "description": "Dine near the royal ruins.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Group of Monuments at Hampi",
+            "description": "Explore the wider collection of incredible ruins and structures that highlight the grandeur of the Vijayanagara Empire.",
+            "estimated_cost": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "lines": [
+      {
+        "category": "accommodation",
+        "description": "price per room per night (2 x 1812 INR)",
+        "amount": 3624.0,
+        "currency": "INR",
+        "kind": "sourced",
+        "source": {
+          "title": "Hotels in Hampi from ₹ 757 - Find Cheap Hotels with momondo",
+          "url": "https://www.momondo.in/hotels/hampi"
+        }
+      },
+      {
+        "category": "food",
+        "description": "price per person per day (6 x 500 INR)",
+        "amount": 3000.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "transport",
+        "description": "local transport price per person per day (6 x 700 INR)",
+        "amount": 4200.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Vittala Temple entry fee (2 x 40 INR)",
+        "amount": 80.0,
+        "currency": "INR",
+        "kind": "sourced",
+        "source": {
+          "title": "Hampi Entry Fee & Timings 2026: Every Monument",
+          "url": "https://hampicabsandtourism.com/guides/hampi-entry-fee-and-timings"
+        }
+      },
+      {
+        "category": "activities",
+        "description": "Lotus Mahal entry fee (2 x 40 INR)",
+        "amount": 80.0,
+        "currency": "INR",
+        "kind": "sourced",
+        "source": {
+          "title": "Hampi Entry Fee & Timings 2026: Every Monument",
+          "url": "https://hampicabsandtourism.com/guides/hampi-entry-fee-and-timings"
+        }
+      },
+      {
+        "category": "buffer",
+        "description": "10% contingency buffer",
+        "amount": 1098.4,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      }
+    ],
+    "user_budget": 15000.0,
+    "currency": "INR",
+    "warnings": [
+      "'local transport price per person per day' was labelled sourced but the price 700 was not found in the cited page's text, so it is shown as an estimate."
+    ]
+  },
+  "brief": {
+    "summary": "Hampi, located in the state of Karnataka, India, is the site of the once-magnificent capital of the Vijayanagara Empire. As a UNESCO World Heritage site, the area is stunning, surrounded by millions of boulders, lush palm, banana, and mango trees, and rice paddies nestled near the river.",
+    "best_season": "October to March",
+    "attractions": [
+      "Pan Supaari Street",
+      "Group of Monuments at Hampi",
+      "Virupaksha Temple",
+      "Vittala Temple",
+      "Lotus Mahal",
+      "Stone Chariot",
+      "Hampi Bazaar"
+    ],
+    "local_tips": [
+      "For first-time visitors, it is highly recommended to hire a guide to help understand the magic and grandeur of Hampi by explaining its history and associated legends.",
+      "Visit the exact location of Pan Supaari Street in Hampi, which has been marked with a board by Archaeological Survey of India (ASI)."
+    ],
+    "safety_notes": [
+      "No safety information found in sources"
+    ],
+    "weather_note": "Weather forecast indicates pleasant temperatures ranging from about 17.7°C to 33.8°C with minimal rainfall.",
+    "sources": [
+      {
+        "title": "Hampi",
+        "url": "https://en.wikivoyage.org/wiki/Hampi"
+      },
+      {
+        "title": "Hampi Travel Guide 2026 - Best Time, Safety & Tips",
+        "url": "https://tripdrafts.com/guides/hampi"
+      },
+      {
+        "title": "Best Time To Visit Hampi > Weather, Temperature & Season",
+        "url": "https://www.holidify.com/places/hampi/best-time-to-visit.html"
+      },
+      {
+        "title": "Best Time to Visit: Weather, Season & Timing Guide",
+        "url": "https://www.noblehousetours.com/best-time-to-visit-hampi-for-amazing-journey/"
+      },
+      {
+        "title": "Best Time to Visit in Hampi | Temperature, Weather & Seasons",
+        "url": "https://www.makemytrip.com/tripideas/hampi/best-time-to-visit"
+      },
+      {
+        "title": "Best Time to Visit Hampi: Month-by-Month Guide (2026-27)",
+        "url": "https://explorekarnataka.in/best-time-to-visit-hampi/"
+      },
+      {
+        "title": "Open-Meteo Forecast API",
+        "url": "https://open-meteo.com"
+      },
+      {
+        "title": "Hampi - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hampi"
+      },
+      {
+        "title": "Hampi – Places to Visit, History & Travel Guide | Karnataka ...",
+        "url": "https://karnatakatourism.org/en/destinations/hampi/"
+      },
+      {
+        "title": "Group of Monuments at Hampi - UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/241"
+      },
+      {
+        "title": "Group of Monuments at Hampi | Ministry of Culture",
+        "url": "https://culture.gov.in/group-monuments-hampi"
+      },
+      {
+        "title": "Top 15 Things to Do in Hampi, India - Hampi Attractions",
+        "url": "https://www.tripadvisor.com/Attractions-g319725-Activities-Hampi_Bellary_District_Karnataka.html"
+      }
+    ]
+  },
+  "notes": [
+    "'local transport price per person per day' was labelled sourced but the price 700 was not found in the cited page's text, so it is shown as an estimate."
+  ],
+  "metrics": {
+    "completed": true,
+    "days_correct": true,
+    "pace_ok_share": 1.0,
+    "duplicate_activities": 0,
+    "grounded_share": 1.0,
+    "total": 12082.4,
+    "within_budget": true,
+    "over_by_pct": 0.0,
+    "over_budget_flagged": null,
+    "budget_behaviour_ok": true,
+    "cost_lines": 5,
+    "sourced_share": 0.6,
+    "downgraded_lines": 1,
+    "reference_error_pct": null
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "case": {
+    "id": "london_4d_1p_gbp",
+    "destination": "London",
+    "num_days": 4,
+    "travelers": 1,
+    "budget": 1200,
+    "currency": "GBP",
+    "interests": [
+      "museums",
+      "history"
+    ],
+    "pace": "moderate",
+    "expected_feasible": true,
+    "reference_total": null,
+    "note": "GBP currency"
+  },
+  "config": "agent",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "awaiting_approval",
+  "error": null,
+  "latency_sec": 110.2,
+  "itinerary": {
+    "days": [
+      {
+        "day": 1,
+        "title": "History and Royal Heritage",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Tower of London",
+            "description": "Explore the historic castle situated on the River Thames with world-class history and royal heritage.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in central districts",
+            "description": "Enjoy lunch near the central districts.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "British Museum",
+            "description": "Discover vast collections of world art and artifacts with free general admission.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Art and Culture",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "National Gallery",
+            "description": "View western European paintings from the 13th to the 19th centuries.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch near central districts",
+            "description": "Have lunch near the gallery area.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Tate Modern",
+            "description": "Explore international modern and contemporary art situated on the River Thames.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Science and Nature",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Natural History Museum",
+            "description": "Examine vast specimens of natural history and dinosaur exhibitions.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in the museum district",
+            "description": "Enjoy a meal near the museum area.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Science Museum",
+            "description": "Explore inspiring science, technology, and engineering exhibits.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Design and Culture",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Victoria and Albert Museum",
+            "description": "Immerse yourself in the world's leading museum of art, design, and performance.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in South Kensington",
+            "description": "Relax and have lunch nearby.",
+            "estimated_cost": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "lines": [
+      {
+        "category": "accommodation",
+        "description": "mid-range hotel room (3 x 120 GBP)",
+        "amount": 360.0,
+        "currency": "GBP",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "food",
+        "description": "Daily food per person (4 x 45 GBP)",
+        "amount": 180.0,
+        "currency": "GBP",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "transport",
+        "description": "Daily local public transport per person (4 x 15 GBP)",
+        "amount": 60.0,
+        "currency": "GBP",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Tower of London adult ticket (1 x 37 GBP)",
+        "amount": 37.0,
+        "currency": "GBP",
+        "kind": "sourced",
+        "source": {
+          "title": "Tickets and prices | Tower of London | Historic Royal Palaces",
+          "url": "https://www.hrp.org.uk/tower-of-london/visit/tickets-and-prices/"
+        }
+      },
+      {
+        "category": "buffer",
+        "description": "10% contingency buffer",
+        "amount": 63.7,
+        "currency": "GBP",
+        "kind": "estimate",
+        "source": null
+      }
+    ],
+    "user_budget": 1200.0,
+    "currency": "GBP",
+    "warnings": []
+  },
+  "brief": {
+    "summary": "London is a vibrant, multicultural megalopolis situated on the River Thames in South-East England, offering visitors a rich blend of global culture, iconic royal heritage, world-class history, and numerous museums.",
+    "best_season": "May, June, and September are ideal times to visit London for pleasant weather and manageable crowds.",
+    "attractions": [
+      "British Museum",
+      "Natural History Museum",
+      "Science Museum",
+      "Victoria and Albert Museum",
+      "National Gallery",
+      "Tate Modern",
+      "Tower of London"
+    ],
+    "local_tips": [
+      "Many of London's top museums offer free general admission, making them accessible for culture and history enthusiasts.",
+      "Utilize public transportation like the Underground to navigate between historical sites and central districts efficiently."
+    ],
+    "safety_notes": [
+      "London is generally safe, but visitors should take sensible precautions such as watching out for pickpockets in crowded tourist areas."
+    ],
+    "weather_note": "Current temperatures range from lows of around 1.2°C to highs of 8.9°C with occasional light rain.",
+    "sources": [
+      {
+        "title": "London",
+        "url": "https://en.wikivoyage.org/wiki/London"
+      },
+      {
+        "title": "Open-Meteo Forecast API",
+        "url": "https://open-meteo.com"
+      },
+      {
+        "title": "Best time to visit London",
+        "url": "https://www.visitlondon.com/things-to-do/visiting-london-for-the-first-time/best-time-to-visit"
+      },
+      {
+        "title": "Staying safe in London",
+        "url": "https://www.visitlondon.com/traveller-information/essential-information/staying-safe-in-london"
+      },
+      {
+        "title": "The Best Time to Visit London (By a Local) - Travel Lemming",
+        "url": "https://travellemming.com/best-time-to-visit-london/"
+      },
+      {
+        "title": "Best Time to Visit London | Month-by-Month Weather Guide",
+        "url": "https://www.weathermonth.com/en/best-time-to-visit/london"
+      },
+      {
+        "title": "Best time to visit London (from a local!): a complete month ...",
+        "url": "https://thattravel.co.uk/best-time-to-visit-london/"
+      },
+      {
+        "title": "The 20 best museums in London 2026 - visitlondon.com",
+        "url": "https://www.visitlondon.com/things-to-do/sightseeing/london-attraction/museum/best-museums-in-london"
+      },
+      {
+        "title": "THE 10 BEST Museums You'll Want to Visit in London (Updated 2026)",
+        "url": "https://www.tripadvisor.com/Attractions-g186338-Activities-c49-London_England.html"
+      },
+      {
+        "title": "25 Best Museums in London for 2026 You Can’t Miss - Time Out28 Best Museums in London for Natural History, Modern Art ...History museums in London: All 122 museums to visit (November ...13 Best Museums in London (2026) - worldmuseumguide.org",
+        "url": "https://www.timeout.com/london/attractions/top-london-museums"
+      },
+      {
+        "title": "28 Best Museums in London for Natural History, Modern Art ...",
+        "url": "https://www.cntraveler.com/gallery/best-museums-london"
+      }
+    ]
+  },
+  "notes": [],
+  "metrics": {
+    "completed": true,
+    "days_correct": true,
+    "pace_ok_share": 0.75,
+    "duplicate_activities": 0,
+    "grounded_share": 1.0,
+    "total": 700.7,
+    "within_budget": true,
+    "over_by_pct": 0.0,
+    "over_budget_flagged": null,
+    "budget_behaviour_ok": true,
+    "cost_lines": 4,
+    "sourced_share": 0.25,
+    "downgraded_lines": 0,
+    "reference_error_pct": null
+  }
+}

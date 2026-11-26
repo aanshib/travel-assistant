@@ -1,4 +1,4 @@
-"""Test the Research Agent alone:  python run_research.py Paris"""
+"""Test the Research Agent alone:  python run_research.py """
 import sys
 from app.schemas.trip import TripRequest
 from app.agents.research import run_research

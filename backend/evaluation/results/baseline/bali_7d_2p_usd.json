@@ -1,0 +1,227 @@
+{
+  "case": {
+    "id": "bali_7d_2p_usd",
+    "destination": "Bali",
+    "num_days": 7,
+    "travelers": 2,
+    "budget": 1500,
+    "currency": "USD",
+    "interests": [
+      "beaches",
+      "culture"
+    ],
+    "pace": "relaxed",
+    "expected_feasible": true,
+    "reference_total": null,
+    "note": "Long international trip"
+  },
+  "config": "baseline",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "awaiting_approval",
+  "error": null,
+  "latency_sec": 13.8,
+  "itinerary": {
+    "days": [
+      {
+        "day": 1,
+        "title": "Arrival and Sunset in Seminyak",
+        "activities": [
+          {
+            "time": "Afternoon",
+            "name": "Seminyak Beach",
+            "description": "Check into your hotel and take a leisurely stroll along the sandy shores of Seminyak Beach to shake off any travel fatigue.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Double Six Beach",
+            "description": "Relax at one of the famous beachside beanbag bars and watch the stunning Bali sunset.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Coastal Temples of South Bali",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Tanah Lot Temple",
+            "description": "Visit the iconic sea temple perched on a rock formation, taking in the cultural significance and ocean views at a relaxed pace.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Canggu Coastal Walk",
+            "description": "Stroll along the bohemian coastline of Canggu, enjoying the relaxed surf culture and ocean breeze.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Journey to Cultural Ubud",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Tegenungan Waterfall",
+            "description": "Drive inland towards Ubud and enjoy the refreshing scenery of this accessible lush jungle waterfall.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Ubud Art Market",
+            "description": "Wander through the vibrant market stalls showcasing local handicrafts, textiles, and art created by Balinese artisans.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Ubud Royal Heritage and Nature",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Ubud Royal Palace",
+            "description": "Explore the historic Puri Saren Agung in the heart of Ubud, admiring the traditional architecture and royal courtyards.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Campuhan Ridge Walk",
+            "description": "Take a tranquil, scenic walk along the grassy ridge overlooking lush valleys and traditional hillside villages.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "title": "Terraced Landscapes of Central Bali",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Tegallalang Rice Terraces",
+            "description": "Admire the breathtaking cascading green rice paddies and learn about the traditional Subak irrigation system.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Pura Tirta Empul",
+            "description": "Experience the sacred Hindu Balinese water temple and observe the holy spring purification pools.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 6,
+        "title": "Southern Peninsula Cliffs",
+        "activities": [
+          {
+            "time": "Afternoon",
+            "name": "Padang Padang Beach",
+            "description": "Head south to relax on a picturesque hidden beach framed by dramatic limestone cliffs and clear turquoise waters.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Uluwatu Temple",
+            "description": "Visit the majestic cliffside temple overlooking the Indian Ocean to experience the serene sunset atmosphere.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 7,
+        "title": "Sanur Seaside Relaxation",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Sanur Beach Boardwalk",
+            "description": "Enjoy a peaceful morning walk along the calm, relaxed eastern coastline of Sanur.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Le Mayeur Museum",
+            "description": "Discover the former home and art collection of the Belgian impressionist painter Adrien-Jean Le Mayeur, immersed in Balinese culture.",
+            "estimated_cost": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "lines": [
+      {
+        "category": "accommodation",
+        "description": "Comfortable hotel room per night (6 x 85 USD)",
+        "amount": 510.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "food",
+        "description": "Daily meals and drinks per person (14 x 25 USD)",
+        "amount": 350.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "transport",
+        "description": "Daily scooter rental and fuel / local transport per person (14 x 15 USD)",
+        "amount": 210.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Entry ticket for Tirta Empul Temple (2 x 3 USD)",
+        "amount": 6.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Entry ticket for Uluwatu Temple (2 x 4 USD)",
+        "amount": 8.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "buffer",
+        "description": "10% contingency buffer",
+        "amount": 108.4,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      }
+    ],
+    "user_budget": 1500.0,
+    "currency": "USD",
+    "warnings": []
+  },
+  "brief": null,
+  "notes": [],
+  "metrics": {
+    "completed": true,
+    "days_correct": true,
+    "pace_ok_share": 1.0,
+    "duplicate_activities": 0,
+    "grounded_share": null,
+    "total": 1192.4,
+    "within_budget": true,
+    "over_by_pct": 0.0,
+    "over_budget_flagged": null,
+    "budget_behaviour_ok": true,
+    "cost_lines": 5,
+    "sourced_share": 0.0,
+    "downgraded_lines": 0,
+    "reference_error_pct": null
+  }
+}

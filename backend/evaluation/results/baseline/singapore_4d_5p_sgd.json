@@ -1,0 +1,189 @@
+{
+  "case": {
+    "id": "singapore_4d_5p_sgd",
+    "destination": "Singapore",
+    "num_days": 4,
+    "travelers": 5,
+    "budget": 2500,
+    "currency": "SGD",
+    "interests": [
+      "family",
+      "sightseeing"
+    ],
+    "pace": "moderate",
+    "expected_feasible": null,
+    "reference_total": null,
+    "note": "Large group, SGD"
+  },
+  "config": "baseline",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "awaiting_approval",
+  "error": null,
+  "latency_sec": 4.4,
+  "itinerary": {
+    "days": [
+      {
+        "day": 1,
+        "title": "Iconic Marina Bay Sightseeing",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Merlion Park",
+            "description": "Start the trip with family photos at Singapore's famous half-lion, half-fish statue overlooking the bay.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "ArtScience Museum",
+            "description": "Explore the family-friendly futuristic interactive digital installations at the lotus-inspired museum.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Spectra Light and Water Show at Marina Bay Sands",
+            "description": "Enjoy the complimentary outdoor light, water, and music show by the bay.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Nature and Gardens by the Bay",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Singapore Botanic Gardens",
+            "description": "Stroll through the UNESCO World Heritage site and visit the National Orchid Garden.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Gardens by the Bay Outdoor Gardens",
+            "description": "Walk around the expansive waterfront gardens and view the majestic Supertrees.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Garden Rhapsody Light Show",
+            "description": "Watch the Supertrees come alive with dazzling lights and music.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Cultural Heritage and Chinatown",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Buddha Tooth Relic Temple and Museum",
+            "description": "Discover the rich cultural heritage and stunning architecture in the heart of Chinatown.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Chinatown Street Market",
+            "description": "Browse local crafts, souvenirs, and traditional snacks with the family.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Clarke Quay Riverside",
+            "description": "Take a relaxing evening stroll along the historic riverside quayside area.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Sentosa Island Leisure",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Palawan Beach Sentosa",
+            "description": "Relax on the family-friendly sandy shores and walk across to the southernmost point of continental Asia.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Sentosa Boardwalk",
+            "description": "Enjoy scenic coastal views while walking across the themed gardens linking Sentosa to the mainland.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Wings of Time",
+            "description": "Conclude the trip with a magical night show featuring water, laser, and fire effects.",
+            "estimated_cost": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "lines": [
+      {
+        "category": "accommodation",
+        "description": "Family room accommodation per night (9 x 150 SGD)",
+        "amount": 1350.0,
+        "currency": "SGD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "food",
+        "description": "Daily food and hawker meals per person (20 x 50 SGD)",
+        "amount": 1000.0,
+        "currency": "SGD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "transport",
+        "description": "MRT and public transport per person per day (20 x 15 SGD)",
+        "amount": 300.0,
+        "currency": "SGD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Paid attractions and entry tickets per person (5 x 30 SGD)",
+        "amount": 150.0,
+        "currency": "SGD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "buffer",
+        "description": "10% contingency buffer",
+        "amount": 280.0,
+        "currency": "SGD",
+        "kind": "estimate",
+        "source": null
+      }
+    ],
+    "user_budget": 2500.0,
+    "currency": "SGD",
+    "warnings": []
+  },
+  "brief": null,
+  "notes": [],
+  "metrics": {
+    "completed": true,
+    "days_correct": true,
+    "pace_ok_share": 1.0,
+    "duplicate_activities": 0,
+    "grounded_share": null,
+    "total": 3080.0,
+    "within_budget": false,
+    "over_by_pct": 23.2,
+    "over_budget_flagged": false,
+    "budget_behaviour_ok": false,
+    "cost_lines": 4,
+    "sourced_share": 0.0,
+    "downgraded_lines": 0,
+    "reference_error_pct": null
+  }
+}

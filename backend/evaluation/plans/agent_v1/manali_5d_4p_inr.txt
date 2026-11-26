@@ -1,0 +1,41 @@
+CASE: manali_5d_4p_inr   CONFIG: agent   STATUS: awaiting_approval
+Request: Manali, 5 days, 4 traveller(s), budget 50000 INR, interests: mountains, adventure
+
+Day 1: Arrival and Beas River Exploration
+   Morning    Manali  - Arrive in Manali, check local weather and settle in.
+   Lunch      Lunch in Manali  - Enjoy lunch around the local area.
+   Afternoon  Beas River  - Explore the banks of the Beas River, enjoying the Himalayan scenery.
+   Evening    Manali  - Rest and prepare for upcoming adventures.
+Day 2: Trekking towards Beas Kund
+   Morning    Beas Kund  - Embark on a mountain trek towards the scenic Beas Kund.
+   Lunch      Lunch near Beas Kund  - Packed lunch during the mountain trek.
+   Afternoon  Beas Kund  - Continue exploring the high-altitude glacial lake area.
+   Evening    Manali  - Return to Manali for dinner and rest.
+Day 3: Chandrakhani Pass Adventure
+   Morning    Chandrakhani Pass  - Start the trek to Chandrakhani Pass for panoramic mountain views.
+   Lunch      Lunch on the Trail  - Enjoy a meal amidst the Himalayan landscape.
+   Afternoon  Chandrakhani Pass  - Take in the stunning views of the surrounding peaks and valleys.
+   Evening    Manali  - Descend back to Manali for an overnight stay.
+Day 4: Rohtang Pass Exploration
+   Morning    Rohtang Pass  - Check live status of Rohtang Pass and head out for high-altitude mountain views and adventure.
+   Lunch      Lunch near Rohtang Pass  - Lunch in the high mountain pass area.
+   Afternoon  Rohtang Pass  - Experience the snow and rugged terrain of the Himalayas.
+   Evening    Manali  - Return to the city for a relaxing evening.
+Day 5: Atal Tunnel and Departure
+   Morning    Atal Tunnel  - Check live status and visit the engineering marvel of Atal Tunnel.
+   Lunch      Lunch in Manali  - Return to Manali for a final local meal.
+   Afternoon  Beas River  - One last look at the Beas River before departure.
+   Evening    Manali  - Depart from Manali.
+
+BUDGET
+   accommodation     8000.00 INR [estimate] Budget hotel or hostel private room per room per night (8 x 1000 INR) 
+   food             10000.00 INR [estimate] Food per person per day (20 x 500 INR) 
+   transport         8000.00 INR [estimate] Local transport per person per day (20 x 400 INR) 
+   activities           0.00 INR [estimate] Beas River entry/activity (1 x 0 INR) 
+   activities           0.00 INR [estimate] Beas Kund entry/activity (1 x 0 INR) 
+   activities           0.00 INR [estimate] Chandrakhani Pass entry/activity (1 x 0 INR) 
+   activities         550.00 INR [sourced] Rohtang Pass entry/permit fee (1 x 550 INR) https://www.travelhimalayas.in/transportation/taxi-rental/285-manali-local-taxi-rates-season.html
+   buffer            2655.00 INR [estimate] 10% contingency buffer 
+   TOTAL 29205.00 vs budget 50000
+NOTE: 'Budget hotel or hostel private room per room per night' was labelled sourced but the price 1000 was not found in the cited page's text, so it is shown as an estimate.
+NOTE: 'Food per person per day' was labelled sourced but the price 500 was not found in the cited page's text, so it is shown as an estimate.

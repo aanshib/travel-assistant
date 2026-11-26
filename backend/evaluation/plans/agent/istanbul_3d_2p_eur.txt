@@ -1,0 +1,26 @@
+CASE: istanbul_3d_2p_eur   CONFIG: agent   STATUS: awaiting_approval
+Request: Istanbul, 3 days, 2 traveller(s), budget 700 EUR, interests: history, food
+
+Day 1: Historical Heart of Istanbul
+   Morning    Hagia Sophia  - Explore the magnificent architecture and deep history of Hagia Sophia.
+   Lunch      Lunch in Sultanahmet  - Enjoy local food in the historic Sultanahmet area.
+   Afternoon  Topkapı Palace  - Discover the opulent residence of the Ottoman Sultans.
+   Evening    İstanbul Archaeology Museums  - View extensive collections of artifacts from various civilizations.
+Day 2: Modern Art and Culture in Beyoğlu
+   Morning    Pera Museum  - Explore rich cultural exhibitions and historic art collections.
+   Lunch      Lunch in Beyoğlu  - Dine at a restaurant in the bustling Beyoğlu district.
+   Afternoon  İstanbul Modern  - Experience contemporary Turkish and international art.
+Day 3: Leisurely Exploration
+   Morning    Lunch in Istanbul  - Relax and enjoy a final meal featuring local cuisine.
+
+BUDGET
+   accommodation      100.00 EUR [estimate] budget hotel room per night (2 x 50 EUR) 
+   food               180.00 EUR [estimate] meals per person per day (6 x 30 EUR) 
+   transport           30.00 EUR [estimate] local transport per person per day (6 x 5 EUR) 
+   activities          50.00 EUR [sourced] Hagia Sophia (2 x 25 EUR) https://www.utravelturkey.com/turkey-travel-guide/hagia-sophia-tickets-and-visiting-rules/
+   activities          80.00 EUR [estimate] Topkapı Palace (2 x 40 EUR) 
+   activities          30.00 EUR [estimate] İstanbul Archaeology Museums (2 x 15 EUR) 
+   activities          20.00 EUR [estimate] Pera Museum (2 x 10 EUR) 
+   activities          40.00 EUR [estimate] İstanbul Modern (2 x 20 EUR) 
+   buffer              53.00 EUR [estimate] 10% contingency buffer 
+   TOTAL 583.00 vs budget 700

@@ -1,0 +1,31 @@
+CASE: mumbai_5d_4p_inr   CONFIG: agent   STATUS: awaiting_approval
+Request: Mumbai, 5 days, 4 traveller(s), budget 50000 INR, interests: food, sightseeing
+
+Day 1: Colaba Heritage and Landmark Exploration
+   Morning    Gateway of India  - Start the day exploring the iconic waterfront landmark of Mumbai.
+   Lunch      Lunch near Colaba  - Enjoy local street food specialties like Vada Pav and Pav Bhaji at popular street stalls or eateries.
+   Afternoon  Taj Mahal Palace Hotel  - Admire the historic and world-famous luxury hotel located right across from the waterfront.
+   Evening    Marine Drive  - Take a moderate trip along the sweeping coastal boulevard.
+Day 2: Museums and Architectural Wonders
+   Morning    Chhatrapati Shivaji Maharaj Vastu Sangrahalaya  - Explore the prominent museum showcasing rich cultural heritage and artifacts.
+   Lunch      Lunch in the museum area  - Try local street food specialties like Vada Pav and Pav Bhaji at nearby eateries.
+   Afternoon  Chhatrapati Shivaji Maharaj Terminus  - View the stunning historic railway station known for its remarkable colonial architecture.
+Day 3: Island Excursion
+   Morning    Elephanta Caves  - Take a boat excursion to explore the rock-cut cave temples located on an island off the coast.
+   Lunch      Lunch near the harbor  - Dine near the ferry point area.
+Day 4: Gardens and Wildlife Sightseeing
+   Morning    Jijamata Udyaan  - Visit the historic botanical garden and zoo for a leisurely morning walk.
+   Lunch      Lunch near Byculla  - Enjoy local street food specialties like Vada Pav and Pav Bhaji at popular street stalls or eateries.
+Day 5: Evening Monument Illumination
+   Evening    Gateway of India  - Visit the monument in the evening when it is lit up.
+
+BUDGET
+   accommodation    16000.00 INR [estimate] Budget hotel room per night (8 x 2000 INR) 
+   food             16000.00 INR [estimate] Daily food per person (20 x 800 INR) 
+   transport         8000.00 INR [estimate] Local transport per person per day (20 x 400 INR) 
+   activities        2000.00 INR [estimate] Taj Mahal Palace Hotel tour/entry (4 x 500 INR) 
+   activities         400.00 INR [estimate] Chhatrapati Shivaji Maharaj Vastu Sangrahalaya entry fee (4 x 100 INR) 
+   activities         160.00 INR [estimate] Elephanta Caves entry fee (4 x 40 INR) 
+   activities         400.00 INR [estimate] Jijamata Udyaan entry fee (4 x 100 INR) 
+   buffer            4296.00 INR [estimate] 10% contingency buffer 
+   TOTAL 47256.00 vs budget 50000

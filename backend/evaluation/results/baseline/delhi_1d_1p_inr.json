@@ -1,0 +1,135 @@
+{
+  "case": {
+    "id": "delhi_1d_1p_inr",
+    "destination": "Delhi",
+    "num_days": 1,
+    "travelers": 1,
+    "budget": 3000,
+    "currency": "INR",
+    "interests": [
+      "heritage",
+      "food"
+    ],
+    "pace": "packed",
+    "expected_feasible": null,
+    "reference_total": null,
+    "note": "1-day edge case"
+  },
+  "config": "baseline",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "awaiting_approval",
+  "error": null,
+  "latency_sec": 5.0,
+  "itinerary": {
+    "days": [
+      {
+        "day": 1,
+        "title": "Old Delhi Heritage & Culinary Blitz",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Red Fort",
+            "description": "Explore the majestic 17th-century Mughal fortress and its stunning historical museums.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Late Morning",
+            "name": "Jama Masjid",
+            "description": "Visit one of India's largest mosques and admire its grand sandstone and marble architecture.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Midday",
+            "name": "Chandni Chowk Street Food Walk",
+            "description": "Sample iconic Old Delhi snacks like parathas, jalebis, and chaat in the bustling historic market.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Early Afternoon",
+            "name": "Fatehpuri Masjid",
+            "description": "Discover the 17th-century mosque located at the western end of the vibrant Chandni Chowk street.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Late Afternoon",
+            "name": "Gurudwara Sis Ganj Sahib",
+            "description": "Experience the peaceful atmosphere and community kitchen of this historic Sikh shrine.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Karim's Restaurant",
+            "description": "Conclude the packed day with a legendary Mughlai dinner near Jama Masjid.",
+            "estimated_cost": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "lines": [
+      {
+        "category": "food",
+        "description": "All-day heritage food tour and meals in Old Delhi (1 x 1500 INR)",
+        "amount": 1500.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "transport",
+        "description": "Metro travel and cycle rickshaw rides in Old Delhi (1 x 500 INR)",
+        "amount": 500.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Red Fort entry ticket (1 x 500 INR)",
+        "amount": 500.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Miscellaneous heritage site donation and camera fees (1 x 500 INR)",
+        "amount": 500.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "buffer",
+        "description": "10% contingency buffer",
+        "amount": 300.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      }
+    ],
+    "user_budget": 3000.0,
+    "currency": "INR",
+    "warnings": []
+  },
+  "brief": null,
+  "notes": [],
+  "metrics": {
+    "completed": true,
+    "days_correct": true,
+    "pace_ok_share": 1.0,
+    "duplicate_activities": 0,
+    "grounded_share": null,
+    "total": 3300.0,
+    "within_budget": false,
+    "over_by_pct": 10.0,
+    "over_budget_flagged": false,
+    "budget_behaviour_ok": false,
+    "cost_lines": 4,
+    "sourced_share": 0.0,
+    "downgraded_lines": 0,
+    "reference_error_pct": null
+  }
+}

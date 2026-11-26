@@ -1,0 +1,268 @@
+{
+  "case": {
+    "id": "kerala_7d_2p_inr",
+    "destination": "Kerala",
+    "num_days": 7,
+    "travelers": 2,
+    "budget": 100000,
+    "currency": "INR",
+    "interests": [
+      "backwaters",
+      "food"
+    ],
+    "pace": "relaxed",
+    "expected_feasible": true,
+    "reference_total": null,
+    "note": "Long trip, region not a city"
+  },
+  "config": "agent",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "awaiting_approval",
+  "error": null,
+  "latency_sec": 73.0,
+  "itinerary": {
+    "days": [
+      {
+        "day": 1,
+        "title": "Arrival and Historical Exploration in Thiruvananthapuram",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Thiruvananthapuram (Trivandrum) historical monuments and temples",
+            "description": "Explore historical monuments and temples in Thiruvananthapuram (Trivandrum).",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Traditional Kerala Sadya feast experiences",
+            "description": "Enjoy a traditional Kerala Sadya feast experience.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Transition and Spice Markets in Kochi",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Kochi Fort and local spice markets",
+            "description": "Visit Kochi Fort and explore local spice markets.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Local coastal seafood dining spots in Kochi and Alleppey",
+            "description": "Dine at local coastal seafood dining spots in Kochi.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Journey to Alleppey Backwaters",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Alappuzha (Alleppey) Backwaters",
+            "description": "Experience the Alappuzha (Alleppey) Backwaters via a booked houseboat cruise.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Local coastal seafood dining spots in Kochi and Alleppey",
+            "description": "Enjoy local coastal seafood dining spots in Alleppey.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Vembanad Lake Exploration",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Vembanad Lake",
+            "description": "Discover the scenic expanses of Vembanad Lake.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "title": "Kumarakom Backwaters Immersion",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Kumarakom Backwaters",
+            "description": "Explore the tranquil Kumarakom Backwaters at a relaxed pace.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 6,
+        "title": "Culinary Tradition and Leisure",
+        "activities": [
+          {
+            "time": "Lunch",
+            "name": "Traditional Kerala Sadya feast experiences",
+            "description": "Try a traditional Sadya meal served on a banana leaf with your hands for an authentic culinary experience.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 7,
+        "title": "Final Relaxation and Departure",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Alappuzha (Alleppey) Backwaters",
+            "description": "Take a final relaxed look at the backwaters and wrap up your trip.",
+            "estimated_cost": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "lines": [
+      {
+        "category": "accommodation",
+        "description": "Mid-range hotel accommodation in Kerala (6 x 2500 INR)",
+        "amount": 15000.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "food",
+        "description": "Daily meals including seafood and Sadya (14 x 800 INR)",
+        "amount": 11200.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "transport",
+        "description": "Local transport and backwater travel (14 x 600 INR)",
+        "amount": 8400.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Historical monuments entry tickets (2 x 250 INR)",
+        "amount": 500.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "buffer",
+        "description": "10% contingency buffer",
+        "amount": 3510.0,
+        "currency": "INR",
+        "kind": "estimate",
+        "source": null
+      }
+    ],
+    "user_budget": 100000.0,
+    "currency": "INR",
+    "warnings": []
+  },
+  "brief": {
+    "summary": "Kerala, known as 'God's Own Country', is a tropical paradise in South India famous for its palm-fringed backwaters, diverse cuisine, rich culture, and pristine landscapes. A 7-day trip for two travelers offers a perfect blend of tranquil houseboat cruises, lush greenery, and exquisite South Indian culinary experiences.",
+    "best_season": "September to May (Winter and post-monsoon seasons offer pleasant and cool weather ideal for sightseeing and backwater cruises).",
+    "attractions": [
+      "Alappuzha (Alleppey) Backwaters",
+      "Kumarakom Backwaters",
+      "Vembanad Lake",
+      "Thiruvananthapuram (Trivandrum) historical monuments and temples",
+      "Kochi Fort and local spice markets",
+      "Traditional Kerala Sadya feast experiences",
+      "Local coastal seafood dining spots in Kochi and Alleppey"
+    ],
+    "local_tips": [
+      "Book houseboats in advance through licensed operators for the backwater cruise.",
+      "Pack breathable cotton clothing along with light layers or a light jacket if visiting hill regions.",
+      "Carry insect repellent, sunscreen, and a basic first-aid kit.",
+      "Try a traditional Sadya meal served on a banana leaf with your hands for an authentic culinary experience."
+    ],
+    "safety_notes": [
+      "Kerala remains a safe destination when travelers follow local weather advisories and choose licensed operators for water activities.",
+      "Exercise caution during monsoon months and avoid restricted areas or unsafe road conditions."
+    ],
+    "weather_note": "Temperatures can vary; consult current forecasts before departure as monsoons bring heavy rainfall while winter months offer cooler and pleasant conditions.",
+    "sources": [
+      {
+        "title": "Kerala",
+        "url": "https://en.wikivoyage.org/wiki/Kerala"
+      },
+      {
+        "title": "Open-Meteo Forecast API",
+        "url": "https://open-meteo.com"
+      },
+      {
+        "title": "20 Things to Know Before Visiting Kerala | Best Time to Visit ...",
+        "url": "https://www.keralatourism.org/faq/20-things-to-know-before-you-visit-kerala"
+      },
+      {
+        "title": "Responsible Travel in Kerala Monsoon: Safety, Eco Tips & Guide",
+        "url": "https://www.paradise-kerala.com/blog/how-to-travel-responsibly-during-keralas-monsoon-season/"
+      },
+      {
+        "title": "Travel Tips to the tourists visiting Kerala | Kerala Tourism",
+        "url": "https://www.keralatourism.org/travel-tips/"
+      },
+      {
+        "title": "Kerala Monsoon Travel Tips: Do’s and Don’ts for 2026 | Indian ...",
+        "url": "https://www.indianholiday.com/blog/kerala-monsoon-travel-tips/"
+      },
+      {
+        "title": "Essential Tips for a Safe Family Trip to Kerala | Paradise ...",
+        "url": "https://www.paradise-kerala.com/blog/essential-tips-for-booking-a-safe-family-trip-to-kerala-in-2025/"
+      },
+      {
+        "title": "Alappuzha Backwater Tour - Top 5 Boat Tours & Cruises",
+        "url": "https://www.bing.com/aclick?ld=e8-STeLR4m-rh4HePxalAT8DVUCUzIZGAOnZXRCbHqaQLIjBcEfP4s97UyyodXXMTw1oEgTGeoCGjH6Ob9buCLIFxkEizNQ21VzJ0pHZ0hAba49iqI34iYabC5Cq7yiOUK_zP8_oRWlUiAAird-CxeTLriIT1bEVt5eYu9gJZ-o55HmrtKrE3FdemALFcgBiD_hnwlatZqatu9HD-kwqILJnJd4W0&u=aHR0cHMlM2F%2FJTJmJmdldHlvdXJndWlkZS5jb20lMjZi..."
+      },
+      {
+        "title": "Kumarakom, the Best Place in the Backwaters of Kerala",
+        "url": "https://www.theglobetrottingdetective.com/kumarakom-kerala-backwaters-india/"
+      },
+      {
+        "title": "Alleppey vs Kumarakom: Which Backwater Stay Is Better ...",
+        "url": "https://www.paradise-kerala.com/blog/alleppey-vs-kumarakom-which-kerala-backwater-destination-should-you-choose/"
+      },
+      {
+        "title": "Kerala Backwaters Guide: Houseboats, Alleppey & Kumarakom",
+        "url": "https://realitytoursandtravel.com/kerala-backwaters-guide/"
+      },
+      {
+        "title": "Kumarakom Backwaters Guide - KeralaInformation.com",
+        "url": "https://www.keralainformation.com/services/kumarakom-backwaters-guide/"
+      }
+    ]
+  },
+  "notes": [],
+  "metrics": {
+    "completed": true,
+    "days_correct": true,
+    "pace_ok_share": 0.429,
+    "duplicate_activities": 3,
+    "grounded_share": 1.0,
+    "total": 38610.0,
+    "within_budget": true,
+    "over_by_pct": 0.0,
+    "over_budget_flagged": null,
+    "budget_behaviour_ok": true,
+    "cost_lines": 4,
+    "sourced_share": 0.0,
+    "downgraded_lines": 0,
+    "reference_error_pct": null
+  }
+}

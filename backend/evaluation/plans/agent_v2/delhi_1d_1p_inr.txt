@@ -1,0 +1,19 @@
+CASE: delhi_1d_1p_inr   CONFIG: agent   STATUS: awaiting_approval
+Request: Delhi, 1 days, 1 traveller(s), budget 3000 INR, interests: heritage, food
+
+Day 1: Delhi Heritage and Food Exploration
+   Morning    Red Fort  - Explore the historic Mughal fortress showcasing rich heritage and architecture.
+   Late Morning Jama Masjid  - Visit one of the largest mosques in India, located in Old Delhi.
+   Lunch      Paranthe Wali Galli  - Savor traditional stuffed flatbreads in the historic lanes of Old Delhi.
+   Afternoon  Humayun's Tomb  - Admire the magnificent garden tomb that inspired the Taj Mahal.
+   Late Afternoon Qutub Minar  - Marvel at the towering 12th-century victory minaret and surrounding complex.
+   Evening    Karim's  - Enjoy an iconic legendary Mughlai dinner experience.
+
+BUDGET
+   food               800.00 INR [estimate] Daily food expenses per person including street food and meals at Karim's and Paranthe Wali Galli (1 x 800 INR) 
+   transport          500.00 INR [estimate] Local transport per person per day for day trip in Delhi (1 x 500 INR) 
+   activities          35.00 INR [sourced] Red Fort entry fee (1 x 35 INR) https://www.delhitoagratour.com/delhi-red-fort-timing-n-tickets.html
+   activities          35.00 INR [sourced] Humayun's Tomb entry fee (1 x 35 INR) https://ticketpricepro.com/humayun-tomb-ticket-price/
+   activities          35.00 INR [sourced] Qutub Minar entry fee (1 x 35 INR) https://ticketpricepro.com/qutub-minar-ticket-price-2026/
+   buffer             140.50 INR [estimate] 10% contingency buffer 
+   TOTAL 1545.50 vs budget 3000

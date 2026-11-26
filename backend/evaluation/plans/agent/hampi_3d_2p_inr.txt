@@ -1,0 +1,26 @@
+CASE: hampi_3d_2p_inr   CONFIG: agent   STATUS: awaiting_approval
+Request: Hampi, 3 days, 2 traveller(s), budget 15000 INR, interests: heritage
+
+Day 1: Heart of Hampi Heritage
+   Morning    Virupaksha Temple  - Begin exploring the magnificent UNESCO World Heritage site and experience the historic atmosphere.
+   Lunch      Lunch in Virupaksha Temple area  - Enjoy a local meal near the temple complex.
+   Afternoon  Hampi Bazaar  - Walk through the historic market area situated near the temple.
+   Evening    Pan Supaari Street  - Visit the exact location of Pan Supaari Street in Hampi, which has been marked with a board by Archaeological Survey of India (ASI).
+Day 2: Architectural Wonders of the Empire
+   Morning    Vittala Temple  - Explore one of the most famous structures known for its exceptional craftsmanship.
+   Lunch      Lunch near Vittala Temple area  - Pause for a meal close to the monument grounds.
+   Afternoon  Stone Chariot  - Admire the iconic stone chariot located within the temple complex.
+Day 3: Royal Enclosures and Monuments
+   Morning    Lotus Mahal  - Visit the stunning architectural marvel showcasing Indo-Islamic style within the royal center.
+   Lunch      Lunch in the Royal Enclosure area  - Dine near the royal ruins.
+   Afternoon  Group of Monuments at Hampi  - Explore the wider collection of incredible ruins and structures that highlight the grandeur of the Vijayanagara Empire.
+
+BUDGET
+   accommodation     3624.00 INR [sourced] price per room per night (2 x 1812 INR) https://www.momondo.in/hotels/hampi
+   food              3000.00 INR [estimate] price per person per day (6 x 500 INR) 
+   transport         4200.00 INR [estimate] local transport price per person per day (6 x 700 INR) 
+   activities          80.00 INR [sourced] Vittala Temple entry fee (2 x 40 INR) https://hampicabsandtourism.com/guides/hampi-entry-fee-and-timings
+   activities          80.00 INR [sourced] Lotus Mahal entry fee (2 x 40 INR) https://hampicabsandtourism.com/guides/hampi-entry-fee-and-timings
+   buffer            1098.40 INR [estimate] 10% contingency buffer 
+   TOTAL 12082.40 vs budget 15000
+NOTE: 'local transport price per person per day' was labelled sourced but the price 700 was not found in the cited page's text, so it is shown as an estimate.

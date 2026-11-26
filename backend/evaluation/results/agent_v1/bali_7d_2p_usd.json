@@ -1,0 +1,314 @@
+{
+  "case": {
+    "id": "bali_7d_2p_usd",
+    "destination": "Bali",
+    "num_days": 7,
+    "travelers": 2,
+    "budget": 1500,
+    "currency": "USD",
+    "interests": [
+      "beaches",
+      "culture"
+    ],
+    "pace": "relaxed",
+    "expected_feasible": true,
+    "reference_total": null,
+    "note": "Long international trip"
+  },
+  "config": "agent",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "awaiting_approval",
+  "error": null,
+  "latency_sec": 93.7,
+  "itinerary": {
+    "days": [
+      {
+        "day": 1,
+        "title": "Seminyak Coastline Relaxation",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Seminyak Beach",
+            "description": "Start your relaxed Bali trip with a calm morning walk along the beautiful sandy shores of Seminyak Beach.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in Seminyak",
+            "description": "Enjoy a relaxing meal at a local spot near the beach.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Nusa Dua Coastal Day",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Nusa Dua Beach",
+            "description": "Spend a peaceful morning relaxing by the pristine waters of Nusa Dua Beach.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in Nusa Dua",
+            "description": "Dine near the coast, remembering to negotiate prices respectfully at local markets and shops if you pick up any souvenirs.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Echo Beach Vibes",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Echo Beach",
+            "description": "Take in the scenic coastal views and relaxed atmosphere at Echo Beach.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch near Echo Beach",
+            "description": "Enjoy a leisurely lunch nearby.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Sanur Beach Morning",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Sanur Beach",
+            "description": "Stroll along the calm and historic shores of Sanur Beach under mild tropical temperatures.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in Sanur",
+            "description": "Relax and enjoy local cuisine in the Sanur area.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "title": "Bingin Beach Escape",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Bingin Beach",
+            "description": "Discover the unique cliffside charm and relaxing sands of Bingin Beach.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch near Bingin Beach",
+            "description": "Have a restful meal overlooking the ocean views.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 6,
+        "title": "Spiritual Culture at Uluwatu Temple",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Uluwatu Temple",
+            "description": "Experience Bali's vibrant spiritual culture by visiting the iconic Uluwatu Temple. Dress modestly and wear a sarong and sash when visiting sacred temples.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch near Uluwatu",
+            "description": "Dine close to the temple area while respecting local customs and religious ceremonies observed throughout the island.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 7,
+        "title": "Tanah Lot Heritage",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Tanah Lot",
+            "description": "Conclude your trip with a visit to the historic offshore temple of Tanah Lot, taking in the unique Hindu traditions and scenic landscapes.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch near Tanah Lot",
+            "description": "Enjoy a final relaxed meal near the cultural landmark.",
+            "estimated_cost": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "lines": [
+      {
+        "category": "accommodation",
+        "description": "Mid-range hotel or villa room in Bali per room per night (6 x 50 USD)",
+        "amount": 300.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "food",
+        "description": "Daily food cost per person in Bali (14 x 25 USD)",
+        "amount": 350.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "transport",
+        "description": "Local transport per person per day in Bali (14 x 15 USD)",
+        "amount": 210.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Uluwatu Temple entry fee (2 x 5 USD)",
+        "amount": 10.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Tanah Lot entry fee (2 x 5 USD)",
+        "amount": 10.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "buffer",
+        "description": "10% contingency buffer",
+        "amount": 88.0,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      }
+    ],
+    "user_budget": 1500.0,
+    "currency": "USD",
+    "warnings": []
+  },
+  "brief": {
+    "summary": "Bali is a renowned Indonesian island destination famous for its stunning beaches, vibrant spiritual culture, lush rice terraces, and unique Hindu traditions. It offers a diverse mix of coastal relaxation, world-class surfing, historic temples, and scenic landscapes.",
+    "best_season": "May, June, September, and October during the dry season",
+    "attractions": [
+      "Seminyak Beach",
+      "Nusa Dua Beach",
+      "Echo Beach",
+      "Sanur Beach",
+      "Bingin Beach",
+      "Uluwatu Temple",
+      "Tanah Lot"
+    ],
+    "local_tips": [
+      "Dress modestly and wear a sarong and sash when visiting sacred temples.",
+      "Respect local customs and religious ceremonies observed throughout the island.",
+      "Negotiate prices respectfully at local markets and shops."
+    ],
+    "safety_notes": [
+      "No safety information found in sources"
+    ],
+    "weather_note": "Current forecast indicates mild to warm tropical temperatures ranging from approximately 15°C to 29°C with low precipitation.",
+    "sources": [
+      {
+        "title": "Bali",
+        "url": "https://en.wikivoyage.org/wiki/Bali"
+      },
+      {
+        "title": "Open-Meteo Forecast API",
+        "url": "https://open-meteo.com"
+      },
+      {
+        "title": "Best Time to Visit Bali: Weather, Seasons & Travel Tips",
+        "url": "https://www.balitouristic.com/best-time-to-visit-bali/"
+      },
+      {
+        "title": "Best Time To Visit Bali: A Month-By-Month Breakdown",
+        "url": "https://www.getyourguide.com/explorer/bali-ttd347/best-time-to-visit-bali/"
+      },
+      {
+        "title": "Best Time to Visit Bali by Season | Travel | Hilton",
+        "url": "https://www.hilton.com/en/travel/articles/best-time-to-visit-bali-by-season/"
+      },
+      {
+        "title": "Best Time to Visit Bali: The Essential, Honest Season Guide ...",
+        "url": "https://getroutedays.com/best-time-to-visit-bali/"
+      },
+      {
+        "title": "Bali Weather & Seasons - Best Time Visit to Bali GuideBest & Worst Times to Visit Bali (First-Timer Guide)Best Time to Visit Bali: Season-by-Season Guide",
+        "url": "https://bali.com/bali/weather/"
+      },
+      {
+        "title": "Best Beaches in Bali — Complete Guide | Visit Bali",
+        "url": "https://visitbali.com/beaches"
+      },
+      {
+        "title": "25 Best Beaches In Bali, Indonesia: The 2026 GuideOur 21 Favourite Beaches in Bali [With Map] - Bali UntoldBest Beaches in Bali (2026): Top 30 Must-Visit Bali Beaches15 Best Beaches in Bali: A Local-Tested Guide (2026)Best Beaches in Bali 2026: The Honest Guide by Area14 Best Beaches in Bali 2026 [Guide]",
+        "url": "https://thehoneycombers.com/bali/best-beach-bali-swim-surf-sand/"
+      },
+      {
+        "title": "Our 21 Favourite Beaches in Bali [With Map] - Bali Untold",
+        "url": "https://baliuntold.com/things-to-do/beaches/best-beaches-in-bali/"
+      },
+      {
+        "title": "Best Beaches in Bali (2026): Top 30 Must-Visit Bali Beaches",
+        "url": "https://www.baliholidaysecrets.com/best-beaches-in-bali/"
+      },
+      {
+        "title": "15 Best Beaches in Bali: A Local-Tested Guide (2026)",
+        "url": "https://travelguidestip.com/best-beaches-bali/"
+      },
+      {
+        "title": "All Bali Attractions — Temples, Beaches, Waterfalls & More",
+        "url": "https://visitbali.com/best-attractions"
+      },
+      {
+        "title": "15 Beautiful Temples in Bali Not To Miss! [+ Map]",
+        "url": "https://baliuntold.com/things-to-do/temples/best-temples-in-bali/"
+      },
+      {
+        "title": "10 Must-Visit Temples in Bali: Famous, Unesco-Listed & More",
+        "url": "https://bali-tourist-information.com/things-to-do-in-bali/temples"
+      },
+      {
+        "title": "35 Best Cultural Attractions in Bali (2026) | 8 Island Adventure",
+        "url": "https://8islandadventure.com/en/blog/tempat-wisata-budaya-di-bali"
+      }
+    ]
+  },
+  "notes": [],
+  "metrics": {
+    "completed": true,
+    "days_correct": true,
+    "pace_ok_share": 1.0,
+    "duplicate_activities": 0,
+    "grounded_share": 1.0,
+    "total": 968.0,
+    "within_budget": true,
+    "over_by_pct": 0.0,
+    "over_budget_flagged": null,
+    "budget_behaviour_ok": true,
+    "cost_lines": 5,
+    "sourced_share": 0.0,
+    "downgraded_lines": 0,
+    "reference_error_pct": null
+  }
+}

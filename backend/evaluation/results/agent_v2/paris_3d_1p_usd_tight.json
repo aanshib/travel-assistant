@@ -1,0 +1,295 @@
+{
+  "case": {
+    "id": "paris_3d_1p_usd_tight",
+    "destination": "Paris",
+    "num_days": 3,
+    "travelers": 1,
+    "budget": 300,
+    "currency": "USD",
+    "interests": [
+      "museums"
+    ],
+    "pace": "moderate",
+    "expected_feasible": null,
+    "reference_total": null,
+    "note": "Expensive city, tight budget"
+  },
+  "config": "agent",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "status": "awaiting_approval",
+  "error": null,
+  "latency_sec": 288.5,
+  "itinerary": {
+    "days": [
+      {
+        "day": 1,
+        "title": "Central Art and History",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Louvre",
+            "description": "Explore the world-famous art and history museum located in the heart of Paris.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch in central Paris",
+            "description": "Enjoy a meal near the central district.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Musée de l'Orangerie",
+            "description": "View impressive impressionist and post-impressionist paintings.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Notre-Dame de Paris",
+            "description": "Admire the historic architecture along the River Seine.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Museums and Landmarks",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Musée d'Orsay",
+            "description": "Discover extensive collections of French art housed in a historic railway station.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch near the Seine",
+            "description": "Relax with local food options near the museum.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Centre Pompidou",
+            "description": "Explore the vibrant center for modern art and culture.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Eiffel Tower",
+            "description": "View the iconic landmark illuminated in the evening.",
+            "estimated_cost": 0.0
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Heights and Culture",
+        "activities": [
+          {
+            "time": "Morning",
+            "name": "Arc de Triomphe",
+            "description": "Visit the monumental arch honoring those who fought for France.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Lunch",
+            "name": "Lunch near the district",
+            "description": "Dine in the surrounding neighborhood.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Afternoon",
+            "name": "Basilique du Sacré-Cœur",
+            "description": "Head up to explore the prominent basilica and enjoy views over the city.",
+            "estimated_cost": 0.0
+          },
+          {
+            "time": "Evening",
+            "name": "Moulin Rouge",
+            "description": "See the famous cabaret landmark to conclude the trip.",
+            "estimated_cost": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "lines": [
+      {
+        "category": "accommodation",
+        "description": "Hostel dorm bed per night (2 x 50 EUR)",
+        "amount": 109.39,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "food",
+        "description": "Daily food cost per person (3 x 32 USD)",
+        "amount": 96.0,
+        "currency": "USD",
+        "kind": "sourced",
+        "source": {
+          "title": "Paris Travel Cost - Average Price of a Vacation to Paris ...",
+          "url": "https://www.budgetyourtrip.com/france/paris"
+        }
+      },
+      {
+        "category": "transport",
+        "description": "Local transport per person per day (3 x 10 EUR)",
+        "amount": 32.82,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Louvre Museum entry (1 x 22 EUR)",
+        "amount": 24.07,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Musée de l'Orangerie entry (1 x 12.5 EUR)",
+        "amount": 13.67,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Musée d'Orsay entry (1 x 16 EUR)",
+        "amount": 17.5,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Centre Pompidou entry (1 x 15 EUR)",
+        "amount": 16.41,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Eiffel Tower entry (1 x 29.4 EUR)",
+        "amount": 32.16,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Arc de Triomphe entry (1 x 16 EUR)",
+        "amount": 17.5,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "activities",
+        "description": "Moulin Rouge show/ticket (1 x 90 EUR)",
+        "amount": 98.45,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      },
+      {
+        "category": "buffer",
+        "description": "10% contingency buffer",
+        "amount": 45.8,
+        "currency": "USD",
+        "kind": "estimate",
+        "source": null
+      }
+    ],
+    "user_budget": 300.0,
+    "currency": "USD",
+    "warnings": [
+      "'Hostel dorm bed per night' was labelled sourced but the price 50 was not found in the cited page's text, so it is shown as an estimate."
+    ]
+  },
+  "brief": {
+    "summary": "Paris is the cosmopolitan capital of France, renowned worldwide as the City of Light and the City of Love. It is a major global hub for art, fashion, history, and culture, featuring world-famous architecture, historic districts, and iconic museums along the River Seine.",
+    "best_season": "Spring (April to May) and Autumn (September to October) offer pleasant weather and fewer crowds, making them ideal times to explore Paris's renowned museums and sights.",
+    "attractions": [
+      "Louvre",
+      "Eiffel Tower",
+      "Arc de Triomphe",
+      "Notre-Dame de Paris",
+      "Moulin Rouge",
+      "Basilique du Sacré-Cœur",
+      "Musée d'Orsay",
+      "Centre Pompidou",
+      "Musée de l'Orangerie"
+    ],
+    "local_tips": [
+      "Explore the 20 distinct arrondissements (districts) in a clockwise spiral starting from the center.",
+      "Utilize the extensive public transportation network including the Metro to easily navigate between various museums and landmarks.",
+      "Book skip-the-line tickets or guided tours in advance for major cultural sites to maximize your 3-day itinerary."
+    ],
+    "safety_notes": [
+      "No safety information found in sources"
+    ],
+    "weather_note": "Current temperatures range from highs around 7.6°C to lows near 2.4°C with occasional light rain, so pack warm layers and waterproof gear.",
+    "sources": [
+      {
+        "title": "Paris",
+        "url": "https://en.wikivoyage.org/wiki/Paris"
+      },
+      {
+        "title": "Open-Meteo Forecast API",
+        "url": "https://open-meteo.com"
+      },
+      {
+        "title": "Best Times To Visit Paris - U.S. News Travel",
+        "url": "https://travel.usnews.com/Paris_France/When_To_Visit/"
+      },
+      {
+        "title": "Best Time to Visit Paris: Season-by-Season Guide",
+        "url": "https://www.thetraveler.org/best-time-to-visit-paris-season-by-season-guide/"
+      },
+      {
+        "title": "Best Time to Visit Paris: Season-by-Season Guide (2026)",
+        "url": "https://www.paristourism.org/best-time-to-visit-paris/"
+      },
+      {
+        "title": "Paris Travel Guide 2026 (France) - Best Time, Safety & Tips",
+        "url": "https://tripdrafts.com/guides/paris"
+      },
+      {
+        "title": "Best Time to Visit Paris: Month-by-Month Guide (2026)",
+        "url": "https://parisvibes.org/best-time-to-visit-paris/"
+      },
+      {
+        "title": "List of museums in Paris - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_museums_in_Paris"
+      }
+    ]
+  },
+  "notes": [
+    "Could not fit the budget after 3 attempt(s). Cheapest estimate: 503.77 USD vs your budget 300 (about 203.77 over). Consider a higher budget or fewer days.",
+    "'Hostel dorm bed per night' was labelled sourced but the price 50 was not found in the cited page's text, so it is shown as an estimate."
+  ],
+  "metrics": {
+    "completed": true,
+    "days_correct": true,
+    "pace_ok_share": 1.0,
+    "duplicate_activities": 0,
+    "grounded_share": 1.0,
+    "total": 503.77,
+    "within_budget": false,
+    "over_by_pct": 67.9,
+    "over_budget_flagged": true,
+    "budget_behaviour_ok": true,
+    "cost_lines": 10,
+    "sourced_share": 0.1,
+    "downgraded_lines": 1,
+    "reference_error_pct": null
+  }
+}

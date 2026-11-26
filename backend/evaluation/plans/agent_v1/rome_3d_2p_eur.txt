@@ -1,0 +1,26 @@
+CASE: rome_3d_2p_eur   CONFIG: agent   STATUS: awaiting_approval
+Request: Rome, 3 days, 2 traveller(s), budget 1500 EUR, interests: history, food
+
+Day 1: Ancient Rome and Traditional Dining
+   Morning    Colosseum  - Explore the iconic ancient amphitheater. Remember to book advanced tickets to avoid long lines.
+   Lunch      SantoPalato  - Enjoy traditional Roman dishes and authentic pasta specialties in a local setting.
+   Afternoon  Palazzo Massimo alle Terme  - Discover fascinating historical artifacts and classical art in this esteemed museum.
+   Evening    Retrobottega  - Savor an exceptional culinary dinner experience featuring innovative local ingredients.
+Day 2: Vatican Treasures and Fine Dining
+   Morning    Vatican Museums  - Marvel at centuries of artistic and historical treasures. Advanced tickets are recommended.
+   Afternoon  Lunch in Vatican area  - Relax and enjoy local cuisine near the Vatican.
+   Evening    Zia Restaurant  - Indulge in a memorable dining experience highlighting modern takes on Roman food.
+Day 3: Historical Exploration and City Walk
+   Morning    Walking through Rome's historic center  - Wear comfortable walking shoes to explore the charming streets, squares, and historical landmarks.
+   Lunch      Lunch in the historic center  - Stop at a traditional trattoria to try classic local dishes.
+   Afternoon  Explore Rome's historic center  - Continue discovering the Eternal City's rich history and vibrant atmosphere.
+
+BUDGET
+   accommodation      300.00 EUR [estimate] Hotel accommodation in Rome (2 x 150 EUR) 
+   food               450.00 EUR [estimate] Daily food expenses per person (6 x 75 EUR) 
+   transport           51.00 EUR [sourced] Local public transport day pass per person (6 x 8.5 EUR) https://tripstorome.com/en/rome-24-hours-ticket
+   activities          36.00 EUR [estimate] Colosseum ticket entry (2 x 18 EUR) 
+   activities          20.00 EUR [estimate] Palazzo Massimo alle Terme entry (2 x 10 EUR) 
+   activities          40.00 EUR [estimate] Vatican Museums ticket entry (2 x 20 EUR) 
+   buffer              89.70 EUR [estimate] 10% contingency buffer 
+   TOTAL 986.70 vs budget 1500
