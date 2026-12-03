@@ -17,3 +17,6 @@ MAX_FLOW_SECONDS = int(os.getenv("MAX_FLOW_SECONDS", "900"))   # stop looping af
 # API / storage
 DB_PATH = os.getenv("DB_PATH", "travel.db")
 MAX_CONCURRENT_PLANS = int(os.getenv("MAX_CONCURRENT_PLANS", "2"))
+# Login / signup
+AUTH_SECRET = os.getenv("AUTH_SECRET", "")          # long random text; auto-created if empty
+TOKEN_DAYS = int(os.getenv("TOKEN_DAYS", "7"))

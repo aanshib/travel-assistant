@@ -2,7 +2,7 @@ from datetime import datetime
 from enum import Enum
 from typing import List, Optional
 
-from pydantic import BaseModel, Field, model_validator
+from pydantic import BaseModel, Field, computed_field, model_validator
 
 
 # ---------- Input ----------
@@ -94,10 +94,12 @@ class Budget(BaseModel):
     currency: str = "USD"
     warnings: List[str] = Field(default_factory=list)  # e.g. relabelled lines
 
+    @computed_field
     @property
     def total(self) -> float:
         return round(sum(line.amount for line in self.lines), 2)
 
+    @computed_field
     @property
     def within_budget(self) -> bool:
         return self.total <= self.user_budget

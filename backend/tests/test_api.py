@@ -26,6 +26,8 @@ def client(tmp_path, monkeypatch):
     monkeypatch.setattr(tf, "run_itinerary", fake_itin)
     monkeypatch.setattr(tf, "run_budget", fake_budget)
     with TestClient(m.app) as c:
+        r = c.post("/auth/signup", json={"name": "Test", "email": "t@example.com", "password": "password123"})
+        c.headers.update({"Authorization": "Bearer " + r.json()["token"]})
         yield c
 
 
