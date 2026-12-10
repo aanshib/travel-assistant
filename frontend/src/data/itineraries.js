@@ -1,0 +1,115 @@
+// Ready-made trips. Each plan is a list of [title, description]. The budget shown on cards is
+// derived from the destination's daily guide (per person, excluding flights).
+
+export const ITINERARY_FILTERS = [
+  { id: "all", label: "All trips" },
+  { id: "popular", label: "Popular" },
+  { id: "international", label: "International" },
+  { id: "domestic", label: "Domestic" },
+  { id: "short", label: "Short trips" },
+  { id: "long", label: "Long holidays" },
+  { id: "adventure", label: "Adventure" },
+  { id: "budget", label: "Budget" },
+  { id: "family", label: "Family" },
+  { id: "solo", label: "Solo" },
+];
+
+export const ITINERARIES = [
+  { slug: "goa-5-days-beaches-and-heritage", title: "Five days in Goa: beaches and heritage", dest: "goa", days: 5, kind: "domestic", tags: ["popular", "family", "short"],
+    blurb: "Split your time between lively North Goa and calm South Goa, with a heritage day in Old Goa and Panaji.",
+    plan: [
+      ["Day 1: Land in the north", "Check in near Candolim or Baga, walk the beach at sunset and have a seafood dinner."],
+      ["Day 2: Forts and flea markets", "Visit Chapora Fort in the morning, then the Anjuna Wednesday flea market or Saturday night market."],
+      ["Day 3: Old Goa and Panaji", "Tour Basilica of Bom Jesus and Se Cathedral, then walk Fontainhas and eat a Goan thali."],
+      ["Day 4: Move south", "Drive to Palolem; swim, kayak and watch dolphins on a morning boat if conditions allow."],
+      ["Day 5: Slow beach day", "Cycle to Patnem and Agonda for a last swim before heading to the airport."],
+    ] },
+  { slug: "rajasthan-7-days-royal-circuit", title: "Seven days on Rajasthan's royal circuit", dest: "rajasthan", days: 7, kind: "domestic", tags: ["popular", "family"],
+    blurb: "Jaipur, Jodhpur, Jaisalmer and Udaipur in a week, with a night in the Thar desert.",
+    plan: [
+      ["Days 1 to 2: Jaipur", "Amber Fort, City Palace and Hawa Mahal, with bazaars and block-printing in the evening."],
+      ["Day 3: Jodhpur", "Mehrangarh Fort at opening time, then a stroll through the blue lanes below."],
+      ["Days 4 to 5: Jaisalmer", "The living fort, haveli visits and an overnight desert camp at Sam."],
+      ["Days 6 to 7: Udaipur", "Lake Pichola by boat, the City Palace and a rooftop dinner overlooking the water."],
+    ] },
+  { slug: "kerala-6-days-backwaters-and-hills", title: "Six days of backwaters and hills in Kerala", dest: "kerala", days: 6, kind: "domestic", tags: ["family", "popular"],
+    blurb: "A relaxed loop from Kochi to Munnar and Alleppey with time to just sit and watch the water.",
+    plan: [
+      ["Day 1: Fort Kochi", "Wander the old quarter and watch the fishing nets at sunset."],
+      ["Days 2 to 3: Munnar", "Tea estates, Eravikulam National Park and misty viewpoints."],
+      ["Days 4 to 5: Alleppey", "Houseboat or canoe through the backwaters with village stops."],
+      ["Day 6: Varkala or Kochi", "Beach café morning before heading home."],
+    ] },
+  { slug: "ladakh-8-days-lakes-and-monasteries", title: "Eight days in Ladakh: lakes and monasteries", dest: "ladakh", days: 8, kind: "domestic", tags: ["adventure", "long"],
+    blurb: "Two days of acclimatisation, then Nubra, Pangong and the monasteries around Leh.",
+    plan: [
+      ["Days 1 to 2: Leh", "Rest, short walks and a visit to Shanti Stupa. Avoid heavy exertion."],
+      ["Days 3 to 4: Nubra Valley", "Cross Khardung La, see dunes at Hunder and visit Diskit Monastery."],
+      ["Days 5 to 6: Pangong Tso", "Drive via Shyok or Chang La, spend a night at the lake."],
+      ["Days 7 to 8: Leh and monasteries", "Thiksey, Hemis and Shey, with a last evening in Leh market."],
+    ] },
+  { slug: "bali-6-days-temples-and-terraces", title: "Six days in Bali: temples and terraces", dest: "bali", days: 6, kind: "international", tags: ["popular"],
+    blurb: "A balance of culture in Ubud and beach time in Uluwatu, with a day trip to Nusa Penida.",
+    plan: [
+      ["Days 1 to 3: Ubud", "Rice terraces, Monkey Forest, cooking class and a Legong dance evening."],
+      ["Day 4: Nusa Penida", "Fast boat for a day trip to Kelingking and Angel's Billabong."],
+      ["Days 5 to 6: Uluwatu", "Clifftop temples, beach clubs and the Kecak performance at sunset."],
+    ] },
+  { slug: "tokyo-5-days-first-visit", title: "Five days in Tokyo for first-timers", dest: "tokyo", days: 5, kind: "international", tags: ["popular"],
+    blurb: "Temples, tech, food and one day trip to Kamakura or Hakone.",
+    plan: [
+      ["Day 1: Asakusa and Ueno", "Senso-ji, Ueno Park and museums, with izakaya dinner."],
+      ["Day 2: Harajuku and Shibuya", "Meiji Shrine, Takeshita Street, Shibuya Crossing at dusk."],
+      ["Day 3: Day trip", "Choose Kamakura's Buddha and beaches or Hakone's hot springs and views."],
+      ["Day 4: Tsukiji and teamLab", "Market breakfast, then immersive art in Toyosu."],
+      ["Day 5: Shinjuku", "Omoide Yokocho for dinner and Golden Gai for a last drink."],
+    ] },
+  { slug: "paris-4-days-classic", title: "Four days in Paris: classics and quiet corners", dest: "paris", days: 4, kind: "international", tags: ["short", "popular"],
+    blurb: "The big sights early in the day and neighbourhood cafés in the afternoon.",
+    plan: [
+      ["Day 1: Île de la Cité", "Notre-Dame area, Sainte-Chapelle and the Latin Quarter."],
+      ["Day 2: Louvre and Tuileries", "Choose three galleries; finish with a walk to Place de la Concorde."],
+      ["Day 3: Montmartre", "Sacré-Cœur, artists' square and a long lunch."],
+      ["Day 4: Versailles", "Palace and gardens by train, back for a Seine-side dinner."],
+    ] },
+  { slug: "switzerland-8-days-alps-and-lakes", title: "Eight days in the Swiss Alps", dest: "switzerland", days: 8, kind: "international", tags: ["family", "long"],
+    blurb: "Scenic trains from Zurich to Lucerne, Interlaken and Zermatt.",
+    plan: [
+      ["Days 1 to 2: Lucerne", "Chapel Bridge, lake steamers and Mount Pilatus."],
+      ["Days 3 to 5: Interlaken and Lauterbrunnen", "Valley walks, Jungfraujoch and Mürren."],
+      ["Days 6 to 7: Zermatt", "Matterhorn views, Gornergrat railway and car-free streets."],
+      ["Day 8: Return", "Take the Glacier or Gotthard panoramic train toward Zurich."],
+    ] },
+  { slug: "new-zealand-10-days-south-island", title: "Ten days around New Zealand's South Island", dest: "new-zealand", days: 10, kind: "international", tags: ["adventure", "long"],
+    blurb: "A campervan loop from Christchurch through Tekapo, Queenstown and Milford Sound.",
+    plan: [
+      ["Days 1 to 2: Christchurch and Tekapo", "Collect the van, drive to Lake Tekapo and stargaze."],
+      ["Days 3 to 4: Aoraki / Mount Cook", "Hooker Valley walk and glacier lake."],
+      ["Days 5 to 7: Queenstown", "Adventure sports, wine tours and a Glenorchy day trip."],
+      ["Days 8 to 9: Fiordland", "Milford Sound cruise and Te Anau glow-worm caves."],
+      ["Day 10: Return", "Fly back from Queenstown."],
+    ] },
+  { slug: "rishikesh-3-days-rapids-and-yoga", title: "Three days in Rishikesh: rapids and yoga", dest: "rishikesh", days: 3, kind: "domestic", tags: ["short", "solo", "adventure", "budget"],
+    blurb: "A quick reset: morning yoga, afternoon rafting and evening aarti.",
+    plan: [
+      ["Day 1: Arrive and unwind", "Riverside walk, Laxman Jhula and Triveni Ghat aarti."],
+      ["Day 2: Rafting day", "Morning yoga then a 16 km rafting stretch from Shivpuri."],
+      ["Day 3: Waterfalls and cafés", "Neer Garh waterfall walk and a slow café lunch."],
+    ] },
+  { slug: "vietnam-9-days-north-to-south", title: "Nine days in Vietnam: Hanoi to Saigon", dest: "vietnam", days: 9, kind: "international", tags: ["budget", "long", "solo"],
+    blurb: "A budget-friendly north-to-south route by train and short flights.",
+    plan: [
+      ["Days 1 to 3: Hanoi and Ha Long Bay", "Old Quarter food walk and a one-night cruise."],
+      ["Days 4 to 6: Hoi An", "Lantern-lit streets, cycling through rice fields and a cooking class."],
+      ["Days 7 to 9: Ho Chi Minh City", "War museums, Cu Chi tunnels and a Mekong Delta day trip."],
+    ] },
+  { slug: "singapore-3-days-family-weekend", title: "A family weekend in Singapore", dest: "singapore", days: 3, kind: "international", tags: ["family", "short"],
+    blurb: "Gardens, zoos and hawker centres on an easy-to-manage three-day plan.",
+    plan: [
+      ["Day 1: Marina Bay", "Gardens by the Bay in the afternoon and the Supertree show at night."],
+      ["Day 2: Sentosa", "Beaches, aquarium and cable car ride."],
+      ["Day 3: Cultural neighbourhoods", "Chinatown, Little India and a hawker lunch before the flight."],
+    ] },
+];
+
+export const itineraryBySlug = Object.fromEntries(ITINERARIES.map((i) => [i.slug, i]));

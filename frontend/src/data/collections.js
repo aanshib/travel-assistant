@@ -1,0 +1,40 @@
+// Curated collections. A collection has either `slugs` or `groups` of destination slugs,
+// optionally with related activity slugs.
+
+export const COLLECTIONS = [
+  { slug: "best-places-to-visit-in-2027", title: "Best places to visit in 2027", dek: "Eight destinations worth planning around.", cover: "new-zealand", size: "large",
+    intro: "Our editors' picks for the year ahead: places that combine great scenery, good value and enough infrastructure to enjoy them without stress.",
+    slugs: ["new-zealand", "iceland", "meghalaya", "peru", "morocco", "kerala", "switzerland", "tokyo"], activities: ["northern-lights-chase", "living-root-bridge-trek"] },
+  { slug: "best-weekend-getaways", title: "Best weekend getaways", dek: "Two or three days, one bag.", cover: "goa", size: "medium",
+    intro: "Short trips that reward you from the moment you arrive, with simple transport and plenty to do in a long weekend.",
+    slugs: ["goa", "rishikesh", "hampi", "varanasi", "bangkok", "singapore"], activities: ["rafting-on-the-ganga", "hampi-by-bicycle", "ganga-aarti-varanasi"] },
+  { slug: "destinations-under-20000", title: "10 destinations under ₹20,000", dek: "Four days, mid-range comfort, flights excluded.", cover: "vietnam", size: "medium", rule: "under20k",
+    intro: "These destinations come in at or under ₹20,000 per person for four mid-range days, excluding flights. Prices come from our editorial daily guides and shift with season.",
+    activities: ["bangkok-street-food-crawl", "south-goa-beach-days", "hampi-by-bicycle"] },
+  { slug: "best-for-solo-travellers", title: "Best destinations for solo travellers", dek: "Easy to get around, easy to meet people.", cover: "hampi", size: "medium",
+    intro: "Places with a good hostel and guesthouse scene, simple transport and safe streets, where it is easy to travel alone without feeling alone.",
+    slugs: ["rishikesh", "hampi", "vietnam", "bangkok", "tokyo", "iceland", "new-zealand", "bali"], activities: ["hampi-by-bicycle", "rafting-on-the-ganga"] },
+  { slug: "romantic-escapes", title: "Romantic escapes", dek: "For anniversaries, honeymoons and long dinners.", cover: "santorini", size: "large",
+    intro: "From caldera sunsets to quiet backwaters, these places are made for slow time together.",
+    slugs: ["santorini", "maldives", "paris", "kerala", "switzerland", "bali", "rajasthan"], activities: ["oia-sunset", "kerala-houseboat-day"] },
+  { slug: "mountains-vs-beaches", title: "Mountains vs beaches", dek: "Pick a side, or do both.", cover: "mountain", size: "medium",
+    intro: "Which kind of holiday are you? Here are our top destinations for each, so you can compare.",
+    groups: [
+      { title: "Mountains", slugs: ["switzerland", "ladakh", "new-zealand", "iceland"] },
+      { title: "Beaches", slugs: ["goa", "andaman", "maldives", "bali"] },
+    ], activities: ["alpine-hike-lauterbrunnen", "south-goa-beach-days"] },
+  { slug: "offbeat-india", title: "Offbeat destinations in India", dek: "Quieter corners worth the detour.", cover: "meghalaya", size: "medium",
+    intro: "India's famous places are famous for a reason, but these destinations offer the same wonder with fewer crowds.",
+    slugs: ["meghalaya", "hampi", "andaman", "varanasi", "ladakh"], activities: ["living-root-bridge-trek", "havelock-island-snorkel"] },
+  { slug: "best-road-trips", title: "Best road trips", dek: "Roads that are the destination.", cover: "road", size: "medium",
+    intro: "Trips where the drive is the point, from Himalayan passes to Icelandic coast roads and winding Kiwi highways.",
+    slugs: ["iceland", "new-zealand", "ladakh", "rajasthan"], activities: ["northern-lights-chase"] },
+  { slug: "international-trips-from-india", title: "International trips from India", dek: "First passports and favourite repeats.", cover: "bali", size: "medium",
+    intro: "Easy-to-reach destinations with direct flights from major Indian cities and plenty to do. Visa rules change, so check the latest requirements for your passport before booking.",
+    slugs: ["bali", "bangkok", "vietnam", "singapore", "maldives", "tokyo"], activities: ["canggu-sunset-beach-clubs", "tokyo-outer-market-breakfast"] },
+  { slug: "best-for-adventure-lovers", title: "Best places for adventure lovers", dek: "Rapids, passes and glaciers.", cover: "rafting", size: "large",
+    intro: "Destinations that go beyond sightseeing, with serious trekking, rafting, diving and high-altitude adventures.",
+    slugs: ["rishikesh", "ladakh", "new-zealand", "iceland", "andaman", "peru", "switzerland"], activities: ["rafting-on-the-ganga", "queenstown-skydive", "living-root-bridge-trek"] },
+];
+
+export const collectionBySlug = Object.fromEntries(COLLECTIONS.map((c) => [c.slug, c]));

@@ -9,3 +9,4 @@ node_modules/
 .cache/
 travel.db
 .auth_secret
+.auth_secret

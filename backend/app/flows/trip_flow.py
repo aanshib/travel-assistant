@@ -12,6 +12,7 @@ from app import config
 from app.agents.research import run_research as _run_research
 from app.agents.itinerary import run_itinerary as _run_itinerary
 from app.agents.budget import run_budget as _run_budget
+from app.agents import prefetch
 from app.schemas.trip import (
     TripRequest, DestinationBrief, Itinerary, Budget, TripPlan, TripStatus,
 )
@@ -19,7 +20,7 @@ from app.schemas.trip import (
 
 TRANSIENT_MARKERS = ("503", "unavailable", "429", "overloaded", "high demand",
                      "rate limit", "timed out", "timeout", "resource_exhausted")
-RETRY_WAITS = (15, 30, 60)   # seconds to wait before retry 1, 2, 3
+RETRY_WAITS = (8, 16, 30)    # seconds to wait before retry 1, 2, 3
 
 
 def with_retry(fn, waits=RETRY_WAITS, sleep=time.sleep, backup=None):
@@ -53,13 +54,14 @@ run_itinerary = with_retry(_run_itinerary)
 run_budget = with_retry(_run_budget)
 
 
-def plan_with_budget_check(req, brief, user_feedback, log, started_at):
+def plan_with_budget_check(req, brief, user_feedback, log, started_at, price_future=None):
     """Itinerary + budget, retried (limited) while the plan is over budget.
     Returns (itinerary, budget, notes)."""
     notes: List[str] = []
     best = None  # (itinerary, budget) with the lowest total so far
     feedback = user_feedback
     attempts = config.MAX_BUDGET_LOOPS + 1
+    prices = None   # price searches, started earlier and running in the background
 
     for attempt in range(1, attempts + 1):
         log(f"itinerary agent: attempt {attempt}/{attempts}")
@@ -70,7 +72,12 @@ def plan_with_budget_check(req, brief, user_feedback, log, started_at):
             "(hostel/budget accommodation, cheap local food, free attractions)."
             if attempt > 1 else ""
         )
-        budget = run_budget(req, brief, itinerary, budget_feedback)
+        if prices is None:
+            prices = prefetch.get_prices(price_future)
+        if prices:
+            budget = run_budget(req, brief, itinerary, budget_feedback, prices=prices)
+        else:
+            budget = run_budget(req, brief, itinerary, budget_feedback)
         log(f"budget check: total {budget.total} {budget.currency} "
             f"vs your budget {req.budget:g} -> "
             f"{'OK' if budget.within_budget else 'OVER'}")
@@ -128,6 +135,8 @@ class TripPlannerFlow(Flow[FlowState]):
     @start()
     def research(self):
         self.state.started_at = time.time()
+        # price searches only need the destination: run them while research + itinerary work
+        self._price_future = prefetch.start_price_prefetch(self.state.request.destination)
         try:
             self._log(f"research agent: {self.state.request.destination}")
             self.state.brief = run_research(self.state.request)
@@ -142,7 +151,7 @@ class TripPlannerFlow(Flow[FlowState]):
         try:
             it, bud, notes = plan_with_budget_check(
                 self.state.request, self.state.brief, "", self._log,
-                self.state.started_at,
+                self.state.started_at, price_future=getattr(self, "_price_future", None),
             )
             self.state.itinerary, self.state.budget = it, bud
             self.state.notes.extend(notes)
@@ -199,7 +208,8 @@ def revise_trip(plan: TripPlan, feedback: str, on_log=None) -> TripPlan:
     _log(f"revision requested: {feedback}")
     try:
         it, bud, notes = plan_with_budget_check(
-            plan.request, plan.brief, f"User request: {feedback}.", _log, time.time()
+            plan.request, plan.brief, f"User request: {feedback}.", _log, time.time(),
+            price_future=prefetch.start_price_prefetch(plan.request.destination),
         )
         plan.itinerary, plan.budget, plan.notes = it, bud, notes
         plan.error = None

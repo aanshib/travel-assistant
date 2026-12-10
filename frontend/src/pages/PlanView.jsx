@@ -6,10 +6,15 @@ import Progress from "../components/Progress.jsx";
 import BudgetPanel from "../components/BudgetPanel.jsx";
 import ItineraryView from "../components/ItineraryView.jsx";
 import BriefView from "../components/BriefView.jsx";
+import Breadcrumbs from "../components/Breadcrumbs.jsx";
+import Img from "../components/Img.jsx";
+import usePageTitle from "../hooks/usePageTitle.js";
+import { tripImage } from "../utils/tripImage.js";
 
 const BUSY = ["running", "revision_requested"];
 
 export default function PlanView({ id }) {
+  usePageTitle("Your trip plan");
   const [plan, setPlan] = useState(null);
   const [error, setError] = useState("");
   const [reload, setReload] = useState(0);        // bump to restart polling
@@ -39,13 +44,13 @@ export default function PlanView({ id }) {
 
   if (error && !plan) {
     return (
-      <div className="stack">
+      <div className="wrap planner stack">
         <p className="error" role="alert">{error}</p>
         <a href="#/trips">Back to My trips</a>
       </div>
     );
   }
-  if (!plan) return <p className="muted">Loading your plan…</p>;
+  if (!plan) return <div className="wrap planner"><p className="muted">Loading your plan…</p></div>;
 
   const r = plan.request;
   const busy = BUSY.includes(plan.status);
@@ -83,10 +88,15 @@ export default function PlanView({ id }) {
     }
   }
 
+
   return (
-    <div className="stack">
-      <header className="plan-head">
+    <div className="plan-page">
+      <header className="plan-banner">
+        <Img k={tripImage(r.destination)} alt="" w={1600} eager />
+        <div className="plan-banner-shade" />
+        <div className="wrap plan-head">
         <div>
+          <Breadcrumbs light items={[{ label: "My trips", to: "/trips" }, { label: r.destination }]} />
           <h1>{r.destination}</h1>
           <p className="muted">
             {r.num_days} {r.num_days === 1 ? "day" : "days"}, {r.travelers} {r.travelers === 1 ? "traveller" : "travellers"},
@@ -98,8 +108,10 @@ export default function PlanView({ id }) {
           {STATUS_LABEL[plan.status] || plan.status}
           {plan.revision_count > 0 && ` (revision ${plan.revision_count})`}
         </span>
+        </div>
       </header>
 
+      <div className="wrap planner stack">
       {busy && <Progress log={plan.log} revising={plan.status === "revision_requested"} />}
 
       {plan.status === "failed" && (
@@ -153,6 +165,7 @@ export default function PlanView({ id }) {
           )}
         </>
       )}
+      </div>
     </div>
   );
 }

@@ -12,6 +12,7 @@ from app.schemas.trip import (
 )
 from app.schemas.draft import DraftBudget
 from app.agents.crew_tools import search_web_tool, make_search_tool
+from app.agents import prefetch
 from app.tools.currency import convert_currency
 from app.agents.intake import SUPPORTED_CURRENCIES
 
@@ -42,7 +43,7 @@ def _itinerary_text(it: Itinerary) -> str:
 
 
 def build_budget_task(agent: Agent, req: TripRequest, brief: DestinationBrief,
-                      itinerary: Itinerary, feedback: str = "") -> Task:
+                      itinerary: Itinerary, feedback: str = "", prices: list = None) -> Task:
     nights = max(0, req.num_days - 1)
     rooms = math.ceil(req.travelers / 2)
     person_days = req.travelers * req.num_days
@@ -65,10 +66,17 @@ def build_budget_task(agent: Agent, req: TripRequest, brief: DestinationBrief,
             f"4. activities: one line per attraction with a paid entry in the itinerary "
             f"(museums, towers...), quantity = {req.travelers}. Skip free ones.\n\n"
             "How to work:\n"
-            "- Use search_web (at most 6 searches) to find real prices, e.g. "
-            f"'average hotel price per night {req.destination}', "
-            f"'cost of meals per day {req.destination}', "
-            f"'{req.destination} public transport day ticket price'.\n"
+            + (
+                "- Real price searches for the accommodation, food and transport lines are "
+                "ALREADY below ('Search results already gathered'). Use them first. You may "
+                "call search_web at most 2 more times, for example for entry fees of paid "
+                "attractions.\n"
+                if prices else
+                "- Use search_web (at most 6 searches) to find real prices, e.g. "
+                f"'average hotel price per night {req.destination}', "
+                f"'cost of meals per day {req.destination}', "
+                f"'{req.destination} public transport day ticket price'.\n"
+            ) +
             "- kind='sourced' ONLY if the number comes from a search result you actually "
             "saw; then you MUST fill source with that result's real title and URL, and "
             "unit_cost MUST be a number written in that result's title or snippet, in "
@@ -78,6 +86,8 @@ def build_budget_task(agent: Agent, req: TripRequest, brief: DestinationBrief,
             "- 'currency' is the currency of unit_cost (e.g. EUR for Paris). Do not convert.\n"
             "- Do NOT add a buffer or contingency line; the system adds it."
             + (f"\n- IMPORTANT: {feedback}" if feedback else "")
+            + (f"\n\nSearch results already gathered (real search output; you may cite "
+               f"them as sources):\n{prefetch.prices_for_prompt(prices)}" if prices else "")
         ),
         expected_output="A list of cost lines with unit_cost, quantity, currency, kind and source.",
         agent=agent,
@@ -216,11 +226,12 @@ def finalize_budget(draft: DraftBudget, req: TripRequest, seen_results=None) -> 
 
 
 def run_budget(req: TripRequest, brief: DestinationBrief, itinerary: Itinerary,
-               feedback: str = "") -> Budget:
+               feedback: str = "", prices: list = None) -> Budget:
     llm = get_llm()
     seen_results: list = []
+    prefetch.prices_to_sink(prices, seen_results)
     agent = build_budget_agent(llm, make_search_tool(seen_results))
-    task = build_budget_task(agent, req, brief, itinerary, feedback)
+    task = build_budget_task(agent, req, brief, itinerary, feedback, prices)
     crew = Crew(agents=[agent], tasks=[task], process=Process.sequential, verbose=True)
     result = crew.kickoff()
     if result.pydantic is None:
