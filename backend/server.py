@@ -1,6 +1,10 @@
-cd D:\NN-final_project\travel-assistant
-@'
-"""Production entry point: ONE process serves the API (under /api) and the built website."""
+﻿"""Production entry point: ONE process serves the API (under /api) and the built website.
+
+    uvicorn server:root --host 0.0.0.0 --port 7860
+
+The website calls /api/... (same address), so no CORS setup is needed.
+Local development still uses `uvicorn app.main:app` + `npm run dev` as before.
+"""
 import os
 from contextlib import asynccontextmanager
 
@@ -33,7 +37,7 @@ def ensure_demo_user() -> bool:
 
 @asynccontextmanager
 async def lifespan(_app: FastAPI):
-    store.init_db()
+    store.init_db()          # a mounted sub-app does not run its own startup, so do it here
     ensure_demo_user()
     yield
 
@@ -50,4 +54,3 @@ def create_root(dist_dir: str = None) -> FastAPI:
 
 
 root = create_root()
-'@ | Set-Content -Path .\backend\server.py -Encoding UTF8
