@@ -10,3 +10,4 @@ node_modules/
 travel.db
 .auth_secret
 .auth_secret
+frontend/dist/
