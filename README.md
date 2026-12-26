@@ -2,9 +2,6 @@
 
 ### AI Travel Planning and Budget Assistant
 
-*Type one sentence. Get a day-by-day itinerary and a budget where every price says whether it is **sourced** or an **estimate**.*
-
-**[Live demo]((https://travel-assistant-7j70.onrender.com/))** · Neural Networks and Deep Learning Lab · Mini project #26 (agentic AI)
 
 
 
