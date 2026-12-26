@@ -6,7 +6,7 @@
 
 **[Live demo]((https://travel-assistant-7j70.onrender.com/))** · Neural Networks and Deep Learning Lab · Mini project #26 (agentic AI)
 
-> Note: The demo runs on a free server that sleeps after 15 minutes idle, so the first load can take about a minute.
+
 
 ---
 
