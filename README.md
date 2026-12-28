@@ -175,9 +175,6 @@ Three setups were compared on the same 20 test trips (`backend/evaluation/`):
 - **agent_v1:** the first version of the agent system
 - **agent_v2:** the final agent system (validation with retries, grounding, budget fixes, retry and Groq fallback)
 
-| Measure | baseline | agent_v1 | agent_v2 |
-|---|---|---|---|
-| Average budget error vs reference trip costs (lower is better, 4 trips) | 44.3% | 29.1% | 38.7% |
 
 - The intake agent handled **19 of 20** test messages correctly.
 - Reference totals come from budgetyourtrip.com daily averages for Chennai, Goa, Mumbai and Tokyo, so this is an indication, not proof.
